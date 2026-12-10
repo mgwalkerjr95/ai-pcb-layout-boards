@@ -1,0 +1,12 @@
+(footprint "MountingHole_2.7mm_M2.5"
+  (version 20260206)
+  (generator "kit")
+  (layer "F.Cu")
+  (descr "MountingHole_2.7mm_M2.5, non-plated 2.7 mm hole for an M2.5 screw. Land pattern: KiCad 10 standard library MountingHole:MountingHole_2.7mm_M2.5: one non-plated 2.7 mm hole, no copper. KiCad's courtyard is a 2.95 mm radius circle; design.json holds rectangles, so the courtyard here is the square around that circle")
+  (property "Reference" "REF**" (at 0 -3.75 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (property "Value" "MountingHole_2.7mm_M2.5" (at 0 3.75 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (attr exclude_from_pos_files exclude_from_bom)
+  (fp_rect (start -2.95 -2.95) (end 2.95 2.95) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+  (fp_rect (start -2.7 -2.7) (end 2.7 2.7) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab"))
+  (pad "" np_thru_hole circle (at 0 0) (size 2.7 2.7) (drill 2.7) (layers "*.Cu" "*.Mask"))
+)

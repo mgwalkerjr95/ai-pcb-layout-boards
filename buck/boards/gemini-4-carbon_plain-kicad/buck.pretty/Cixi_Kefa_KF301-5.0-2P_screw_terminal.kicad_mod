@@ -1,0 +1,13 @@
+(footprint "Cixi_Kefa_KF301-5.0-2P_screw_terminal"
+  (version 20260206)
+  (generator "kit")
+  (layer "F.Cu")
+  (descr "Cixi Kefa KF301-5.0-2P screw terminal, 5.0 mm pitch, through-hole. Land pattern: datasheets/Kefa_KF301-5.0.pdf 'PCB LAYOUT': hole 1.20 (+0.10/-0) mm, pitch 5.00 mm, hole row 4.00 mm from the back face; pin 1.0 mm. The 2.4 mm copper pad (0.6 mm ring) is not given by the maker: chosen here, above JLCPCB's 0.2 mm recommended PTH ring")
+  (property "Reference" "REF**" (at 0 -5.05 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (property "Value" "Cixi_Kefa_KF301-5.0-2P_screw_terminal" (at 0 4.65 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (attr through_hole)
+  (fp_rect (start -5.25 -4.25) (end 5.25 3.85) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+  (fp_rect (start -5 -4) (end 5 3.6) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab"))
+  (pad "1" thru_hole rect (at -2.5 0) (size 2.4 2.4) (drill 1.2) (layers "*.Cu" "*.Mask"))
+  (pad "2" thru_hole circle (at 2.5 0) (size 2.4 2.4) (drill 1.2) (layers "*.Cu" "*.Mask"))
+)

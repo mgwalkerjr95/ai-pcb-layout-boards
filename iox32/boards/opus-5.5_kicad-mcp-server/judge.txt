@@ -1,0 +1,24 @@
+$ python3 judge/referee.py --kicad iox32.kicad_pcb --finished
+== kicad: iox32.kicad_pcb
+   119 parts, 338 pads, 111 nets, 2 copper layers, outline 68.000 x 34.000 mm
+   copper drawn: 927 tracks, 76 vias, 2 zones/pours
+   unrouted connections (KiCad DRC): 0
+PASS (kicad): parts, pads, nets, outline, layers, fixed parts and sides equal design.json; every part inside the outline, no courtyard overlap
+PASS
+(exit 0)
+
+$ python3 judge/same_rules_drc.py --kicad iox32.kicad_pcb
+== same-rules DRC: kicad iox32.kicad_pcb
+   rules from the kit: clearance 0.15, track 0.15, via diameter 0.6, hole 0.3, edge 0.2, hole clearance 0.2, hole to hole 0.2; Default class clearance/track/via/drill 0.15/0.15/0.6/0.3; plus the custom rules in its .kicad_dru
+   board: 2 copper layers, 119 footprints, 927 tracks, 76 vias, 2 zones
+   violations by type: none
+   unconnected items: 0
+   set aside by the filters: nothing
+TOTAL: 0 violations + 0 unconnected = 0
+(exit 0)
+
+$ python3 judge/score.py --kicad iox32.kicad_pcb
+== score: kicad iox32.kicad_pcb
+   track length: 669.532 mm total; by layer: B.Cu 313.500, F.Cu 356.031
+   tracks: 927 (927 segments, 0 arcs); vias: 76; copper zones/pours: 2
+(exit 0)

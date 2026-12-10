@@ -1,0 +1,18 @@
+$ python3 judge/referee.py --kicad buck.kicad_pcb --finished
+== kicad: buck.kicad_pcb
+   25 parts, 75 pads, 15 nets, 4 copper layers, outline 45.000 x 33.000 mm
+   copper drawn: 60 tracks, 144 vias, 11 zones/pours
+   unrouted connections (KiCad DRC): 0
+PASS (kicad): parts, pads, nets, outline, layers, fixed parts and sides equal design.json; every part inside the outline, no courtyard overlap
+PASS
+(exit 0)
+
+$ python3 judge/same_rules_drc.py --kicad buck.kicad_pcb
+== same-rules DRC: kicad buck.kicad_pcb
+   rules from the kit: clearance 0.15, track 0.15, via diameter 0.6, hole 0.3, edge 0.2, hole clearance 0.2, hole to hole 0.2; Default class clearance/track/via/drill 0.15/0.15/0.6/0.3; plus the custom rules in its .kicad_dru
+   board: 4 copper layers, 25 footprints, 60 tracks, 144 vias, 11 zones
+   violations by type: none
+   unconnected items: 0
+   set aside by the filters: nothing
+TOTAL: 0 violations + 0 unconnected = 0
+(exit 0)

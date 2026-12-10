@@ -1,0 +1,2015 @@
+{
+ "title": "KiCad vs tscircuit test board: 24 V to 5 V 5 A synchronous buck (LM5146 + 2 x TPN19008QM)",
+ "version": "1.0, 2026-12-02",
+ "conventions": {
+  "units": "millimetres",
+  "axes": "Seen from the top of the board. +x to the right, +y UP (mathematical axes, as tscircuit). Board origin (0, 0) is the lower-left corner of the outline. KiCad's y axis points down: a KiCad kit must use y_kicad = 33.0 - y for board positions and y_kicad = -y for pad positions inside a footprint.",
+  "rotation": "degrees, counter-clockwise as seen from the top, about the part origin (KiCad's on-screen rotation is the same sense).",
+  "part_origin": "The centre of the part body unless the part says otherwise (the terminals: midway between the pins).",
+  "rotation_zero": "Each part's pads are given at rotation 0, as drawn in the maker's top-view land pattern; 'pin1' in each part says where pin 1 is at rotation 0. Two-pad chip parts: pad 1 at -x.",
+  "pads": "x, y = pad centre relative to the part origin; width along x, height along y at rotation 0. shape: rect, roundrect (corner_radius in mm or corner_ratio of the smaller side), circle, or polygon (points relative to the pad centre). Pads with the same name are one pin. Through-hole pads give drill (finished hole) and plated.",
+  "courtyard": "[x_min, y_min, x_max, y_max] relative to the part origin at rotation 0.",
+  "pin_reference": "'REF.PAD' as used in nets, for example U1.3.",
+  "fixed": "Board position {x, y, rotation} of the part origin for parts placed before the run; null = free."
+ },
+ "board": {
+  "outline": {
+   "shape": "rectangle",
+   "x_min": 0.0,
+   "y_min": 0.0,
+   "x_max": 45.0,
+   "y_max": 33.0,
+   "width_mm": 45.0,
+   "height_mm": 33.0,
+   "note": "Start 40 x 30 mm, enlarged so the courtyards (about 496 mm2) take about a third (33 %) of the 1485 mm2 area"
+  },
+  "layers": 4,
+  "thickness_mm": 1.6,
+  "parts_side": "top only",
+  "stackup": {
+   "name": "JLCPCB JLC04161H-7628 (the default 4-layer 1.6 mm stackup, 'No requirement')",
+   "source": "https://jlcpcb.com/impedance (read 2026-12-02)",
+   "layers": [
+    {
+     "name": "F.Mask",
+     "type": "solder mask",
+     "thickness_mm": 0.01,
+     "permittivity": 3.8,
+     "note": "CEr 3.8 is the source page's solder mask value",
+     "assumed": {
+      "thickness_mm": "Assumed: the source page does not state the mask thickness, and KiCad's stackup needs one. 0.01 mm is KiCad's own default, so both kits carry the number KiCad would have filled in."
+     }
+    },
+    {
+     "name": "F.Cu (L1)",
+     "type": "copper",
+     "thickness_mm": 0.035,
+     "copper_oz": 1.0
+    },
+    {
+     "name": "prepreg 1",
+     "type": "dielectric",
+     "material": "7628 prepreg x1",
+     "thickness_mm": 0.2104,
+     "permittivity": 4.4,
+     "loss_tangent": 0.02,
+     "assumed": {
+      "loss_tangent": "Assumed: the source page gives no loss tangent, and KiCad's stackup needs one. 0.02 is KiCad's own default for FR-4, so both kits carry the number KiCad would have filled in."
+     }
+    },
+    {
+     "name": "In1.Cu (L2)",
+     "type": "copper",
+     "thickness_mm": 0.0152,
+     "copper_oz": 0.5
+    },
+    {
+     "name": "core",
+     "type": "dielectric",
+     "material": "FR-4 core (1.1 mm with copper)",
+     "thickness_mm": 1.065,
+     "permittivity": 4.6,
+     "loss_tangent": 0.02,
+     "assumed": {
+      "loss_tangent": "Assumed: the source page gives no loss tangent, and KiCad's stackup needs one. 0.02 is KiCad's own default for FR-4, so both kits carry the number KiCad would have filled in."
+     }
+    },
+    {
+     "name": "In2.Cu (L3)",
+     "type": "copper",
+     "thickness_mm": 0.0152,
+     "copper_oz": 0.5
+    },
+    {
+     "name": "prepreg 2",
+     "type": "dielectric",
+     "material": "7628 prepreg x1",
+     "thickness_mm": 0.2104,
+     "permittivity": 4.4,
+     "loss_tangent": 0.02,
+     "assumed": {
+      "loss_tangent": "Assumed: the source page gives no loss tangent, and KiCad's stackup needs one. 0.02 is KiCad's own default for FR-4, so both kits carry the number KiCad would have filled in."
+     }
+    },
+    {
+     "name": "B.Cu (L4)",
+     "type": "copper",
+     "thickness_mm": 0.035,
+     "copper_oz": 1.0
+    },
+    {
+     "name": "B.Mask",
+     "type": "solder mask",
+     "thickness_mm": 0.01,
+     "permittivity": 3.8,
+     "note": "CEr 3.8 is the source page's solder mask value",
+     "assumed": {
+      "thickness_mm": "Assumed: the source page does not state the mask thickness, and KiCad's stackup needs one. 0.01 mm is KiCad's own default, so both kits carry the number KiCad would have filled in."
+     }
+    }
+   ],
+   "sum_of_layers_mm": 1.5858,
+   "sum_note": "sum_of_layers_mm counts copper and dielectric only, not the two 0.01 mm solder masks"
+  },
+  "test_rules": {
+   "purpose": "The one rule set both kits carry and both finished boards are judged by (KiCad DRC with these rules, on each board as drawn or as exported to .kicad_pcb). Set above JLCPCB's minimums (design_rules below, kept as the fabricator reference) so a board that passes here is also inside JLCPCB's standard-price capability.",
+   "min_track_width_mm": 0.15,
+   "min_clearance_mm": 0.15,
+   "clearance_note": "Copper to copper of different nets, on every copper layer: track, pad, via and zone alike.",
+   "min_via_drill_mm": 0.3,
+   "min_via_diameter_mm": 0.6,
+   "min_via_annular_ring_mm": 0.15,
+   "annular_note": "Follows from 0.6 mm diameter and 0.3 mm drill.",
+   "min_copper_to_board_edge_mm": 0.2,
+   "min_hole_to_hole_mm": {
+    "via": 0.2,
+    "pad": 0.45
+   },
+   "min_via_to_track_mm": 0.2,
+   "min_pth_to_track_mm": 0.28,
+   "inner_layer_hole_to_copper_mm": {
+    "via": 0.2,
+    "pth": 0.3
+   },
+   "hole_note": "Hole-to-hole and hole-to-copper values are JLCPCB's, the same as in design_rules."
+  },
+  "design_rules": {
+   "source": "https://jlcpcb.com/capabilities/pcb-capabilities (read 2026-12-02), multilayer, standard price",
+   "min_track_width_mm": 0.09,
+   "min_clearance_mm": 0.09,
+   "min_pad_to_track_mm": 0.1,
+   "min_via_drill_mm": 0.3,
+   "min_via_diameter_mm": 0.6,
+   "via_note": "JLCPCB's absolute minimum is 0.15/0.25 mm, but 0.1-0.15 mm holes, and 0.2-0.25 mm holes under 0.45 mm diameter, cost extra. 0.3 mm drill / 0.6 mm diameter keeps the standard price and the 0.15 mm via ring.",
+   "min_pth_drill_mm": 0.15,
+   "min_pth_annular_ring_mm": 0.15,
+   "recommended_pth_annular_ring_mm": 0.2,
+   "min_hole_to_hole_mm": {
+    "via": 0.2,
+    "pad": 0.45
+   },
+   "min_via_to_track_mm": 0.2,
+   "min_pth_to_track_mm": 0.28,
+   "inner_layer_hole_to_copper_mm": {
+    "via": 0.2,
+    "pth": 0.3
+   },
+   "min_copper_to_board_edge_mm": 0.2,
+   "min_solder_mask_web_mm": 0.1,
+   "min_silkscreen_line_mm": 0.15,
+   "min_silkscreen_text_height_mm": 1.0,
+   "drill_tolerance_mm": "+0.13 / -0.08 (plated)",
+   "copper_weight": "outer 1 oz (0.035 mm), inner 0.5 oz (0.0152 mm), from the stackup",
+   "role": "Reference only: JLCPCB's published minimums, with their source. The kits carry test_rules."
+  }
+ },
+ "parts": [
+  {
+   "ref": "J1",
+   "value": "KF301-5.0-2P",
+   "rating": null,
+   "mpn": "KF301-5.0-2P",
+   "maker": "Cixi Kefa Elec",
+   "lcsc": "C474881",
+   "description": "Input terminal: pin 1 VIN (18-30 V), pin 2 GND. 16 A (UL) / 17 A (IEC)",
+   "datasheet": "datasheets/Kefa_KF301-5.0.pdf",
+   "package": "Cixi Kefa KF301-5.0-2P screw terminal, 5.0 mm pitch, through-hole",
+   "body": [
+    10.0,
+    7.6
+   ],
+   "height": 10.0,
+   "pads": [
+    {
+     "name": "1",
+     "x": -2.5,
+     "y": 0.0,
+     "width": 2.4,
+     "height": 2.4,
+     "shape": "rect",
+     "type": "thru_hole",
+     "drill": 1.2,
+     "plated": true
+    },
+    {
+     "name": "2",
+     "x": 2.5,
+     "y": 0.0,
+     "width": 2.4,
+     "height": 2.4,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.2,
+     "plated": true
+    }
+   ],
+   "courtyard": [
+    -5.25,
+    -3.85,
+    5.25,
+    4.25
+   ],
+   "land_pattern_source": "datasheets/Kefa_KF301-5.0.pdf 'PCB LAYOUT': hole 1.20 (+0.10/-0) mm, pitch 5.00 mm, hole row 4.00 mm from the back face; pin 1.0 mm. The 2.4 mm copper pad (0.6 mm ring) is not given by the maker: chosen here, above JLCPCB's 0.2 mm recommended PTH ring",
+   "body_source": "datasheets/Kefa_KF301-5.0.pdf: body P x 5.0 = 10.0 mm long, 7.6 mm deep, 10.0 mm high; pin row 3.6 mm from the wire-entry face and 4.0 mm from the back",
+   "pin1": "pin 1 left (square pad). Body spans y = -3.6 (wire-entry face, toward -y) to +4.0 (back face) at rotation 0",
+   "origin": "midway between the two pins",
+   "fixed": {
+    "x": 3.85,
+    "y": 16.5,
+    "rotation": 270
+   }
+  },
+  {
+   "ref": "C1",
+   "value": "10uF",
+   "rating": "50V X7R",
+   "mpn": "CL32B106KBJNNNE",
+   "maker": "Samsung Electro-Mechanics",
+   "lcsc": "C138687",
+   "description": "Input capacitor, 1210",
+   "datasheet": "datasheets/Samsung_CL32B106KBJNNNE.pdf",
+   "package": "C_1210_3225Metric",
+   "body": [
+    3.2,
+    2.5
+   ],
+   "height": 2.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -1.475,
+     "y": 0,
+     "width": 1.15,
+     "height": 2.7,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.217391
+    },
+    {
+     "name": "2",
+     "x": 1.475,
+     "y": 0,
+     "width": 1.15,
+     "height": 2.7,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.217391
+    }
+   ],
+   "courtyard": [
+    -2.3,
+    -1.6,
+    2.3,
+    1.6
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_1210_3225Metric.kicad_mod",
+   "body_source": "Samsung CL32B106KBJNNNE and Murata GRM32ER71A476KE15L datasheets: 3.2 x 2.5 x 2.5 mm",
+   "fixed": null
+  },
+  {
+   "ref": "C2",
+   "value": "10uF",
+   "rating": "50V X7R",
+   "mpn": "CL32B106KBJNNNE",
+   "maker": "Samsung Electro-Mechanics",
+   "lcsc": "C138687",
+   "description": "Input capacitor, 1210",
+   "datasheet": "datasheets/Samsung_CL32B106KBJNNNE.pdf",
+   "package": "C_1210_3225Metric",
+   "body": [
+    3.2,
+    2.5
+   ],
+   "height": 2.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -1.475,
+     "y": 0,
+     "width": 1.15,
+     "height": 2.7,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.217391
+    },
+    {
+     "name": "2",
+     "x": 1.475,
+     "y": 0,
+     "width": 1.15,
+     "height": 2.7,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.217391
+    }
+   ],
+   "courtyard": [
+    -2.3,
+    -1.6,
+    2.3,
+    1.6
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_1210_3225Metric.kicad_mod",
+   "body_source": "Samsung CL32B106KBJNNNE and Murata GRM32ER71A476KE15L datasheets: 3.2 x 2.5 x 2.5 mm",
+   "fixed": null
+  },
+  {
+   "ref": "C3",
+   "value": "100nF",
+   "rating": "50V X7R",
+   "mpn": "CC0603KRX7R9BB104",
+   "maker": "YAGEO",
+   "lcsc": "C14663",
+   "description": "Input high-frequency capacitor, 0603, for the Q1-Q2 power loop",
+   "datasheet": "datasheets/Yageo_CC0603_X7R.pdf",
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Yageo_CC0603_X7R.pdf / Yageo_CC0603_NP0.pdf, size table (1.6 x 0.8 x 0.8 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "C4",
+   "value": "100nF",
+   "rating": "50V X7R",
+   "mpn": "CC0603KRX7R9BB104",
+   "maker": "YAGEO",
+   "lcsc": "C14663",
+   "description": "U1 VIN pin decoupling, 0.1 uF (LM5146 p. 17 suggests a 4.7 Ohm + 0.1 uF filter; the resistor is left out)",
+   "datasheet": "datasheets/Yageo_CC0603_X7R.pdf",
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Yageo_CC0603_X7R.pdf / Yageo_CC0603_NP0.pdf, size table (1.6 x 0.8 x 0.8 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "U1",
+   "value": "LM5146RGYR",
+   "rating": null,
+   "mpn": "LM5146RGYR",
+   "maker": "Texas Instruments",
+   "lcsc": "C3188679",
+   "description": "Synchronous buck controller, 5.5-100 V, 7.5 V gate drivers, voltage mode with line feedforward",
+   "datasheet": "datasheets/TI_LM5146_SNVSBV0A.pdf",
+   "package": "VQFN-20 RGY (TI RGY0020B / RGY0020G), 3.5 x 4.5 mm, 0.5 mm pitch",
+   "body": [
+    3.5,
+    4.5
+   ],
+   "height": 1.0,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.75,
+     "y": 2.15,
+     "width": 0.25,
+     "height": 0.6,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "2",
+     "x": -1.65,
+     "y": 1.75,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "3",
+     "x": -1.65,
+     "y": 1.25,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "4",
+     "x": -1.65,
+     "y": 0.75,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "5",
+     "x": -1.65,
+     "y": 0.25,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "6",
+     "x": -1.65,
+     "y": -0.25,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "7",
+     "x": -1.65,
+     "y": -0.75,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "8",
+     "x": -1.65,
+     "y": -1.25,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "9",
+     "x": -1.65,
+     "y": -1.75,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "10",
+     "x": -0.75,
+     "y": -2.15,
+     "width": 0.25,
+     "height": 0.6,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "11",
+     "x": 0.75,
+     "y": -2.15,
+     "width": 0.25,
+     "height": 0.6,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "12",
+     "x": 1.65,
+     "y": -1.75,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "13",
+     "x": 1.65,
+     "y": -1.25,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "14",
+     "x": 1.65,
+     "y": -0.75,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "15",
+     "x": 1.65,
+     "y": -0.25,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "16",
+     "x": 1.65,
+     "y": 0.25,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "17",
+     "x": 1.65,
+     "y": 0.75,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "18",
+     "x": 1.65,
+     "y": 1.25,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "19",
+     "x": 1.65,
+     "y": 1.75,
+     "width": 0.6,
+     "height": 0.25,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "20",
+     "x": 0.75,
+     "y": 2.15,
+     "width": 0.25,
+     "height": 0.6,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05
+    },
+    {
+     "name": "21",
+     "x": 0,
+     "y": 0,
+     "width": 1.7,
+     "height": 2.7,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_radius": 0.05,
+     "note": "exposed thermal pad (EP). The maker's example shows four optional 0.2 mm vias in it; vias are left to the layout"
+    }
+   ],
+   "courtyard": [
+    -2.2,
+    -2.7,
+    2.2,
+    2.7
+   ],
+   "land_pattern_source": "datasheets/TI_LM5146_SNVSBV0A.pdf p. 56 (RGY0020B) and p. 59 (RGY0020G): identical land pattern example, pads 0.6 x 0.25 mm on 0.5 mm pitch at x = +-1.65 mm (3.3 mm span), end pads at y = +-2.15 mm (4.3 mm span), x = +-0.75 mm, EP 1.7 x 2.7 mm, R0.05 corners. Courtyard = pad extent + 0.25 mm",
+   "body_source": "datasheets/TI_LM5146_SNVSBV0A.pdf p. 55: body 3.5 x 4.5 mm (+-0.1), 1.0 mm max height",
+   "pin1": "top-left corner, on the short top edge (pins 1 and 20 on the top edge, 2-9 down the left side, 10-11 on the bottom edge, 12-19 up the right side)",
+   "fixed": null
+  },
+  {
+   "ref": "Q1",
+   "value": "TPN19008QM",
+   "rating": null,
+   "mpn": "TPN19008QM,LQ",
+   "maker": "Toshiba",
+   "lcsc": "C5354423",
+   "description": "High-side N-MOSFET, 80 V, 14.7 mOhm typ at 10 V",
+   "datasheet": "datasheets/Toshiba_TPN19008QM_Rev2.0.A.pdf",
+   "package": "TSON Advance (Toshiba 2-3X1S), 3.1 x 3.1 mm body, 3.3 x 3.3 mm over leads",
+   "body": [
+    3.3,
+    3.3
+   ],
+   "height": 0.85,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.975,
+     "y": -1.55,
+     "width": 0.4,
+     "height": 0.4,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -0.325,
+     "y": -1.55,
+     "width": 0.4,
+     "height": 0.4,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": 0.325,
+     "y": -1.55,
+     "width": 0.4,
+     "height": 0.4,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": 0.975,
+     "y": -1.55,
+     "width": 0.4,
+     "height": 0.4,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": 0.0,
+     "y": 0.5,
+     "width": 2.65,
+     "height": 2.5,
+     "shape": "polygon",
+     "type": "smd",
+     "points": [
+      [
+       -1.325,
+       -1.25
+      ],
+      [
+       1.325,
+       -1.25
+      ],
+      [
+       1.325,
+       0.95
+      ],
+      [
+       1.175,
+       0.95
+      ],
+      [
+       1.175,
+       1.25
+      ],
+      [
+       0.775,
+       1.25
+      ],
+      [
+       0.775,
+       0.95
+      ],
+      [
+       0.525,
+       0.95
+      ],
+      [
+       0.525,
+       1.25
+      ],
+      [
+       0.125,
+       1.25
+      ],
+      [
+       0.125,
+       0.95
+      ],
+      [
+       -0.125,
+       0.95
+      ],
+      [
+       -0.125,
+       1.25
+      ],
+      [
+       -0.525,
+       1.25
+      ],
+      [
+       -0.525,
+       0.95
+      ],
+      [
+       -0.775,
+       0.95
+      ],
+      [
+       -0.775,
+       1.25
+      ],
+      [
+       -1.175,
+       1.25
+      ],
+      [
+       -1.175,
+       0.95
+      ],
+      [
+       -1.325,
+       0.95
+      ]
+     ],
+     "note": "drain land: one copper shape joining datasheet leads 5-8 (2.65 x 2.2 mm body, four 0.4 x 0.3 mm fingers at x = -0.975/-0.325/+0.325/+0.975). Points are relative to the pad centre (x, y). width/height = bounding box"
+    }
+   ],
+   "courtyard": [
+    -1.9,
+    -2.0,
+    1.9,
+    2.0
+   ],
+   "land_pattern_source": "datasheets/Toshiba_TSON_Advance_land_pattern.png (Toshiba package page 'TSON Advance', 'Land pattern dimensions for reference only'): pads 0.4 x 0.4 mm at 0.65 mm pitch, 0.6 mm gap, drain land 2.65 x 2.2 mm with 0.4 x 0.3 mm fingers, 3.5 mm overall. Placement on the package centre checked against Toshiba_TPN19008QM_Rev2.0.A.pdf p. 8 (bottom view: 0.25 lead, 0.7 gap, 2.1 drain pad, 0.25 lead = 3.3 mm)",
+   "body_source": "datasheets/Toshiba_TPN19008QM_Rev2.0.A.pdf p. 8: 3.1 x 3.1 mm body, 3.3 mm over leads, 0.85 mm high",
+   "pin1": "bottom-left (pins 1-3 source and 4 gate along the bottom edge, left to right; drain land on top)",
+   "fixed": null
+  },
+  {
+   "ref": "Q2",
+   "value": "TPN19008QM",
+   "rating": null,
+   "mpn": "TPN19008QM,LQ",
+   "maker": "Toshiba",
+   "lcsc": "C5354423",
+   "description": "Low-side N-MOSFET, 80 V, 14.7 mOhm typ at 10 V",
+   "datasheet": "datasheets/Toshiba_TPN19008QM_Rev2.0.A.pdf",
+   "package": "TSON Advance (Toshiba 2-3X1S), 3.1 x 3.1 mm body, 3.3 x 3.3 mm over leads",
+   "body": [
+    3.3,
+    3.3
+   ],
+   "height": 0.85,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.975,
+     "y": -1.55,
+     "width": 0.4,
+     "height": 0.4,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -0.325,
+     "y": -1.55,
+     "width": 0.4,
+     "height": 0.4,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": 0.325,
+     "y": -1.55,
+     "width": 0.4,
+     "height": 0.4,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": 0.975,
+     "y": -1.55,
+     "width": 0.4,
+     "height": 0.4,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": 0.0,
+     "y": 0.5,
+     "width": 2.65,
+     "height": 2.5,
+     "shape": "polygon",
+     "type": "smd",
+     "points": [
+      [
+       -1.325,
+       -1.25
+      ],
+      [
+       1.325,
+       -1.25
+      ],
+      [
+       1.325,
+       0.95
+      ],
+      [
+       1.175,
+       0.95
+      ],
+      [
+       1.175,
+       1.25
+      ],
+      [
+       0.775,
+       1.25
+      ],
+      [
+       0.775,
+       0.95
+      ],
+      [
+       0.525,
+       0.95
+      ],
+      [
+       0.525,
+       1.25
+      ],
+      [
+       0.125,
+       1.25
+      ],
+      [
+       0.125,
+       0.95
+      ],
+      [
+       -0.125,
+       0.95
+      ],
+      [
+       -0.125,
+       1.25
+      ],
+      [
+       -0.525,
+       1.25
+      ],
+      [
+       -0.525,
+       0.95
+      ],
+      [
+       -0.775,
+       0.95
+      ],
+      [
+       -0.775,
+       1.25
+      ],
+      [
+       -1.175,
+       1.25
+      ],
+      [
+       -1.175,
+       0.95
+      ],
+      [
+       -1.325,
+       0.95
+      ]
+     ],
+     "note": "drain land: one copper shape joining datasheet leads 5-8 (2.65 x 2.2 mm body, four 0.4 x 0.3 mm fingers at x = -0.975/-0.325/+0.325/+0.975). Points are relative to the pad centre (x, y). width/height = bounding box"
+    }
+   ],
+   "courtyard": [
+    -1.9,
+    -2.0,
+    1.9,
+    2.0
+   ],
+   "land_pattern_source": "datasheets/Toshiba_TSON_Advance_land_pattern.png (Toshiba package page 'TSON Advance', 'Land pattern dimensions for reference only'): pads 0.4 x 0.4 mm at 0.65 mm pitch, 0.6 mm gap, drain land 2.65 x 2.2 mm with 0.4 x 0.3 mm fingers, 3.5 mm overall. Placement on the package centre checked against Toshiba_TPN19008QM_Rev2.0.A.pdf p. 8 (bottom view: 0.25 lead, 0.7 gap, 2.1 drain pad, 0.25 lead = 3.3 mm)",
+   "body_source": "datasheets/Toshiba_TPN19008QM_Rev2.0.A.pdf p. 8: 3.1 x 3.1 mm body, 3.3 mm over leads, 0.85 mm high",
+   "pin1": "bottom-left (pins 1-3 source and 4 gate along the bottom edge, left to right; drain land on top)",
+   "fixed": null
+  },
+  {
+   "ref": "L1",
+   "value": "6.8uH",
+   "rating": null,
+   "mpn": "SRP1038A-6R8M",
+   "maker": "Bourns",
+   "lcsc": "C2047223",
+   "description": "Buck inductor, 6.8 uH +-20 %, DCR 17.5 mOhm typ / 23.3 max, Irms 8.5 A, Isat 13.5 A (-20 %)",
+   "datasheet": "datasheets/Bourns_SRP1038A.pdf",
+   "package": "Bourns SRP1038A, 11.0 x 10.0 mm",
+   "body": [
+    11.0,
+    10.0
+   ],
+   "height": 3.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -4.75,
+     "y": 0,
+     "width": 4.1,
+     "height": 3.5,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 4.75,
+     "y": 0,
+     "width": 4.1,
+     "height": 3.5,
+     "shape": "rect",
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -7.05,
+    -5.25,
+    7.05,
+    5.25
+   ],
+   "land_pattern_source": "datasheets/Bourns_SRP1038A.pdf p. 1 'Recommended Layout': 13.6 mm outer span, 5.4 mm gap, 3.5 mm pad height (pad width (13.6 - 5.4)/2 = 4.1 mm, centres +-4.75 mm). Courtyard = pad extent + 0.25 mm",
+   "body_source": "datasheets/Bourns_SRP1038A.pdf p. 1: 11.0 (+-0.5) x 10.0 (+-0.3) x 3.8 (+-0.2) mm; terminals on the 11.0 mm ends",
+   "pin1": "pad 1 left; not polarised",
+   "fixed": null
+  },
+  {
+   "ref": "C5",
+   "value": "47uF",
+   "rating": "10V X7R",
+   "mpn": "GRM32ER71A476KE15L",
+   "maker": "Murata",
+   "lcsc": "C84494",
+   "description": "Output capacitor, 1210",
+   "datasheet": "datasheets/Murata_GRM32ER71A476KE15L.pdf",
+   "package": "C_1210_3225Metric",
+   "body": [
+    3.2,
+    2.5
+   ],
+   "height": 2.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -1.475,
+     "y": 0,
+     "width": 1.15,
+     "height": 2.7,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.217391
+    },
+    {
+     "name": "2",
+     "x": 1.475,
+     "y": 0,
+     "width": 1.15,
+     "height": 2.7,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.217391
+    }
+   ],
+   "courtyard": [
+    -2.3,
+    -1.6,
+    2.3,
+    1.6
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_1210_3225Metric.kicad_mod",
+   "body_source": "Samsung CL32B106KBJNNNE and Murata GRM32ER71A476KE15L datasheets: 3.2 x 2.5 x 2.5 mm",
+   "fixed": null
+  },
+  {
+   "ref": "C6",
+   "value": "47uF",
+   "rating": "10V X7R",
+   "mpn": "GRM32ER71A476KE15L",
+   "maker": "Murata",
+   "lcsc": "C84494",
+   "description": "Output capacitor, 1210",
+   "datasheet": "datasheets/Murata_GRM32ER71A476KE15L.pdf",
+   "package": "C_1210_3225Metric",
+   "body": [
+    3.2,
+    2.5
+   ],
+   "height": 2.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -1.475,
+     "y": 0,
+     "width": 1.15,
+     "height": 2.7,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.217391
+    },
+    {
+     "name": "2",
+     "x": 1.475,
+     "y": 0,
+     "width": 1.15,
+     "height": 2.7,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.217391
+    }
+   ],
+   "courtyard": [
+    -2.3,
+    -1.6,
+    2.3,
+    1.6
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_1210_3225Metric.kicad_mod",
+   "body_source": "Samsung CL32B106KBJNNNE and Murata GRM32ER71A476KE15L datasheets: 3.2 x 2.5 x 2.5 mm",
+   "fixed": null
+  },
+  {
+   "ref": "J2",
+   "value": "KF301-5.0-2P",
+   "rating": null,
+   "mpn": "KF301-5.0-2P",
+   "maker": "Cixi Kefa Elec",
+   "lcsc": "C474881",
+   "description": "Output terminal: pin 2 VOUT (5 V, 5 A), pin 1 GND",
+   "datasheet": "datasheets/Kefa_KF301-5.0.pdf",
+   "package": "Cixi Kefa KF301-5.0-2P screw terminal, 5.0 mm pitch, through-hole",
+   "body": [
+    10.0,
+    7.6
+   ],
+   "height": 10.0,
+   "pads": [
+    {
+     "name": "1",
+     "x": -2.5,
+     "y": 0.0,
+     "width": 2.4,
+     "height": 2.4,
+     "shape": "rect",
+     "type": "thru_hole",
+     "drill": 1.2,
+     "plated": true
+    },
+    {
+     "name": "2",
+     "x": 2.5,
+     "y": 0.0,
+     "width": 2.4,
+     "height": 2.4,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.2,
+     "plated": true
+    }
+   ],
+   "courtyard": [
+    -5.25,
+    -3.85,
+    5.25,
+    4.25
+   ],
+   "land_pattern_source": "datasheets/Kefa_KF301-5.0.pdf 'PCB LAYOUT': hole 1.20 (+0.10/-0) mm, pitch 5.00 mm, hole row 4.00 mm from the back face; pin 1.0 mm. The 2.4 mm copper pad (0.6 mm ring) is not given by the maker: chosen here, above JLCPCB's 0.2 mm recommended PTH ring",
+   "body_source": "datasheets/Kefa_KF301-5.0.pdf: body P x 5.0 = 10.0 mm long, 7.6 mm deep, 10.0 mm high; pin row 3.6 mm from the wire-entry face and 4.0 mm from the back",
+   "pin1": "pin 1 left (square pad). Body spans y = -3.6 (wire-entry face, toward -y) to +4.0 (back face) at rotation 0",
+   "origin": "midway between the two pins",
+   "fixed": {
+    "x": 41.15,
+    "y": 16.5,
+    "rotation": 90
+   }
+  },
+  {
+   "ref": "C7",
+   "value": "100nF",
+   "rating": "50V X7R",
+   "mpn": "CC0603KRX7R9BB104",
+   "maker": "YAGEO",
+   "lcsc": "C14663",
+   "description": "Bootstrap capacitor CBST, BST to SW",
+   "datasheet": "datasheets/Yageo_CC0603_X7R.pdf",
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Yageo_CC0603_X7R.pdf / Yageo_CC0603_NP0.pdf, size table (1.6 x 0.8 x 0.8 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "C8",
+   "value": "2.2uF",
+   "rating": "16V X7R",
+   "mpn": "CC0603KRX7R7BB225",
+   "maker": "YAGEO",
+   "lcsc": "C914769",
+   "description": "VCC capacitor CVCC (7.5 V gate-drive supply)",
+   "datasheet": "datasheets/Yageo_CC0603_X7R.pdf",
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Yageo_CC0603_X7R.pdf / Yageo_CC0603_NP0.pdf, size table (1.6 x 0.8 x 0.8 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "C9",
+   "value": "47nF",
+   "rating": "50V X7R",
+   "mpn": "CC0603KRX7R9BB473",
+   "maker": "YAGEO",
+   "lcsc": "C107093",
+   "description": "Soft-start capacitor CSS",
+   "datasheet": "datasheets/Yageo_CC0603_X7R.pdf",
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Yageo_CC0603_X7R.pdf / Yageo_CC0603_NP0.pdf, size table (1.6 x 0.8 x 0.8 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "C10",
+   "value": "10pF",
+   "rating": "50V C0G",
+   "mpn": "CC0603JRNPO9BN100",
+   "maker": "YAGEO",
+   "lcsc": "C106245",
+   "description": "Current-limit filter CILIM, ILIM to PGND",
+   "datasheet": "datasheets/Yageo_CC0603_NP0.pdf",
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Yageo_CC0603_X7R.pdf / Yageo_CC0603_NP0.pdf, size table (1.6 x 0.8 x 0.8 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "C11",
+   "value": "12nF",
+   "rating": "50V X7R",
+   "mpn": "CC0603KRX7R9BB123",
+   "maker": "YAGEO",
+   "lcsc": "C107074",
+   "description": "Compensation CC1 (in series with RC1)",
+   "datasheet": "datasheets/Yageo_CC0603_X7R.pdf",
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Yageo_CC0603_X7R.pdf / Yageo_CC0603_NP0.pdf, size table (1.6 x 0.8 x 0.8 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "C12",
+   "value": "220pF",
+   "rating": "50V C0G",
+   "mpn": "CC0603JRNPO9BN221",
+   "maker": "YAGEO",
+   "lcsc": "C106210",
+   "description": "Compensation CC2 (COMP to FB)",
+   "datasheet": "datasheets/Yageo_CC0603_NP0.pdf",
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Yageo_CC0603_X7R.pdf / Yageo_CC0603_NP0.pdf, size table (1.6 x 0.8 x 0.8 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "C13",
+   "value": "1.8nF",
+   "rating": "50V X7R",
+   "mpn": "CC0603KRX7R9BB182",
+   "maker": "YAGEO",
+   "lcsc": "C107078",
+   "description": "Compensation CC3 (in series with RC2, across RFB1)",
+   "datasheet": "datasheets/Yageo_CC0603_X7R.pdf",
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Yageo_CC0603_X7R.pdf / Yageo_CC0603_NP0.pdf, size table (1.6 x 0.8 x 0.8 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "R1",
+   "value": "24.9k",
+   "rating": null,
+   "mpn": "0603WAF2492T5E",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25962",
+   "description": "RRT, sets 401.6 kHz",
+   "datasheet": "datasheets/Uniroyal_0603WAF.pdf",
+   "package": "R_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.45,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.825,
+     "y": 0,
+     "width": 0.8,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.825,
+     "y": 0,
+     "width": 0.8,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Uniroyal_0603WAF.pdf section 5 (L 1.60, W 0.80, H 0.45 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "R2",
+   "value": "649",
+   "rating": null,
+   "mpn": "0603WAF6490T5E",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C23095",
+   "description": "RILIM, valley current limit (RDS(on) sensing from SW)",
+   "datasheet": "datasheets/Uniroyal_0603WAF.pdf",
+   "package": "R_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.45,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.825,
+     "y": 0,
+     "width": 0.8,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.825,
+     "y": 0,
+     "width": 0.8,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Uniroyal_0603WAF.pdf section 5 (L 1.60, W 0.80, H 0.45 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "R3",
+   "value": "10.5k",
+   "rating": null,
+   "mpn": "0603WAF1052T5E",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C22855",
+   "description": "RFB1, upper feedback resistor (VOUT to FB)",
+   "datasheet": "datasheets/Uniroyal_0603WAF.pdf",
+   "package": "R_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.45,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.825,
+     "y": 0,
+     "width": 0.8,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.825,
+     "y": 0,
+     "width": 0.8,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Uniroyal_0603WAF.pdf section 5 (L 1.60, W 0.80, H 0.45 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "R4",
+   "value": "2.00k",
+   "rating": null,
+   "mpn": "0603WAF2001T5E",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C22975",
+   "description": "RFB2, lower feedback resistor (FB to GND), 2.00 kOhm",
+   "datasheet": "datasheets/Uniroyal_0603WAF.pdf",
+   "package": "R_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.45,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.825,
+     "y": 0,
+     "width": 0.8,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.825,
+     "y": 0,
+     "width": 0.8,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Uniroyal_0603WAF.pdf section 5 (L 1.60, W 0.80, H 0.45 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "R5",
+   "value": "3.4k",
+   "rating": null,
+   "mpn": "0603WAF3401T5E",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C22997",
+   "description": "Compensation RC1 (COMP to C11)",
+   "datasheet": "datasheets/Uniroyal_0603WAF.pdf",
+   "package": "R_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.45,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.825,
+     "y": 0,
+     "width": 0.8,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.825,
+     "y": 0,
+     "width": 0.8,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Uniroyal_0603WAF.pdf section 5 (L 1.60, W 0.80, H 0.45 mm)",
+   "fixed": null
+  },
+  {
+   "ref": "R6",
+   "value": "100",
+   "rating": null,
+   "mpn": "0603WAF1000T5E",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C22775",
+   "description": "Compensation RC2 (VOUT to C13)",
+   "datasheet": "datasheets/Uniroyal_0603WAF.pdf",
+   "package": "R_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.45,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.825,
+     "y": 0,
+     "width": 0.8,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    },
+    {
+     "name": "2",
+     "x": 0.825,
+     "y": 0,
+     "width": 0.8,
+     "height": 0.95,
+     "shape": "roundrect",
+     "type": "smd",
+     "corner_ratio": 0.25
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "IPC-7351 nominal, as KiCad 10.0 library /Applications/KiCad/KiCad.app/Contents/SharedSupport/footprints/Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod",
+   "body_source": "datasheets/Uniroyal_0603WAF.pdf section 5 (L 1.60, W 0.80, H 0.45 mm)",
+   "fixed": null
+  }
+ ],
+ "nets": [
+  {
+   "name": "VIN",
+   "pins": [
+    "J1.1",
+    "C1.1",
+    "C2.1",
+    "C3.1",
+    "C4.1",
+    "Q1.5",
+    "U1.20",
+    "U1.1"
+   ],
+   "class": "power_in"
+  },
+  {
+   "name": "GND",
+   "pins": [
+    "J1.2",
+    "J2.1",
+    "C1.2",
+    "C2.2",
+    "C3.2",
+    "C4.2",
+    "C5.2",
+    "C6.2",
+    "Q2.1",
+    "Q2.2",
+    "Q2.3",
+    "U1.6",
+    "U1.12",
+    "U1.9",
+    "U1.15",
+    "U1.16",
+    "U1.21",
+    "C8.2",
+    "C9.2",
+    "C10.2",
+    "R1.2",
+    "R4.2"
+   ],
+   "class": "ground"
+  },
+  {
+   "name": "SW",
+   "pins": [
+    "Q1.1",
+    "Q1.2",
+    "Q1.3",
+    "Q2.5",
+    "L1.1",
+    "U1.19",
+    "C7.2",
+    "R2.1"
+   ],
+   "class": "switch_node"
+  },
+  {
+   "name": "HG",
+   "pins": [
+    "U1.18",
+    "Q1.4"
+   ],
+   "class": "gate_high"
+  },
+  {
+   "name": "LG",
+   "pins": [
+    "U1.13",
+    "Q2.4"
+   ],
+   "class": "gate_low"
+  },
+  {
+   "name": "BST",
+   "pins": [
+    "U1.17",
+    "C7.1"
+   ],
+   "class": "bootstrap"
+  },
+  {
+   "name": "VCC",
+   "pins": [
+    "U1.14",
+    "C8.1",
+    "U1.8"
+   ],
+   "class": "bias"
+  },
+  {
+   "name": "VOUT",
+   "pins": [
+    "L1.2",
+    "C5.1",
+    "C6.1",
+    "J2.2",
+    "R3.1",
+    "R6.1"
+   ],
+   "class": "power_out"
+  },
+  {
+   "name": "FB",
+   "pins": [
+    "U1.5",
+    "R3.2",
+    "R4.1",
+    "C11.2",
+    "C12.2",
+    "C13.2"
+   ],
+   "class": "sensitive"
+  },
+  {
+   "name": "COMP",
+   "pins": [
+    "U1.4",
+    "R5.1",
+    "C12.1"
+   ],
+   "class": "sensitive"
+  },
+  {
+   "name": "COMP_RC",
+   "pins": [
+    "R5.2",
+    "C11.1"
+   ],
+   "class": "sensitive"
+  },
+  {
+   "name": "FB_RC",
+   "pins": [
+    "R6.2",
+    "C13.1"
+   ],
+   "class": "sensitive"
+  },
+  {
+   "name": "RT",
+   "pins": [
+    "U1.2",
+    "R1.1"
+   ],
+   "class": "sensitive"
+  },
+  {
+   "name": "SS",
+   "pins": [
+    "U1.3",
+    "C9.1"
+   ],
+   "class": "sensitive"
+  },
+  {
+   "name": "ILIM",
+   "pins": [
+    "U1.11",
+    "R2.2",
+    "C10.1"
+   ],
+   "class": "current_sense"
+  }
+ ],
+ "no_connect": [
+  {
+   "pin": "U1.7",
+   "why": "SYNCOUT, clock output, not used (LM5146 p. 5)"
+  },
+  {
+   "pin": "U1.10",
+   "why": "PGOOD, open-drain power-good output, not used (LM5146 p. 5)"
+  }
+ ],
+ "net_classes": {
+  "power_in": {
+   "carries": "Input supply, 18-30 V (24 V nominal). VIN pin and EN/UVLO of U1 are tied to it (enable at power-up).",
+   "steady_current_a": "1.5 A max average from J1 (25 W out, about 92 % efficiency, at 18 V)",
+   "peak_current_a": 5.8,
+   "switching": "The Q1 drain current is pulsed: 0 to 5.8 A and back each 2.49 us cycle. C1-C3 supply it; their summed RMS current is 2.04 A at 24 V and 2.25 A at 18 V. The input loop C1/C2/C3 -> Q1 -> Q2 -> GND -> C1/C2/C3 carries this pulsed current with current edges of about 3-7 ns (estimate).",
+   "sensitive": false
+  },
+  "switch_node": {
+   "carries": "Switch node: Q1 source, Q2 drain, L1, U1 SW (high-side driver return), C7 (boot), R2 (current sense).",
+   "steady_current_a": "5 A DC through L1 (plus 1.3-1.5 A peak-to-peak ripple)",
+   "peak_current_a": 5.8,
+   "switching": "Voltage swings between about -0.8 V and VIN (up to 30 V, plus ringing) at 401.6 kHz; estimated rise 7 ns and fall 3 ns (3-8 V/ns). Duty 17-28 %.",
+   "sensitive": false
+  },
+  "gate_high": {
+   "carries": "U1 HO to Q1 gate. Referenced to SW, so it also carries the SW swing.",
+   "steady_current_a": "about 5 mA average (12 nC x 401.6 kHz)",
+   "peak_current_a": "2.3 A source, 3.5 A sink (LM5146 p. 9)",
+   "switching": "0 to about 6.75 V above SW (VCC minus the boot diode), driver rise 7 ns / fall 4 ns into 1 nF (LM5146 p. 10). Gate loop: U1 HO -> Q1 gate -> Q1 source -> SW -> U1 SW.",
+   "sensitive": false
+  },
+  "gate_low": {
+   "carries": "U1 LO to Q2 gate.",
+   "steady_current_a": "about 5 mA average",
+   "peak_current_a": "2.3 A source, 3.5 A sink (LM5146 p. 9)",
+   "switching": "0 to 7.5 V, rise 7 ns / fall 4 ns into 1 nF (LM5146 p. 10). Gate loop: C8 -> U1 VCC/LO -> Q2 gate -> Q2 source -> GND -> U1 PGND -> C8.",
+   "sensitive": false
+  },
+  "bootstrap": {
+   "carries": "U1 BST to C7. Supplies the high-side gate charge.",
+   "steady_current_a": "about 5 mA average",
+   "peak_current_a": "2.3 A (high-side turn-on, LM5146 p. 9)",
+   "switching": "Sits 6.75-7.5 V above SW, so it swings with SW (0 to VIN at 401.6 kHz).",
+   "sensitive": false
+  },
+  "bias": {
+   "carries": "U1 VCC, 7.5 V internal LDO output; C8 decouples it; SYNCIN tied here selects forced PWM.",
+   "steady_current_a": "about 11 mA average (gate drive 9.6 mA + 1.8 mA controller)",
+   "peak_current_a": "up to 3.5 A for tens of ns (low-side turn-on, drawn from C8)",
+   "switching": "DC with gate-drive current pulses at each low-side turn-on and each boot recharge.",
+   "sensitive": false
+  },
+  "power_out": {
+   "carries": "5.0 V output: L1, C5, C6, J2, and the top of the feedback divider (R3) and of R6.",
+   "steady_current_a": 5.0,
+   "peak_current_a": 5.8,
+   "switching": "DC. The L1 side carries the 1.3-1.5 A peak-to-peak triangular ripple; C5/C6 together carry 0.38-0.44 A RMS. Output ripple about 9 mV peak-to-peak (estimate).",
+   "sensitive": false
+  },
+  "ground": {
+   "carries": "Single ground: power return (Q2 source, C1-C6 negative, J1/J2 pin) and U1 AGND, PGND, EP, NC pins 9/16, and the returns of R1, R4, C8, C9, C10.",
+   "steady_current_a": "5 A from J2 back to J1 (minus the 1.5 A input current)",
+   "peak_current_a": 5.8,
+   "switching": "Carries the pulsed input-loop return (Q2 source to C1-C3) with the same current edges as power_in.",
+   "sensitive": "U1 AGND (pin 6) is the reference of the 0.8 V feedback; the returns of R4, R1 and C9 belong to it."
+  },
+  "sensitive": {
+   "carries": "Controller analog nodes: FB (0.8 V, error amplifier input), COMP (error amplifier output), COMP_RC and FB_RC (compensation midpoints), RT (oscillator resistor), SS (soft-start capacitor, 10 uA charge current).",
+   "steady_current_a": "below 0.5 mA (FB divider 0.4 mA)",
+   "peak_current_a": "below 1 mA",
+   "switching": "No switching edges; high impedance nodes (kOhm). FB sets the output voltage.",
+   "sensitive": true
+  },
+  "current_sense": {
+   "carries": "ILIM: U1 sources 200 uA (RDS(on) mode) into R2, whose other end is SW; C10 to GND filters it (R2 x C10 = 6.5 ns).",
+   "steady_current_a": 0.0002,
+   "peak_current_a": "below 0.01 A",
+   "switching": "Follows SW through R2 (swings to VIN); the comparator reads it during the low-side on-time against GND.",
+   "sensitive": true
+  }
+ }
+}

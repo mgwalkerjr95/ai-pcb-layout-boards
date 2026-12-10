@@ -1,0 +1,25 @@
+(version 1)
+# Test rules from design.json (board.test_rules) that the Constraints page holds as one number,
+# while design.json gives one value for vias and another for plated holes of pads.
+
+(rule "plated pad hole to track"
+  (constraint hole_clearance (min 0.28mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && B.Type == 'Track'"))
+
+(rule "via drill"
+  (constraint hole_size (min 0.3mm))
+  (condition "A.Type == 'Via'"))
+
+(rule "pad hole to pad hole"
+  (constraint hole_to_hole (min 0.45mm))
+  (condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+(rule "inner layer: via hole to copper"
+  (layer inner)
+  (constraint hole_clearance (min 0.2mm))
+  (condition "A.Type == 'Via'"))
+
+(rule "inner layer: plated pad hole to copper"
+  (layer inner)
+  (constraint hole_clearance (min 0.3mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'"))

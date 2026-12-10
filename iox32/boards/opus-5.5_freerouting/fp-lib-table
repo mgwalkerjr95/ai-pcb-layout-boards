@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "iox32")(type "KiCad")(uri "${KIPRJMOD}/iox32.pretty")(options "")(descr "Land patterns from design.json"))
+)

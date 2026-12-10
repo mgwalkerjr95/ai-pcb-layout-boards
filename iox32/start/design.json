@@ -1,0 +1,7867 @@
+{
+ "title": "KiCad vs tscircuit, round 2: IOX-32, a 32-channel I2C I/O expander (2 x MCP23017) with a status LED per channel",
+ "version": "2.0, 2026-12-03",
+ "conventions": {
+  "units": "millimetres",
+  "axes": "Seen from the top of the board. +x to the right, +y UP (mathematical axes, as tscircuit). Board origin (0, 0) is the lower-left corner of the outline. KiCad's y axis points down: a KiCad kit must use y_kicad = 34.0 - y for board positions and y_kicad = -y for pad positions inside a footprint.",
+  "rotation": "degrees, counter-clockwise as seen from the top, about the part origin (KiCad's on-screen rotation is the same sense).",
+  "part_origin": "The centre of the part body unless the part says otherwise.",
+  "rotation_zero": "Each part's pads are given at rotation 0, as drawn in the maker's (or KiCad's) top-view land pattern; 'pin1' in each part says where pin 1 is at rotation 0. Two-pad chip parts: pad 1 at -x.",
+  "pads": "x, y = pad centre relative to the part origin; width along x, height along y at rotation 0. shape: rect, roundrect (corner_radius in mm or corner_ratio of the smaller side), circle. Pads with the same name are one pin. type: smd, thru_hole (plated, with drill) or np_thru_hole (a non-plated hole with no copper, on no net, name empty).",
+  "courtyard": "[x_min, y_min, x_max, y_max] relative to the part origin at rotation 0.",
+  "pin_reference": "'REF.PAD' as used in nets, for example U1.17.",
+  "fixed": "Board position {x, y, rotation} of the part origin for parts placed before the run; null = free."
+ },
+ "board": {
+  "outline": {
+   "shape": "rectangle",
+   "x_min": 0.0,
+   "y_min": 0.0,
+   "x_max": 68.0,
+   "y_max": 34.0,
+   "width_mm": 68.0,
+   "height_mm": 34.0,
+   "note": "Size chosen so the top-side courtyards (mounting holes' included) fill 40-45 % of the area; see fill"
+  },
+  "layers": 2,
+  "thickness_mm": 1.6,
+  "parts_side": "top only",
+  "stackup": {
+   "name": "JLCPCB standard 2-layer, 1.6 mm, FR-4, 1 oz outer copper",
+   "source": "https://jlcpcb.com/capabilities/pcb-capabilities (read 2026-12-03): FR-4 dielectric constant 4.5 for 2-layer boards, 1 oz outer copper, 1.6 mm +/-10 %",
+   "layers": [
+    {
+     "name": "F.Mask",
+     "type": "solder mask",
+     "thickness_mm": 0.01,
+     "permittivity": 3.8,
+     "assumed": {
+      "thickness_mm": "KiCad's default (as round 1)",
+      "permittivity": "round 1's value from JLCPCB's impedance page; the 2-layer page gives none"
+     }
+    },
+    {
+     "name": "F.Cu (L1)",
+     "type": "copper",
+     "thickness_mm": 0.035,
+     "copper_oz": 1.0
+    },
+    {
+     "name": "core",
+     "type": "dielectric",
+     "material": "FR-4",
+     "thickness_mm": 1.53,
+     "permittivity": 4.5,
+     "loss_tangent": 0.02,
+     "assumed": {
+      "thickness_mm": "1.6 mm board less two 0.035 mm copper layers; JLCPCB publishes no 2-layer core thickness",
+      "loss_tangent": "KiCad's default for FR-4 (as round 1)"
+     }
+    },
+    {
+     "name": "B.Cu (L2)",
+     "type": "copper",
+     "thickness_mm": 0.035,
+     "copper_oz": 1.0
+    },
+    {
+     "name": "B.Mask",
+     "type": "solder mask",
+     "thickness_mm": 0.01,
+     "permittivity": 3.8,
+     "assumed": {
+      "thickness_mm": "KiCad's default",
+      "permittivity": "as F.Mask"
+     }
+    }
+   ],
+   "sum_of_layers_mm": 1.6,
+   "sum_note": "copper and dielectric only, not the two 0.01 mm solder masks"
+  },
+  "test_rules": {
+   "purpose": "The one rule set both kits carry and both finished boards are judged by (KiCad DRC with these rules, on each board as drawn or as exported to .kicad_pcb). Round 1's test rules, less the inner-layer ones, plus JLCPCB's NPTH-to-track value.",
+   "min_track_width_mm": 0.15,
+   "min_clearance_mm": 0.15,
+   "clearance_note": "Copper to copper of different nets, on both copper layers: track, pad, via and zone alike.",
+   "min_via_drill_mm": 0.3,
+   "min_via_diameter_mm": 0.6,
+   "min_via_annular_ring_mm": 0.15,
+   "annular_note": "Follows from 0.6 mm diameter and 0.3 mm drill (round 1's via). JLCPCB's page states 0.18 mm as the absolute minimum via ring on 1-2 layer boards: see design_rules and DESIGN.md section 8.",
+   "min_copper_to_board_edge_mm": 0.2,
+   "min_hole_to_hole_mm": {
+    "via": 0.2,
+    "pad": 0.45
+   },
+   "min_via_to_track_mm": 0.2,
+   "min_pth_to_track_mm": 0.28,
+   "min_npth_to_track_mm": 0.2,
+   "hole_note": "Hole-to-hole and hole-to-copper values are JLCPCB's, the same as in design_rules."
+  },
+  "design_rules": {
+   "source": "https://jlcpcb.com/capabilities/pcb-capabilities (read 2026-12-03), 1-2 layer values",
+   "min_track_width_mm": 0.1,
+   "min_clearance_mm": 0.1,
+   "min_pad_to_track_mm": 0.1,
+   "min_via_drill_mm": 0.15,
+   "min_via_diameter_mm": 0.25,
+   "via_note": "The page lists 0.15 mm hole / 0.25 mm diameter as the minimum via, and separately a via annular ring of 0.25 mm recommended, 0.18 mm absolute minimum, for 1-2 layers.",
+   "min_via_annular_ring_mm": 0.18,
+   "recommended_via_annular_ring_mm": 0.25,
+   "min_hole_to_hole_mm": {
+    "via": 0.2,
+    "pad": 0.45
+   },
+   "min_via_to_track_mm": 0.2,
+   "min_pth_to_track_mm": 0.28,
+   "recommended_pth_to_track_mm": 0.35,
+   "min_npth_to_track_mm": 0.2,
+   "min_copper_to_board_edge_mm": 0.2,
+   "min_solder_mask_web_mm": 0.1,
+   "min_silkscreen_line_mm": 0.15,
+   "min_silkscreen_text_height_mm": 1.0,
+   "copper_weight": "outer 1 oz (0.035 mm)",
+   "role": "Reference only: JLCPCB's published minimums, with their source. The kits carry test_rules."
+  }
+ },
+ "parts": [
+  {
+   "ref": "J1",
+   "value": "Conn_02x20",
+   "rating": null,
+   "mpn": "2.54mm 2*20P",
+   "maker": "BOOMELE(Boom Precision Elec)",
+   "lcsc": "C50980",
+   "description": "I/O header: pins 1-2 VDD, 3-4 GND, 5-36 IO0-IO31 in pin order, 37-38 GND, 39-40 VDD",
+   "datasheet": "datasheets/BOOMELE_2.54_2x20P.pdf",
+   "package": "PinHeader_2x20_P2.54mm_Vertical, 2 x 20 pin header 2.54 mm, through-hole",
+   "body": [
+    5.08,
+    50.8
+   ],
+   "height": 8.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -1.27,
+     "y": 24.13,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "rect",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "2",
+     "x": 1.27,
+     "y": 24.13,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "3",
+     "x": -1.27,
+     "y": 21.59,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "4",
+     "x": 1.27,
+     "y": 21.59,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "5",
+     "x": -1.27,
+     "y": 19.05,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "6",
+     "x": 1.27,
+     "y": 19.05,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "7",
+     "x": -1.27,
+     "y": 16.51,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "8",
+     "x": 1.27,
+     "y": 16.51,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "9",
+     "x": -1.27,
+     "y": 13.97,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "10",
+     "x": 1.27,
+     "y": 13.97,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "11",
+     "x": -1.27,
+     "y": 11.43,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "12",
+     "x": 1.27,
+     "y": 11.43,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "13",
+     "x": -1.27,
+     "y": 8.89,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "14",
+     "x": 1.27,
+     "y": 8.89,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "15",
+     "x": -1.27,
+     "y": 6.35,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "16",
+     "x": 1.27,
+     "y": 6.35,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "17",
+     "x": -1.27,
+     "y": 3.81,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "18",
+     "x": 1.27,
+     "y": 3.81,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "19",
+     "x": -1.27,
+     "y": 1.27,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "20",
+     "x": 1.27,
+     "y": 1.27,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "21",
+     "x": -1.27,
+     "y": -1.27,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "22",
+     "x": 1.27,
+     "y": -1.27,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "23",
+     "x": -1.27,
+     "y": -3.81,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "24",
+     "x": 1.27,
+     "y": -3.81,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "25",
+     "x": -1.27,
+     "y": -6.35,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "26",
+     "x": 1.27,
+     "y": -6.35,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "27",
+     "x": -1.27,
+     "y": -8.89,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "28",
+     "x": 1.27,
+     "y": -8.89,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "29",
+     "x": -1.27,
+     "y": -11.43,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "30",
+     "x": 1.27,
+     "y": -11.43,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "31",
+     "x": -1.27,
+     "y": -13.97,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "32",
+     "x": 1.27,
+     "y": -13.97,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "33",
+     "x": -1.27,
+     "y": -16.51,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "34",
+     "x": 1.27,
+     "y": -16.51,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "35",
+     "x": -1.27,
+     "y": -19.05,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "36",
+     "x": 1.27,
+     "y": -19.05,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "37",
+     "x": -1.27,
+     "y": -21.59,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "38",
+     "x": 1.27,
+     "y": -21.59,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "39",
+     "x": -1.27,
+     "y": -24.13,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "40",
+     "x": 1.27,
+     "y": -24.13,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    }
+   ],
+   "courtyard": [
+    -3.04,
+    -25.9,
+    3.04,
+    25.9
+   ],
+   "land_pattern_source": "KiCad 10 standard library Connector_PinHeader_2.54mm:PinHeader_2x20_P2.54mm_Vertical: 1.7 mm pads (pin 1 square), 1.0 mm drill, courtyard 0.5 mm outside the body; origin moved from pin 1 to the body centre",
+   "body_source": "datasheets/BOOMELE_2.54_2x20P.pdf: 2.54 mm pitch, body 5.08 x 50.8 mm",
+   "pin1": "pin 1 top-left; odd pins in the left column, even pins in the right column, numbers rising downward at rotation 0",
+   "fixed": {
+    "x": 34.0,
+    "y": 3.29,
+    "rotation": 90
+   }
+  },
+  {
+   "ref": "J2",
+   "value": "Qwiic in",
+   "rating": null,
+   "mpn": "SM04B-SRSS-TB(LF)(SN)",
+   "maker": "JST",
+   "lcsc": "C160404",
+   "description": "I2C in, Qwiic pinout: 1 GND, 2 3.3 V (VDD), 3 SDA, 4 SCL; pads 5 and 6 = mounting pads, not connected",
+   "datasheet": "datasheets/JST_SH_SM04B-SRSS-TB.pdf",
+   "package": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal, JST SH 4-pin 1.0 mm side-entry SMD",
+   "body": [
+    6.0,
+    4.25
+   ],
+   "height": 2.9,
+   "pads": [
+    {
+     "name": "1",
+     "x": -1.5,
+     "y": 2.0,
+     "width": 0.6,
+     "height": 1.55,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -0.5,
+     "y": 2.0,
+     "width": 0.6,
+     "height": 1.55,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": 0.5,
+     "y": 2.0,
+     "width": 0.6,
+     "height": 1.55,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": 1.5,
+     "y": 2.0,
+     "width": 0.6,
+     "height": 1.55,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": -2.8,
+     "y": -1.875,
+     "width": 1.2,
+     "height": 1.8,
+     "shape": "roundrect",
+     "corner_radius": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "6",
+     "x": 2.8,
+     "y": -1.875,
+     "width": 1.2,
+     "height": 1.8,
+     "shape": "roundrect",
+     "corner_radius": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -3.9,
+    -3.28,
+    3.9,
+    3.28
+   ],
+   "land_pattern_source": "KiCad 10 standard library Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal: four 0.6 x 1.55 mm contacts on 1.0 mm pitch, two 1.2 x 1.8 mm mounting pads; the courtyard is the bounding box of KiCad's courtyard outline. KiCad names both mounting pads MP; here they are pads 5 (left) and 6 (right), each its own pin, not connected (one shared name would make KiCad ask for copper between them)",
+   "body_source": "datasheets/JST_SH_SM04B-SRSS-TB.pdf; KiCad's F.Fab outline: 6.0 x 4.25 mm",
+   "pin1": "pins 1-4 left to right along the back (+y). Body spans y = -2.575 (mating face, toward -y) to +1.675 (back) at rotation 0; mounting pads 5 (left) and 6 (right) at the front corners",
+   "origin": "KiCad's footprint origin (the centre of the courtyard)",
+   "fixed": {
+    "x": 3.53,
+    "y": 17.0,
+    "rotation": 270
+   }
+  },
+  {
+   "ref": "J3",
+   "value": "Qwiic out",
+   "rating": null,
+   "mpn": "SM04B-SRSS-TB(LF)(SN)",
+   "maker": "JST",
+   "lcsc": "C160404",
+   "description": "I2C out (daisy chain), same pinout as J2",
+   "datasheet": "datasheets/JST_SH_SM04B-SRSS-TB.pdf",
+   "package": "JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal, JST SH 4-pin 1.0 mm side-entry SMD",
+   "body": [
+    6.0,
+    4.25
+   ],
+   "height": 2.9,
+   "pads": [
+    {
+     "name": "1",
+     "x": -1.5,
+     "y": 2.0,
+     "width": 0.6,
+     "height": 1.55,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -0.5,
+     "y": 2.0,
+     "width": 0.6,
+     "height": 1.55,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": 0.5,
+     "y": 2.0,
+     "width": 0.6,
+     "height": 1.55,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": 1.5,
+     "y": 2.0,
+     "width": 0.6,
+     "height": 1.55,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": -2.8,
+     "y": -1.875,
+     "width": 1.2,
+     "height": 1.8,
+     "shape": "roundrect",
+     "corner_radius": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "6",
+     "x": 2.8,
+     "y": -1.875,
+     "width": 1.2,
+     "height": 1.8,
+     "shape": "roundrect",
+     "corner_radius": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -3.9,
+    -3.28,
+    3.9,
+    3.28
+   ],
+   "land_pattern_source": "KiCad 10 standard library Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal: four 0.6 x 1.55 mm contacts on 1.0 mm pitch, two 1.2 x 1.8 mm mounting pads; the courtyard is the bounding box of KiCad's courtyard outline. KiCad names both mounting pads MP; here they are pads 5 (left) and 6 (right), each its own pin, not connected (one shared name would make KiCad ask for copper between them)",
+   "body_source": "datasheets/JST_SH_SM04B-SRSS-TB.pdf; KiCad's F.Fab outline: 6.0 x 4.25 mm",
+   "pin1": "pins 1-4 left to right along the back (+y). Body spans y = -2.575 (mating face, toward -y) to +1.675 (back) at rotation 0; mounting pads 5 (left) and 6 (right) at the front corners",
+   "origin": "KiCad's footprint origin (the centre of the courtyard)",
+   "fixed": {
+    "x": 64.47,
+    "y": 17.0,
+    "rotation": 90
+   }
+  },
+  {
+   "ref": "J4",
+   "value": "Conn_01x06",
+   "rating": null,
+   "mpn": "2.54-1x6P",
+   "maker": "BOOMELE(Boom Precision Elec)",
+   "lcsc": "C37208",
+   "description": "Interrupt and reset header: 1 INTA1, 2 INTB1, 3 INTA2, 4 INTB2, 5 RESET, 6 GND",
+   "datasheet": "datasheets/BOOMELE_2.54_1x6P.pdf",
+   "package": "PinHeader_1x06_P2.54mm_Vertical, 1 x 6 pin header 2.54 mm, through-hole",
+   "body": [
+    2.54,
+    15.24
+   ],
+   "height": 8.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": 0.0,
+     "y": 6.35,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "rect",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "2",
+     "x": 0.0,
+     "y": 3.81,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "3",
+     "x": 0.0,
+     "y": 1.27,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "4",
+     "x": 0.0,
+     "y": -1.27,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "5",
+     "x": 0.0,
+     "y": -3.81,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    },
+    {
+     "name": "6",
+     "x": 0.0,
+     "y": -6.35,
+     "width": 1.7,
+     "height": 1.7,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 1.0,
+     "plated": true
+    }
+   ],
+   "courtyard": [
+    -1.77,
+    -8.12,
+    1.77,
+    8.12
+   ],
+   "land_pattern_source": "KiCad 10 standard library Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical, origin moved from pin 1 to the body centre",
+   "body_source": "datasheets/BOOMELE_2.54_1x6P.pdf: 2.54 mm pitch",
+   "pin1": "pin 1 at the top (square pad), numbers rising downward at rotation 0",
+   "fixed": {
+    "x": 34.0,
+    "y": 31.98,
+    "rotation": 90
+   }
+  },
+  {
+   "ref": "H1",
+   "value": "MountingHole_M2.5",
+   "rating": null,
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "M2.5 mounting hole, non-plated, on no net",
+   "datasheet": null,
+   "package": "MountingHole_2.7mm_M2.5, non-plated 2.7 mm hole for an M2.5 screw",
+   "body": [
+    5.4,
+    5.4
+   ],
+   "height": 0.0,
+   "pads": [
+    {
+     "name": "",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 2.7,
+     "height": 2.7,
+     "shape": "circle",
+     "type": "np_thru_hole",
+     "drill": 2.7,
+     "plated": false
+    }
+   ],
+   "courtyard": [
+    -2.95,
+    -2.95,
+    2.95,
+    2.95
+   ],
+   "land_pattern_source": "KiCad 10 standard library MountingHole:MountingHole_2.7mm_M2.5: one non-plated 2.7 mm hole, no copper. KiCad's courtyard is a 2.95 mm radius circle; design.json holds rectangles, so the courtyard here is the square around that circle",
+   "body_source": "M2.5 screw head, about 5.4 mm across (KiCad's F.Fab circle)",
+   "pin1": "no pins: a mechanical hole on no net",
+   "fixed": {
+    "x": 3.5,
+    "y": 3.5,
+    "rotation": 0
+   }
+  },
+  {
+   "ref": "H2",
+   "value": "MountingHole_M2.5",
+   "rating": null,
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "M2.5 mounting hole, non-plated, on no net",
+   "datasheet": null,
+   "package": "MountingHole_2.7mm_M2.5, non-plated 2.7 mm hole for an M2.5 screw",
+   "body": [
+    5.4,
+    5.4
+   ],
+   "height": 0.0,
+   "pads": [
+    {
+     "name": "",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 2.7,
+     "height": 2.7,
+     "shape": "circle",
+     "type": "np_thru_hole",
+     "drill": 2.7,
+     "plated": false
+    }
+   ],
+   "courtyard": [
+    -2.95,
+    -2.95,
+    2.95,
+    2.95
+   ],
+   "land_pattern_source": "KiCad 10 standard library MountingHole:MountingHole_2.7mm_M2.5: one non-plated 2.7 mm hole, no copper. KiCad's courtyard is a 2.95 mm radius circle; design.json holds rectangles, so the courtyard here is the square around that circle",
+   "body_source": "M2.5 screw head, about 5.4 mm across (KiCad's F.Fab circle)",
+   "pin1": "no pins: a mechanical hole on no net",
+   "fixed": {
+    "x": 64.5,
+    "y": 3.5,
+    "rotation": 0
+   }
+  },
+  {
+   "ref": "H3",
+   "value": "MountingHole_M2.5",
+   "rating": null,
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "M2.5 mounting hole, non-plated, on no net",
+   "datasheet": null,
+   "package": "MountingHole_2.7mm_M2.5, non-plated 2.7 mm hole for an M2.5 screw",
+   "body": [
+    5.4,
+    5.4
+   ],
+   "height": 0.0,
+   "pads": [
+    {
+     "name": "",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 2.7,
+     "height": 2.7,
+     "shape": "circle",
+     "type": "np_thru_hole",
+     "drill": 2.7,
+     "plated": false
+    }
+   ],
+   "courtyard": [
+    -2.95,
+    -2.95,
+    2.95,
+    2.95
+   ],
+   "land_pattern_source": "KiCad 10 standard library MountingHole:MountingHole_2.7mm_M2.5: one non-plated 2.7 mm hole, no copper. KiCad's courtyard is a 2.95 mm radius circle; design.json holds rectangles, so the courtyard here is the square around that circle",
+   "body_source": "M2.5 screw head, about 5.4 mm across (KiCad's F.Fab circle)",
+   "pin1": "no pins: a mechanical hole on no net",
+   "fixed": {
+    "x": 3.5,
+    "y": 30.5,
+    "rotation": 0
+   }
+  },
+  {
+   "ref": "H4",
+   "value": "MountingHole_M2.5",
+   "rating": null,
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "M2.5 mounting hole, non-plated, on no net",
+   "datasheet": null,
+   "package": "MountingHole_2.7mm_M2.5, non-plated 2.7 mm hole for an M2.5 screw",
+   "body": [
+    5.4,
+    5.4
+   ],
+   "height": 0.0,
+   "pads": [
+    {
+     "name": "",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 2.7,
+     "height": 2.7,
+     "shape": "circle",
+     "type": "np_thru_hole",
+     "drill": 2.7,
+     "plated": false
+    }
+   ],
+   "courtyard": [
+    -2.95,
+    -2.95,
+    2.95,
+    2.95
+   ],
+   "land_pattern_source": "KiCad 10 standard library MountingHole:MountingHole_2.7mm_M2.5: one non-plated 2.7 mm hole, no copper. KiCad's courtyard is a 2.95 mm radius circle; design.json holds rectangles, so the courtyard here is the square around that circle",
+   "body_source": "M2.5 screw head, about 5.4 mm across (KiCad's F.Fab circle)",
+   "pin1": "no pins: a mechanical hole on no net",
+   "fixed": {
+    "x": 64.5,
+    "y": 30.5,
+    "rotation": 0
+   }
+  },
+  {
+   "ref": "U1",
+   "value": "MCP23017",
+   "rating": null,
+   "mpn": "MCP23017-E/ML",
+   "maker": "Microchip",
+   "lcsc": "C639770",
+   "description": "16-bit I2C I/O expander, QFN-28 (ML) 6 x 6 mm; I2C address 0x20",
+   "datasheet": "datasheets/Microchip_MCP23017_DS20001952D.pdf",
+   "package": "Microchip_QFN-28_ML_6x6mm_P0.65mm_EP4.25mm, 28-lead QFN (ML) 6 x 6 mm, 0.65 mm pitch",
+   "body": [
+    6.0,
+    6.0
+   ],
+   "height": 1.0,
+   "pads": [
+    {
+     "name": "1",
+     "x": -2.85,
+     "y": 1.95,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -2.85,
+     "y": 1.3,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": -2.85,
+     "y": 0.65,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": -2.85,
+     "y": 0.0,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": -2.85,
+     "y": -0.65,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "6",
+     "x": -2.85,
+     "y": -1.3,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "7",
+     "x": -2.85,
+     "y": -1.95,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "8",
+     "x": -1.95,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "9",
+     "x": -1.3,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "10",
+     "x": -0.65,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "11",
+     "x": -0.0,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "12",
+     "x": 0.65,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "13",
+     "x": 1.3,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "14",
+     "x": 1.95,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "15",
+     "x": 2.85,
+     "y": -1.95,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "16",
+     "x": 2.85,
+     "y": -1.3,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "17",
+     "x": 2.85,
+     "y": -0.65,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "18",
+     "x": 2.85,
+     "y": -0.0,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "19",
+     "x": 2.85,
+     "y": 0.65,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "20",
+     "x": 2.85,
+     "y": 1.3,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "21",
+     "x": 2.85,
+     "y": 1.95,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "22",
+     "x": 1.95,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "23",
+     "x": 1.3,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "24",
+     "x": 0.65,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "25",
+     "x": 0.0,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "26",
+     "x": -0.65,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "27",
+     "x": -1.3,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "28",
+     "x": -1.95,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "29",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 4.25,
+     "height": 4.25,
+     "shape": "rect",
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -3.6,
+    -3.6,
+    3.6,
+    3.6
+   ],
+   "land_pattern_source": "datasheets/Microchip_MCP23017_DS20001952D.pdf p. 29, 'Recommended land pattern', Microchip drawing C04-2105A: contact pitch E 0.65, contact pad spacing C1 = C2 5.70, contact pad 0.37 x 1.00 (X1 x Y1), centre pad 4.25 x 4.25 (W2 x T2, the maximum), all rectangles. Exposed pad = pad 29",
+   "body_source": "datasheet p. 1 and p. 29: 6 x 6 mm body; 1.00 mm maximum height (ML package)",
+   "pin1": "top of the left side (pins 1-7 down the left, 8-14 along the bottom left to right, 15-21 up the right, 22-28 along the top right to left); pad 29 = exposed pad",
+   "fixed": null
+  },
+  {
+   "ref": "U2",
+   "value": "MCP23017",
+   "rating": null,
+   "mpn": "MCP23017-E/ML",
+   "maker": "Microchip",
+   "lcsc": "C639770",
+   "description": "16-bit I2C I/O expander, QFN-28 (ML) 6 x 6 mm; I2C address 0x21",
+   "datasheet": "datasheets/Microchip_MCP23017_DS20001952D.pdf",
+   "package": "Microchip_QFN-28_ML_6x6mm_P0.65mm_EP4.25mm, 28-lead QFN (ML) 6 x 6 mm, 0.65 mm pitch",
+   "body": [
+    6.0,
+    6.0
+   ],
+   "height": 1.0,
+   "pads": [
+    {
+     "name": "1",
+     "x": -2.85,
+     "y": 1.95,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -2.85,
+     "y": 1.3,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": -2.85,
+     "y": 0.65,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": -2.85,
+     "y": 0.0,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": -2.85,
+     "y": -0.65,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "6",
+     "x": -2.85,
+     "y": -1.3,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "7",
+     "x": -2.85,
+     "y": -1.95,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "8",
+     "x": -1.95,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "9",
+     "x": -1.3,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "10",
+     "x": -0.65,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "11",
+     "x": -0.0,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "12",
+     "x": 0.65,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "13",
+     "x": 1.3,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "14",
+     "x": 1.95,
+     "y": -2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "15",
+     "x": 2.85,
+     "y": -1.95,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "16",
+     "x": 2.85,
+     "y": -1.3,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "17",
+     "x": 2.85,
+     "y": -0.65,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "18",
+     "x": 2.85,
+     "y": -0.0,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "19",
+     "x": 2.85,
+     "y": 0.65,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "20",
+     "x": 2.85,
+     "y": 1.3,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "21",
+     "x": 2.85,
+     "y": 1.95,
+     "width": 1.0,
+     "height": 0.37,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "22",
+     "x": 1.95,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "23",
+     "x": 1.3,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "24",
+     "x": 0.65,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "25",
+     "x": 0.0,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "26",
+     "x": -0.65,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "27",
+     "x": -1.3,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "28",
+     "x": -1.95,
+     "y": 2.85,
+     "width": 0.37,
+     "height": 1.0,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "29",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 4.25,
+     "height": 4.25,
+     "shape": "rect",
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -3.6,
+    -3.6,
+    3.6,
+    3.6
+   ],
+   "land_pattern_source": "datasheets/Microchip_MCP23017_DS20001952D.pdf p. 29, 'Recommended land pattern', Microchip drawing C04-2105A: contact pitch E 0.65, contact pad spacing C1 = C2 5.70, contact pad 0.37 x 1.00 (X1 x Y1), centre pad 4.25 x 4.25 (W2 x T2, the maximum), all rectangles. Exposed pad = pad 29",
+   "body_source": "datasheet p. 1 and p. 29: 6 x 6 mm body; 1.00 mm maximum height (ML package)",
+   "pin1": "top of the left side (pins 1-7 down the left, 8-14 along the bottom left to right, 15-21 up the right, 22-28 along the top right to left); pad 29 = exposed pad",
+   "fixed": null
+  },
+  {
+   "ref": "C1",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": "CL05B104KO5NNNC",
+   "maker": "Samsung Electro-Mechanics",
+   "lcsc": "C1525",
+   "description": "U1 VDD decoupling",
+   "datasheet": "datasheets/Samsung_CL05B104KO5NNNC_CL10A106KP8NNNC.pdf",
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric (IPC-7351 nominal), unchanged",
+   "body_source": "datasheets/Samsung_CL05B104KO5NNNC_CL10A106KP8NNNC.pdf: 1.0 x 0.5 x 0.5 mm",
+   "fixed": null
+  },
+  {
+   "ref": "C2",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": "CL05B104KO5NNNC",
+   "maker": "Samsung Electro-Mechanics",
+   "lcsc": "C1525",
+   "description": "U2 VDD decoupling",
+   "datasheet": "datasheets/Samsung_CL05B104KO5NNNC_CL10A106KP8NNNC.pdf",
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric (IPC-7351 nominal), unchanged",
+   "body_source": "datasheets/Samsung_CL05B104KO5NNNC_CL10A106KP8NNNC.pdf: 1.0 x 0.5 x 0.5 mm",
+   "fixed": null
+  },
+  {
+   "ref": "C3",
+   "value": "10uF",
+   "rating": "10V X5R",
+   "mpn": "CL10A106KP8NNNC",
+   "maker": "Samsung Electro-Mechanics",
+   "lcsc": "C19702",
+   "description": "Bulk capacitor on the 3.3 V input",
+   "datasheet": "datasheets/Samsung_CL05B104KO5NNNC_CL10A106KP8NNNC.pdf",
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0603_1608Metric (IPC-7351 nominal), unchanged",
+   "body_source": "datasheets/Samsung_CL05B104KO5NNNC_CL10A106KP8NNNC.pdf: 1.6 x 0.8 x 0.8 mm",
+   "fixed": null
+  },
+  {
+   "ref": "C4",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": "CL05B104KO5NNNC",
+   "maker": "Samsung Electro-Mechanics",
+   "lcsc": "C1525",
+   "description": "RESET capacitor (with R67: power-up delay and noise filter)",
+   "datasheet": "datasheets/Samsung_CL05B104KO5NNNC_CL10A106KP8NNNC.pdf",
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric (IPC-7351 nominal), unchanged",
+   "body_source": "datasheets/Samsung_CL05B104KO5NNNC_CL10A106KP8NNNC.pdf: 1.0 x 0.5 x 0.5 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R1",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO0 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R2",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO1 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R3",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO2 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R4",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO3 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R5",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO4 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R6",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO5 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R7",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO6 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R8",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO7 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R9",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO8 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R10",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO9 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R11",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO10 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R12",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO11 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R13",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO12 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R14",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO13 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R15",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO14 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R16",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO15 series resistor (U1 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R17",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO16 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R18",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO17 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R19",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO18 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R20",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO19 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R21",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO20 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R22",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO21 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R23",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO22 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R24",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO23 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R25",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO24 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R26",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO25 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R27",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO26 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R28",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO27 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R29",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO28 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R30",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO29 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R31",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO30 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R32",
+   "value": "100",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1000TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25076",
+   "description": "IO31 series resistor (U2 side to header side)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "D1",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO0 status LED, red; anode on IO0, cathode to R33",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D2",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO1 status LED, red; anode on IO1, cathode to R34",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D3",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO2 status LED, red; anode on IO2, cathode to R35",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D4",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO3 status LED, red; anode on IO3, cathode to R36",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D5",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO4 status LED, red; anode on IO4, cathode to R37",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D6",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO5 status LED, red; anode on IO5, cathode to R38",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D7",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO6 status LED, red; anode on IO6, cathode to R39",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D8",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO7 status LED, red; anode on IO7, cathode to R40",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D9",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO8 status LED, red; anode on IO8, cathode to R41",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D10",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO9 status LED, red; anode on IO9, cathode to R42",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D11",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO10 status LED, red; anode on IO10, cathode to R43",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D12",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO11 status LED, red; anode on IO11, cathode to R44",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D13",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO12 status LED, red; anode on IO12, cathode to R45",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D14",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO13 status LED, red; anode on IO13, cathode to R46",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D15",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO14 status LED, red; anode on IO14, cathode to R47",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D16",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO15 status LED, red; anode on IO15, cathode to R48",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D17",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO16 status LED, red; anode on IO16, cathode to R49",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D18",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO17 status LED, red; anode on IO17, cathode to R50",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D19",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO18 status LED, red; anode on IO18, cathode to R51",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D20",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO19 status LED, red; anode on IO19, cathode to R52",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D21",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO20 status LED, red; anode on IO20, cathode to R53",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D22",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO21 status LED, red; anode on IO21, cathode to R54",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D23",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO22 status LED, red; anode on IO22, cathode to R55",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D24",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO23 status LED, red; anode on IO23, cathode to R56",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D25",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO24 status LED, red; anode on IO24, cathode to R57",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D26",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO25 status LED, red; anode on IO25, cathode to R58",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D27",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO26 status LED, red; anode on IO26, cathode to R59",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D28",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO27 status LED, red; anode on IO27, cathode to R60",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D29",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO28 status LED, red; anode on IO28, cathode to R61",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D30",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO29 status LED, red; anode on IO29, cathode to R62",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D31",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO30 status LED, red; anode on IO30, cathode to R63",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "D32",
+   "value": "KT-0603R",
+   "rating": null,
+   "mpn": "KT-0603R",
+   "maker": "Hubei KENTO Elec",
+   "lcsc": "C2286",
+   "description": "IO31 status LED, red; anode on IO31, cathode to R64",
+   "datasheet": "datasheets/KENTO_KT-0603R.pdf",
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric (IPC-7351 nominal), unchanged. Pad 1 is the cathode (K), pad 2 the anode (A), as KiCad's Device:LED",
+   "body_source": "datasheets/KENTO_KT-0603R.pdf: 1.6 x 0.8 mm body",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "R33",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO0 LED current resistor (D1 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R34",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO1 LED current resistor (D2 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R35",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO2 LED current resistor (D3 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R36",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO3 LED current resistor (D4 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R37",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO4 LED current resistor (D5 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R38",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO5 LED current resistor (D6 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R39",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO6 LED current resistor (D7 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R40",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO7 LED current resistor (D8 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R41",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO8 LED current resistor (D9 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R42",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO9 LED current resistor (D10 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R43",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO10 LED current resistor (D11 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R44",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO11 LED current resistor (D12 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R45",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO12 LED current resistor (D13 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R46",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO13 LED current resistor (D14 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R47",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO14 LED current resistor (D15 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R48",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO15 LED current resistor (D16 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R49",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO16 LED current resistor (D17 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R50",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO17 LED current resistor (D18 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R51",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO18 LED current resistor (D19 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R52",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO19 LED current resistor (D20 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R53",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO20 LED current resistor (D21 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R54",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO21 LED current resistor (D22 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R55",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO22 LED current resistor (D23 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R56",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO23 LED current resistor (D24 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R57",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO24 LED current resistor (D25 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R58",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO25 LED current resistor (D26 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R59",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO26 LED current resistor (D27 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R60",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO27 LED current resistor (D28 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R61",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO28 LED current resistor (D29 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R62",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO29 LED current resistor (D30 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R63",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO30 LED current resistor (D31 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R64",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1001TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C11702",
+   "description": "IO31 LED current resistor (D32 cathode to GND)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R65",
+   "value": "4.7k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF4701TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25900",
+   "description": "SDA pull-up to VDD",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R66",
+   "value": "4.7k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF4701TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25900",
+   "description": "SCL pull-up to VDD",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R67",
+   "value": "10k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1002TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25744",
+   "description": "RESET pull-up to VDD (shared by U1 and U2)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R68",
+   "value": "10k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1002TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25744",
+   "description": "U1 A0 strap to GND (address 0x20)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R69",
+   "value": "10k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1002TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25744",
+   "description": "U1 A1 strap to GND (address 0x20)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R70",
+   "value": "10k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1002TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25744",
+   "description": "U1 A2 strap to GND (address 0x20)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R71",
+   "value": "10k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1002TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25744",
+   "description": "U2 A0 strap to VDD (address 0x21)",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R72",
+   "value": "10k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1002TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25744",
+   "description": "U2 A1 strap to GND",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  },
+  {
+   "ref": "R73",
+   "value": "10k",
+   "rating": "1 % 1/16 W",
+   "mpn": "0402WGF1002TCE",
+   "maker": "UNI-ROYAL",
+   "lcsc": "C25744",
+   "description": "U2 A2 strap to GND",
+   "datasheet": "datasheets/UniRoyal_0402WGF.pdf",
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric (IPC-7351 nominal), unchanged: pads, corner ratio and courtyard",
+   "body_source": "datasheets/UniRoyal_0402WGF.pdf: 1.00 x 0.50 x 0.35 mm",
+   "fixed": null
+  }
+ ],
+ "nets": [
+  {
+   "name": "GND",
+   "pins": [
+    "J1.3",
+    "J1.4",
+    "J1.37",
+    "J1.38",
+    "J2.1",
+    "J3.1",
+    "J4.6",
+    "U1.6",
+    "U1.29",
+    "U2.6",
+    "U2.29",
+    "C1.2",
+    "C2.2",
+    "C3.2",
+    "C4.2",
+    "R68.2",
+    "R69.2",
+    "R70.2",
+    "R72.2",
+    "R73.2",
+    "R33.2",
+    "R34.2",
+    "R35.2",
+    "R36.2",
+    "R37.2",
+    "R38.2",
+    "R39.2",
+    "R40.2",
+    "R41.2",
+    "R42.2",
+    "R43.2",
+    "R44.2",
+    "R45.2",
+    "R46.2",
+    "R47.2",
+    "R48.2",
+    "R49.2",
+    "R50.2",
+    "R51.2",
+    "R52.2",
+    "R53.2",
+    "R54.2",
+    "R55.2",
+    "R56.2",
+    "R57.2",
+    "R58.2",
+    "R59.2",
+    "R60.2",
+    "R61.2",
+    "R62.2",
+    "R63.2",
+    "R64.2"
+   ],
+   "class": "ground"
+  },
+  {
+   "name": "VDD",
+   "pins": [
+    "J1.1",
+    "J1.2",
+    "J1.39",
+    "J1.40",
+    "J2.2",
+    "J3.2",
+    "U1.5",
+    "U2.5",
+    "C1.1",
+    "C2.1",
+    "C3.1",
+    "R65.1",
+    "R66.1",
+    "R67.1",
+    "R71.1"
+   ],
+   "class": "supply"
+  },
+  {
+   "name": "SDA",
+   "pins": [
+    "J2.3",
+    "J3.3",
+    "U1.9",
+    "U2.9",
+    "R65.2"
+   ],
+   "class": "i2c"
+  },
+  {
+   "name": "SCL",
+   "pins": [
+    "J2.4",
+    "J3.4",
+    "U1.8",
+    "U2.8",
+    "R66.2"
+   ],
+   "class": "i2c"
+  },
+  {
+   "name": "RESET",
+   "pins": [
+    "U1.14",
+    "U2.14",
+    "R67.2",
+    "C4.1",
+    "J4.5"
+   ],
+   "class": "control"
+  },
+  {
+   "name": "INTA1",
+   "pins": [
+    "U1.16",
+    "J4.1"
+   ],
+   "class": "control"
+  },
+  {
+   "name": "INTB1",
+   "pins": [
+    "U1.15",
+    "J4.2"
+   ],
+   "class": "control"
+  },
+  {
+   "name": "INTA2",
+   "pins": [
+    "U2.16",
+    "J4.3"
+   ],
+   "class": "control"
+  },
+  {
+   "name": "INTB2",
+   "pins": [
+    "U2.15",
+    "J4.4"
+   ],
+   "class": "control"
+  },
+  {
+   "name": "U1_A0",
+   "pins": [
+    "U1.11",
+    "R68.1"
+   ],
+   "class": "strap"
+  },
+  {
+   "name": "U1_A1",
+   "pins": [
+    "U1.12",
+    "R69.1"
+   ],
+   "class": "strap"
+  },
+  {
+   "name": "U1_A2",
+   "pins": [
+    "U1.13",
+    "R70.1"
+   ],
+   "class": "strap"
+  },
+  {
+   "name": "U2_A0",
+   "pins": [
+    "U2.11",
+    "R71.2"
+   ],
+   "class": "strap"
+  },
+  {
+   "name": "U2_A1",
+   "pins": [
+    "U2.12",
+    "R72.1"
+   ],
+   "class": "strap"
+  },
+  {
+   "name": "U2_A2",
+   "pins": [
+    "U2.13",
+    "R73.1"
+   ],
+   "class": "strap"
+  },
+  {
+   "name": "IO0_EXP",
+   "pins": [
+    "U1.17",
+    "R1.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO0",
+   "pins": [
+    "R1.2",
+    "J1.5",
+    "D1.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO0_LED",
+   "pins": [
+    "D1.1",
+    "R33.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO1_EXP",
+   "pins": [
+    "U1.18",
+    "R2.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO1",
+   "pins": [
+    "R2.2",
+    "J1.6",
+    "D2.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO1_LED",
+   "pins": [
+    "D2.1",
+    "R34.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO2_EXP",
+   "pins": [
+    "U1.19",
+    "R3.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO2",
+   "pins": [
+    "R3.2",
+    "J1.7",
+    "D3.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO2_LED",
+   "pins": [
+    "D3.1",
+    "R35.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO3_EXP",
+   "pins": [
+    "U1.20",
+    "R4.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO3",
+   "pins": [
+    "R4.2",
+    "J1.8",
+    "D4.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO3_LED",
+   "pins": [
+    "D4.1",
+    "R36.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO4_EXP",
+   "pins": [
+    "U1.21",
+    "R5.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO4",
+   "pins": [
+    "R5.2",
+    "J1.9",
+    "D5.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO4_LED",
+   "pins": [
+    "D5.1",
+    "R37.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO5_EXP",
+   "pins": [
+    "U1.22",
+    "R6.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO5",
+   "pins": [
+    "R6.2",
+    "J1.10",
+    "D6.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO5_LED",
+   "pins": [
+    "D6.1",
+    "R38.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO6_EXP",
+   "pins": [
+    "U1.23",
+    "R7.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO6",
+   "pins": [
+    "R7.2",
+    "J1.11",
+    "D7.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO6_LED",
+   "pins": [
+    "D7.1",
+    "R39.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO7_EXP",
+   "pins": [
+    "U1.24",
+    "R8.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO7",
+   "pins": [
+    "R8.2",
+    "J1.12",
+    "D8.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO7_LED",
+   "pins": [
+    "D8.1",
+    "R40.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO8_EXP",
+   "pins": [
+    "U1.25",
+    "R9.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO8",
+   "pins": [
+    "R9.2",
+    "J1.13",
+    "D9.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO8_LED",
+   "pins": [
+    "D9.1",
+    "R41.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO9_EXP",
+   "pins": [
+    "U1.26",
+    "R10.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO9",
+   "pins": [
+    "R10.2",
+    "J1.14",
+    "D10.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO9_LED",
+   "pins": [
+    "D10.1",
+    "R42.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO10_EXP",
+   "pins": [
+    "U1.27",
+    "R11.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO10",
+   "pins": [
+    "R11.2",
+    "J1.15",
+    "D11.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO10_LED",
+   "pins": [
+    "D11.1",
+    "R43.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO11_EXP",
+   "pins": [
+    "U1.28",
+    "R12.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO11",
+   "pins": [
+    "R12.2",
+    "J1.16",
+    "D12.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO11_LED",
+   "pins": [
+    "D12.1",
+    "R44.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO12_EXP",
+   "pins": [
+    "U1.1",
+    "R13.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO12",
+   "pins": [
+    "R13.2",
+    "J1.17",
+    "D13.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO12_LED",
+   "pins": [
+    "D13.1",
+    "R45.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO13_EXP",
+   "pins": [
+    "U1.2",
+    "R14.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO13",
+   "pins": [
+    "R14.2",
+    "J1.18",
+    "D14.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO13_LED",
+   "pins": [
+    "D14.1",
+    "R46.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO14_EXP",
+   "pins": [
+    "U1.3",
+    "R15.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO14",
+   "pins": [
+    "R15.2",
+    "J1.19",
+    "D15.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO14_LED",
+   "pins": [
+    "D15.1",
+    "R47.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO15_EXP",
+   "pins": [
+    "U1.4",
+    "R16.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO15",
+   "pins": [
+    "R16.2",
+    "J1.20",
+    "D16.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO15_LED",
+   "pins": [
+    "D16.1",
+    "R48.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO16_EXP",
+   "pins": [
+    "U2.17",
+    "R17.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO16",
+   "pins": [
+    "R17.2",
+    "J1.21",
+    "D17.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO16_LED",
+   "pins": [
+    "D17.1",
+    "R49.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO17_EXP",
+   "pins": [
+    "U2.18",
+    "R18.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO17",
+   "pins": [
+    "R18.2",
+    "J1.22",
+    "D18.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO17_LED",
+   "pins": [
+    "D18.1",
+    "R50.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO18_EXP",
+   "pins": [
+    "U2.19",
+    "R19.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO18",
+   "pins": [
+    "R19.2",
+    "J1.23",
+    "D19.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO18_LED",
+   "pins": [
+    "D19.1",
+    "R51.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO19_EXP",
+   "pins": [
+    "U2.20",
+    "R20.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO19",
+   "pins": [
+    "R20.2",
+    "J1.24",
+    "D20.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO19_LED",
+   "pins": [
+    "D20.1",
+    "R52.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO20_EXP",
+   "pins": [
+    "U2.21",
+    "R21.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO20",
+   "pins": [
+    "R21.2",
+    "J1.25",
+    "D21.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO20_LED",
+   "pins": [
+    "D21.1",
+    "R53.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO21_EXP",
+   "pins": [
+    "U2.22",
+    "R22.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO21",
+   "pins": [
+    "R22.2",
+    "J1.26",
+    "D22.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO21_LED",
+   "pins": [
+    "D22.1",
+    "R54.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO22_EXP",
+   "pins": [
+    "U2.23",
+    "R23.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO22",
+   "pins": [
+    "R23.2",
+    "J1.27",
+    "D23.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO22_LED",
+   "pins": [
+    "D23.1",
+    "R55.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO23_EXP",
+   "pins": [
+    "U2.24",
+    "R24.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO23",
+   "pins": [
+    "R24.2",
+    "J1.28",
+    "D24.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO23_LED",
+   "pins": [
+    "D24.1",
+    "R56.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO24_EXP",
+   "pins": [
+    "U2.25",
+    "R25.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO24",
+   "pins": [
+    "R25.2",
+    "J1.29",
+    "D25.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO24_LED",
+   "pins": [
+    "D25.1",
+    "R57.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO25_EXP",
+   "pins": [
+    "U2.26",
+    "R26.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO25",
+   "pins": [
+    "R26.2",
+    "J1.30",
+    "D26.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO25_LED",
+   "pins": [
+    "D26.1",
+    "R58.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO26_EXP",
+   "pins": [
+    "U2.27",
+    "R27.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO26",
+   "pins": [
+    "R27.2",
+    "J1.31",
+    "D27.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO26_LED",
+   "pins": [
+    "D27.1",
+    "R59.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO27_EXP",
+   "pins": [
+    "U2.28",
+    "R28.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO27",
+   "pins": [
+    "R28.2",
+    "J1.32",
+    "D28.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO27_LED",
+   "pins": [
+    "D28.1",
+    "R60.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO28_EXP",
+   "pins": [
+    "U2.1",
+    "R29.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO28",
+   "pins": [
+    "R29.2",
+    "J1.33",
+    "D29.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO28_LED",
+   "pins": [
+    "D29.1",
+    "R61.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO29_EXP",
+   "pins": [
+    "U2.2",
+    "R30.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO29",
+   "pins": [
+    "R30.2",
+    "J1.34",
+    "D30.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO29_LED",
+   "pins": [
+    "D30.1",
+    "R62.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO30_EXP",
+   "pins": [
+    "U2.3",
+    "R31.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO30",
+   "pins": [
+    "R31.2",
+    "J1.35",
+    "D31.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO30_LED",
+   "pins": [
+    "D31.1",
+    "R63.1"
+   ],
+   "class": "led"
+  },
+  {
+   "name": "IO31_EXP",
+   "pins": [
+    "U2.4",
+    "R32.1"
+   ],
+   "class": "io_expander_side"
+  },
+  {
+   "name": "IO31",
+   "pins": [
+    "R32.2",
+    "J1.36",
+    "D32.2"
+   ],
+   "class": "io_header_side"
+  },
+  {
+   "name": "IO31_LED",
+   "pins": [
+    "D32.1",
+    "R64.1"
+   ],
+   "class": "led"
+  }
+ ],
+ "no_connect": [
+  {
+   "pin": "U1.7",
+   "why": "NC (MCP23017; CS on the SPI part), datasheet Table 2-1 p. 11"
+  },
+  {
+   "pin": "U1.10",
+   "why": "NC (MCP23017; SO on the SPI part), datasheet Table 2-1 p. 11"
+  },
+  {
+   "pin": "U2.7",
+   "why": "NC, as U1.7"
+  },
+  {
+   "pin": "U2.10",
+   "why": "NC, as U1.10"
+  },
+  {
+   "pin": "J2.5",
+   "why": "a mounting pad of the connector: soldered for strength, on no net"
+  },
+  {
+   "pin": "J2.6",
+   "why": "the other mounting pad, as J2.5"
+  },
+  {
+   "pin": "J3.5",
+   "why": "as J2.5"
+  },
+  {
+   "pin": "J3.6",
+   "why": "as J2.5"
+  }
+ ],
+ "net_classes": {
+  "ground": {
+   "carries": "The one ground: both expanders' VSS and exposed pads, the 32 LED resistors, the capacitors, the address straps, and GND pins on J1 (4), J2, J3 and J4.",
+   "steady_current_a": "about 0.05 A at most (32 LEDs at about 1.4 mA each, plus the two chips)",
+   "switching": "DC; LED currents switch with the outputs (I2C-speed register writes)",
+   "sensitive": false
+  },
+  "supply": {
+   "carries": "3.3 V in from either Qwiic connector (J2 or J3 pin 2) to both expanders, the bulk and decoupling capacitors, the pull-ups, U2's A0 strap, and VDD pins on J1 (4).",
+   "steady_current_a": "about 0.05 A (the LEDs); MCP23017 allows 125 mA into each VDD pin (p. 3)",
+   "switching": "DC",
+   "sensitive": false
+  },
+  "i2c": {
+   "carries": "I2C clock and data, J2 to J3 straight through, to both expanders; 4.7 kOhm pull-ups to VDD.",
+   "steady_current_a": "under 1 mA (pull-up current)",
+   "switching": "100 kHz to 1.7 MHz bus (MCP23017 supports 100 kHz, 400 kHz, 1.7 MHz), open-drain edges",
+   "sensitive": false
+  },
+  "control": {
+   "carries": "RESET (both chips, pull-up and capacitor, J4) and the four interrupt outputs to J4.",
+   "steady_current_a": "under 1 mA",
+   "switching": "logic level, rare edges",
+   "sensitive": false
+  },
+  "strap": {
+   "carries": "Each address pin to its own 10 kOhm strap resistor (U1 0x20: all three to GND; U2 0x21: A0 to VDD, A1 and A2 to GND).",
+   "steady_current_a": "about 0 (input leakage, 1 uA max)",
+   "switching": "none (DC)",
+   "sensitive": false
+  },
+  "io_expander_side": {
+   "carries": "An expander I/O pin (GPA0-7 / GPB0-7) to its 100 Ohm series resistor.",
+   "steady_current_a": "about 1.4 mA with the LED on (more if the header pin is loaded); 25 mA maximum per pin (p. 3)",
+   "switching": "logic level, edges of a few ns, register-write rate",
+   "sensitive": false
+  },
+  "io_header_side": {
+   "carries": "The series resistor's other end to its J1 pin and its LED's anode: IO0 at J1 pin 5 through IO31 at J1 pin 36, in order.",
+   "steady_current_a": "as io_expander_side",
+   "switching": "as io_expander_side",
+   "sensitive": false
+  },
+  "led": {
+   "carries": "An LED's cathode to its 1 kOhm current resistor.",
+   "steady_current_a": "about 1.4 mA when lit",
+   "switching": "follows its I/O line",
+   "sensitive": false
+  }
+ }
+}
