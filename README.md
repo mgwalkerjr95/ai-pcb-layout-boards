@@ -47,7 +47,7 @@ Two kinds of run are here.
 
 | Run | Model | Tool | Time | Cost | Tracks | Vias | Pours | Referee | DRC (violations + unconnected) | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [cathode-pro_cathode](buck/boards/cathode-pro_cathode) | Cathode Pro (Cathode's own model) | Cathode | 7.7 min | ~$3 | 85 | 29 | 5 | PASS | 0 + 0 | own agent; cost estimated from subscription credits |
+| [cathode-pro_cathode](buck/boards/cathode-pro_cathode) | Cathode Pro (Cathode's own model) | Cathode | 7.7 min | $2.39 | 85 | 29 | 5 | PASS | 0 + 0 | own agent; cost is Cathode's figure at its Pro plan price |
 | [opus-5.5_sprocket](buck/boards/opus-5.5_sprocket) | Claude Opus 5.5 | Sprocket | 25.2 min | $6.62 | 71 | 287 | 9 | PASS | 0 + 0 | own agent; cost is Sprocket's estimate |
 | [gemini-4-neon_plain-kicad](buck/boards/gemini-4-neon_plain-kicad) | Gemini 4 Neon | Plain KiCad scripting | 28.7 min | $4.98 | 101 | 143 | 11 | PASS | 0 + 0 |  |
 | [opus-5.5_plain-kicad](buck/boards/opus-5.5_plain-kicad) | Claude Opus 5.5 | Plain KiCad scripting | 28.7 min | $6.93 | 71 | 207 | 9 | PASS | 0 + 0 |  |
@@ -63,7 +63,7 @@ Two kinds of run are here.
 
 | Run | Model | Tool | Time | Cost | Track length | Tracks | Vias | Pours | Referee | DRC (violations + unconnected) | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [cathode-pro_cathode](iox32/boards/cathode-pro_cathode) | Cathode Pro (Cathode's own model) | Cathode | 11.7 min | ~$4 | 954.4 mm | 449 | 35 | 2 | PASS | 0 + 0 | own agent; cost estimated from subscription credits |
+| [cathode-pro_cathode](iox32/boards/cathode-pro_cathode) | Cathode Pro (Cathode's own model) | Cathode | 11.7 min | $3.75 | 954.4 mm | 449 | 35 | 2 | PASS | 0 + 0 | own agent; cost is Cathode's figure at its Pro plan price |
 | [opus-5.5_backplane](iox32/boards/opus-5.5_backplane) | Claude Opus 5.5 | Backplane | 74.7 min | $17.16 | 625.0 mm | 259 | 57 | 3 | PASS | 0 + 0 | own agent |
 | [opus-5.5_tracemaker](iox32/boards/opus-5.5_tracemaker) | Claude Opus 5.5 | TraceMaker | 82.1 min | $12.49 | 843.9 mm | 504 | 75 | 2 | PASS | 0 + 0 |  |
 | [gemini-4-neon_plain-kicad](iox32/boards/gemini-4-neon_plain-kicad) | Gemini 4 Neon | Plain KiCad scripting | 96.3 min | $18.69 | 816.8 mm | 461 | 40 | 2 | PASS | 0 + 0 |  |
@@ -102,8 +102,9 @@ python3 ../../start/judge/score.py --kicad iox32.kicad_pcb
 - **One run each.** Every row is a single run, so small gaps between rows mean nothing.
 - **Not like for like across tools.** Backplane, Sprocket and Cathode each run their own agent with their own
   prompts and skills. The other tool runs used Claude Code with the tool added.
-- **Costs are not all measured the same way.** Sprocket's cost is its own estimate at API prices. Cathode's is
-  estimated from subscription credits and is rounded.
+- **Costs are not all measured the same way.** Sprocket's cost is its own estimate at API prices. Cathode's is the
+  figure Cathode gave for each run: the run's share of its Pro plan at $99 a month. It is a subscription price,
+  not a metered model cost, and Cathode says its pricing is not settled.
 - **Passing is not working.** The judge checks connectivity and design rules. None of these I/O expander boards was
   simulated or built, and nothing here has been fabricated.
 - **Newer file formats were converted.** Backplane, Sprocket and Cathode work in a newer KiCad file format. Their

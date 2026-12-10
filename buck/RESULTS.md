@@ -4,7 +4,7 @@ Sorted by time. Time and cost are from each run's own log. The other columns are
 
 | Run | Model | Tool | Time | Cost | Tracks | Vias | Pours | Referee | DRC (violations + unconnected) | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| [cathode-pro_cathode](boards/cathode-pro_cathode) | Cathode Pro (Cathode's own model) | Cathode | 7.7 min | ~$3 | 85 | 29 | 5 | PASS | 0 + 0 | own agent; cost estimated from subscription credits |
+| [cathode-pro_cathode](boards/cathode-pro_cathode) | Cathode Pro (Cathode's own model) | Cathode | 7.7 min | $2.39 | 85 | 29 | 5 | PASS | 0 + 0 | own agent; cost is Cathode's figure at its Pro plan price |
 | [opus-5.5_sprocket](boards/opus-5.5_sprocket) | Claude Opus 5.5 | Sprocket | 25.2 min | $6.62 | 71 | 287 | 9 | PASS | 0 + 0 | own agent; cost is Sprocket's estimate |
 | [gemini-4-neon_plain-kicad](boards/gemini-4-neon_plain-kicad) | Gemini 4 Neon | Plain KiCad scripting | 28.7 min | $4.98 | 101 | 143 | 11 | PASS | 0 + 0 |  |
 | [opus-5.5_plain-kicad](boards/opus-5.5_plain-kicad) | Claude Opus 5.5 | Plain KiCad scripting | 28.7 min | $6.93 | 71 | 207 | 9 | PASS | 0 + 0 |  |

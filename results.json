@@ -161,9 +161,9 @@
    "model": "Cathode Pro (Cathode's own model)",
    "tool": "Cathode",
    "time_min": 7.736316666666666,
-   "cost_usd": 3.0,
-   "cost_approx": true,
-   "note": "own agent; cost estimated from subscription credits"
+   "cost_usd": 2.39,
+   "cost_approx": false,
+   "note": "own agent; cost is Cathode's figure at its Pro plan price"
   }
  ],
  "iox32": [
@@ -323,9 +323,9 @@
    "model": "Cathode Pro (Cathode's own model)",
    "tool": "Cathode",
    "time_min": 11.698316666666667,
-   "cost_usd": 4.0,
-   "cost_approx": true,
-   "note": "own agent; cost estimated from subscription credits"
+   "cost_usd": 3.75,
+   "cost_approx": false,
+   "note": "own agent; cost is Cathode's figure at its Pro plan price"
   }
  ]
 }

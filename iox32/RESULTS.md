@@ -4,7 +4,7 @@ Sorted by time. Time and cost are from each run's own log. The other columns are
 
 | Run | Model | Tool | Time | Cost | Track length | Tracks | Vias | Pours | Referee | DRC (violations + unconnected) | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| [cathode-pro_cathode](boards/cathode-pro_cathode) | Cathode Pro (Cathode's own model) | Cathode | 11.7 min | ~$4 | 954.4 mm | 449 | 35 | 2 | PASS | 0 + 0 | own agent; cost estimated from subscription credits |
+| [cathode-pro_cathode](boards/cathode-pro_cathode) | Cathode Pro (Cathode's own model) | Cathode | 11.7 min | $3.75 | 954.4 mm | 449 | 35 | 2 | PASS | 0 + 0 | own agent; cost is Cathode's figure at its Pro plan price |
 | [opus-5.5_backplane](boards/opus-5.5_backplane) | Claude Opus 5.5 | Backplane | 74.7 min | $17.16 | 625.0 mm | 259 | 57 | 3 | PASS | 0 + 0 | own agent |
 | [opus-5.5_tracemaker](boards/opus-5.5_tracemaker) | Claude Opus 5.5 | TraceMaker | 82.1 min | $12.49 | 843.9 mm | 504 | 75 | 2 | PASS | 0 + 0 |  |
 | [gemini-4-neon_plain-kicad](boards/gemini-4-neon_plain-kicad) | Gemini 4 Neon | Plain KiCad scripting | 96.3 min | $18.69 | 816.8 mm | 461 | 40 | 2 | PASS | 0 + 0 |  |
