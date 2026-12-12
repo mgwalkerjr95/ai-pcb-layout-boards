@@ -1,0 +1,34 @@
+(version 1)
+# Test rules from design.json (board.test_rules) that the Constraints page holds as one number,
+# while design.json gives one value for vias and another for plated holes of pads.
+
+(rule "plated pad hole to track"
+  (constraint hole_clearance (min 0.28mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole' && B.Type == 'Track'"))
+
+(rule "non-plated hole to copper"
+  (constraint hole_clearance (min 0.2mm))
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'NPTH, mechanical'"))
+
+(rule "via drill"
+  (constraint hole_size (min 0.2mm))
+  (condition "A.Type == 'Via'"))
+
+(rule "via ring"
+  (constraint annular_width (min 0.15mm))
+  (condition "A.Type == 'Via'"))
+
+(rule "pad hole to pad hole"
+  (constraint hole_to_hole (min 0.45mm))
+  (condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+# The USB-C receptacle's own land pattern (CNC Tech drawing C-ARA1-00-03): 0.40 mm holes in 0.65 mm lands on
+# 0.80 mm pitch. Its ring (0.125 mm) and its hole spacing (0.40 mm) are the maker's; these two rules accept them
+# for J1's own pads only. Nothing else is relaxed.
+(rule "J1 maker's land: ring"
+  (constraint annular_width (min 0.12mm))
+  (condition "A.Type == 'Pad' && A.memberOfFootprint('J1')"))
+
+(rule "J1 maker's land: hole spacing"
+  (constraint hole_to_hole (min 0.35mm))
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('J1') && B.memberOfFootprint('J1')"))

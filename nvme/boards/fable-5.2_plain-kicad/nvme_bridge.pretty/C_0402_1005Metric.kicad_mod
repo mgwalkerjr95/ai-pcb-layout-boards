@@ -1,0 +1,13 @@
+(footprint "C_0402_1005Metric"
+  (version 20260206)
+  (generator "kit")
+  (layer "F.Cu")
+  (descr "C_0402_1005Metric. Land pattern: KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)")
+  (property "Reference" "REF**" (at 0 -1.26 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (property "Value" "C_0402_1005Metric" (at 0 1.26 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (attr smd)
+  (fp_rect (start -0.91 -0.46) (end 0.91 0.46) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+  (fp_rect (start -0.5 -0.25) (end 0.5 0.25) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab"))
+  (pad "1" smd roundrect (at -0.48 0) (size 0.56 0.62) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25))
+  (pad "2" smd roundrect (at 0.48 0) (size 0.56 0.62) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.25))
+)

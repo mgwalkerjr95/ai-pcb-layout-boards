@@ -1,0 +1,18 @@
+$ python3 judge/referee.py --kicad nvme_bridge.kicad_pcb --finished
+== kicad: nvme_bridge.kicad_pcb
+   58 parts, 310 pads, 47 nets, 4 copper layers, outline 110.000 x 28.000 mm
+   copper drawn: 682 tracks, 213 vias, 10 zones/pours
+   unrouted connections (KiCad DRC): 0
+PASS (kicad): parts, pads, nets, outline, layers, fixed parts and sides equal design.json; every part inside the outline, no courtyard overlap
+PASS
+(exit 0)
+
+$ python3 judge/same_rules_drc.py --kicad nvme_bridge.kicad_pcb
+== same-rules DRC: kicad nvme_bridge.kicad_pcb
+   rules from judge/test_rules.json: clearance 0.1, track 0.1, via diameter 0.5, hole 0.2, edge 0.2, hole clearance 0.2, hole to hole 0.2; Default class clearance/track/via/drill 0.1/0.15/0.5/0.2; plus the custom rules in its .kicad_dru
+   board: 4 copper layers, 58 footprints, 682 tracks, 213 vias, 10 zones
+   violations by type: none
+   unconnected items: 0
+   set aside by the filters: nothing
+TOTAL: 0 violations + 0 unconnected = 0
+(exit 0)

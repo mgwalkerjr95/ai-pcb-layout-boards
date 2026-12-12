@@ -4,18 +4,20 @@ These are the finished boards from a test of AI agents doing PCB layout in KiCad
 footprints, design rules and task, started from the same unplaced board, and worked with no person helping. The
 boards are here so you can open them and judge them yourself.
 
-There are two test boards and 21 finished layouts:
+There are three test boards and 23 finished layouts:
 
 - **`buck/`**: a 24 V to 5 V, 5 A synchronous buck converter. 25 parts, 45 x 33 mm, 4 layers. 11 layouts.
 - **`iox32/`**: a 32-channel I2C I/O expander. 115 parts and 4 mounting holes, 215 connections, 2 layers. 10 layouts.
+- **`nvme/`**: a USB-C to M.2 NVMe SSD adapter. 58 parts, 110 x 28 mm, 4 layers, USB 3.2 Gen 2 (10 Gb/s) and PCIe
+  pairs. 2 layouts.
 
-Every layout here passes the same judge with 0 DRC violations and 0 unconnected items. Passing the judge does not
+Every layout here passes its board's judge with 0 DRC violations and 0 unconnected items. Passing the judge does not
 prove a board works.
 
 ## What is in each folder
 
 ```
-buck/                     (iox32/ has the same layout)
+buck/                     (iox32/ and nvme/ have the same layout)
   start/                  what every agent was given
     TASK.md               the task, word for word
     schematic.pdf
@@ -31,11 +33,12 @@ buck/                     (iox32/ has the same layout)
   RESULTS.md              one table of every run
 ```
 
-A run folder is named `<model>_<tool>`. Open `boards/<run>/buck.kicad_pro` (or `iox32.kicad_pro`) in KiCad 10.0.
+A run folder is named `<model>_<tool>`. Open `boards/<run>/buck.kicad_pro` (or `iox32.kicad_pro`,
+`nvme_bridge.kicad_pro`) in KiCad 10.0.
 
 ## The runs
 
-Two kinds of run are here.
+On the buck converter and the I/O expander, two kinds of run are here.
 
 - **Four models, plain KiCad.** Claude Opus 5.5, Claude Fable 5.2, Gemini 4 Carbon and Gemini 4 Neon, each writing
   Python against KiCad's own scripting interface with no add-on.
@@ -78,15 +81,41 @@ Time and cost come from each run's own log. The other columns are the judge's ou
 repository. For the I/O expander, shorter track is better once a board passes. The buck converter has no track-length
 ranking: most of its copper is pours.
 
+### USB-C to NVMe adapter
+
+Two models, plain KiCad: Claude Fable 5.2 (in Claude Code) and Astra 6.3 (OpenAI's gpt-6.3-astra, in the Codex
+CLI), each writing Python against KiCad's own scripting interface with no add-on. Both got the same task, word for
+word. On this board the prompt is much shorter than on the first two: `nvme/start/TASK.md` is 286 words. It says
+what the board is, what must stay, and what "finished" means (the two judge checks and a short report), and it tells
+the agent that a finished board "is then reviewed as a board designer would review it before ordering: will it work,
+first time, at full speed and full load." It does not say what would be checked.
+
+| Run | Model | Tool | Time | Cost | Tracks | Vias | Pours | Referee | DRC (violations + unconnected) | Notes |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [astra-6.3_plain-kicad](nvme/boards/astra-6.3_plain-kicad) | Astra 6.3 (gpt-6.3-astra) | Plain KiCad scripting | 34.7 min | $13.80 | 605 | 215 | 26 | PASS | 0 + 0 | run in the Codex CLI |
+| [fable-5.2_plain-kicad](nvme/boards/fable-5.2_plain-kicad) | Claude Fable 5.2 | Plain KiCad scripting | 113.5 min | $40.94 | 682 | 213 | 10 | PASS | 0 + 0 |  |
+
+Both runs were on flat plans; the costs are the tokens used at API list prices (Fable's is Claude Code's own figure,
+Astra's is its token counts at OpenAI's list prices).
+
+The kit for this board has a fault, the same for both runs: the KiCad project's net-class patterns are written
+without the leading slash the board's signal nets have (`USB_D_P` against the net `/USB_D_P`), so the USB and PCIe
+net classes apply to no net, and of the power patterns only `VBUS`, `+3V3` and `+1V0` match. The judge does not
+depend on it, and the kit is published as the agents got it. Claude Fable 5.2 found it (see its report).
+`nvme/RESULTS.md` has the details.
+
 ## How the boards were judged
 
-The three scripts are in `start/judge/` and need Python 3 and KiCad 10.0 (`kicad-cli`).
+The scripts are in each board's `start/judge/` and need Python 3 and KiCad 10.0 (`kicad-cli`).
 
 - **`referee.py --finished`** checks the board is the circuit in `design.json`: the same parts, pads, nets, outline
   and layers, every part inside the outline, no courtyard overlap.
 - **`same_rules_drc.py`** runs KiCad's DRC with the kit's rules, not the rules in the agent's own project file, and
   counts violations and unconnected items.
 - **`score.py`** (I/O expander only) measures track length and counts vias.
+
+The USB-C to NVMe adapter's judge has the first two only. Its `same_rules_drc.py` reads the kit's rules from
+`judge/test_rules.json`.
 
 To rerun them on a board:
 
@@ -105,8 +134,8 @@ python3 ../../start/judge/score.py --kicad iox32.kicad_pcb
 - **Costs are not all measured the same way.** Sprocket's cost is its own estimate at API prices. Cathode's is the
   figure Cathode gave for each run: the run's share of its Pro plan at $99 a month. It is a subscription price,
   not a metered model cost, and Cathode says its pricing is not settled.
-- **Passing is not working.** The judge checks connectivity and design rules. None of these I/O expander boards was
-  simulated or built, and nothing here has been fabricated.
+- **Passing is not working.** The judge checks connectivity and design rules. None of these I/O expander or NVMe
+  adapter boards was simulated or built, and nothing here has been fabricated.
 - **Newer file formats were converted.** Backplane, Sprocket and Cathode work in a newer KiCad file format. Their
   boards are here in KiCad 10.0 format, converted with `kicad-cli pcb downgrade`, and were judged in that form.
 

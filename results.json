@@ -327,5 +327,37 @@
    "cost_approx": false,
    "note": "own agent; cost is Cathode's figure at its Pro plan price"
   }
+ ],
+ "nvme": [
+  {
+   "referee": "PASS",
+   "tracks": 682,
+   "vias": 213,
+   "zones": 10,
+   "violations": 0,
+   "unconnected": 0,
+   "slug": "fable-5.2_plain-kicad",
+   "model": "Claude Fable 5.2",
+   "tool": "Plain KiCad scripting",
+   "time_min": 113.51,
+   "cost_usd": 40.94,
+   "cost_approx": false,
+   "note": ""
+  },
+  {
+   "referee": "PASS",
+   "tracks": 605,
+   "vias": 215,
+   "zones": 26,
+   "violations": 0,
+   "unconnected": 0,
+   "slug": "astra-6.3_plain-kicad",
+   "model": "Astra 6.3 (gpt-6.3-astra)",
+   "tool": "Plain KiCad scripting",
+   "time_min": 34.7,
+   "cost_usd": 13.8,
+   "cost_approx": false,
+   "note": "run in the Codex CLI"
+  }
  ]
 }

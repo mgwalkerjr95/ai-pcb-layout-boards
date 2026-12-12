@@ -1,0 +1,5878 @@
+{
+ "title": "KiCad vs tscircuit, round 4: a USB-C to M.2 NVMe SSD bridge (JMicron JMS583) for a 2280 SSD",
+ "version": "4.0, 2026-12-10",
+ "conventions": {
+  "units": "millimetres",
+  "axes": "Seen from the top of the board. +x to the right, +y UP. Board origin (0, 0) is the lower-left corner of the outline. KiCad's y axis points down: in KiCad, y_kicad = 28.0 - y for board positions and y_kicad = -y for pad positions inside a footprint.",
+  "rotation": "degrees, counter-clockwise seen from the top, about the part origin (KiCad's on-screen rotation is the same sense).",
+  "part_origin": "The footprint origin (KiCad's) of each part.",
+  "pads": "x, y = pad centre relative to the part origin at rotation 0; width along x, height along y. shape: rect, roundrect (corner_ratio of the smaller side), circle, oval (a slot-shaped pad). Pads with the same name are one pin. type: smd, thru_hole (plated; drill = a diameter or [width, height] for an oval hole; drill_offset = the hole's offset from the pad centre) or np_thru_hole (a non-plated hole with no copper, on no net, name empty).",
+  "courtyard": "[x_min, y_min, x_max, y_max] relative to the part origin at rotation 0.",
+  "pin_reference": "'REF.PAD' as used in nets, for example U1.17.",
+  "fixed": "Board position {x, y, rotation} of the part origin for parts placed before the run; null = free.",
+  "serves": "For a decoupling capacitor: the pin it decouples ('J2.3V3' = the socket's 3.3 V pins)."
+ },
+ "board": {
+  "outline": {
+   "shape": "rectangle",
+   "x_min": 0.0,
+   "y_min": 0.0,
+   "x_max": 110.0,
+   "y_max": 28.0,
+   "width_mm": 110.0,
+   "height_mm": 28.0,
+   "note": "28 mm wide: a 22 mm M.2 card plus room each side. 110 mm long: the USB-C receptacle at the left edge, the parts area, the M.2 socket, then 79.75 mm of card to the standoff and 3 mm to the right edge (DESIGN.md section 2)."
+  },
+  "layers": 4,
+  "thickness_mm": 1.6,
+  "parts_side": "top only",
+  "layer_use": "Free: the stackup is given; which inner layer carries which plane is the layout's choice.",
+  "stackup": {
+   "name": "JLCPCB JLC04161H-7628, 4 layers, 1.6 mm",
+   "source": "https://jlcpcb.com/impedance (read 2026-12-10): JLC04161H-7628 layer table; solder mask values from the same page's calculator notes",
+   "layers": [
+    {
+     "name": "F.Mask",
+     "type": "solder mask",
+     "thickness_mm": 0.0152,
+     "permittivity": 3.8
+    },
+    {
+     "name": "F.Cu",
+     "type": "copper",
+     "thickness_mm": 0.035,
+     "copper_oz": 1.0
+    },
+    {
+     "name": "prepreg 1",
+     "type": "dielectric",
+     "material": "7628",
+     "thickness_mm": 0.2104,
+     "permittivity": 4.4,
+     "loss_tangent": 0.02,
+     "assumed": {
+      "loss_tangent": "KiCad's FR-4 default; JLCPCB gives none"
+     }
+    },
+    {
+     "name": "In1.Cu",
+     "type": "copper",
+     "thickness_mm": 0.0152,
+     "copper_oz": 0.5
+    },
+    {
+     "name": "core",
+     "type": "dielectric",
+     "material": "FR-4",
+     "thickness_mm": 1.065,
+     "permittivity": 4.6,
+     "loss_tangent": 0.02,
+     "assumed": {
+      "loss_tangent": "KiCad's FR-4 default; JLCPCB gives none"
+     }
+    },
+    {
+     "name": "In2.Cu",
+     "type": "copper",
+     "thickness_mm": 0.0152,
+     "copper_oz": 0.5
+    },
+    {
+     "name": "prepreg 2",
+     "type": "dielectric",
+     "material": "7628",
+     "thickness_mm": 0.2104,
+     "permittivity": 4.4,
+     "loss_tangent": 0.02,
+     "assumed": {
+      "loss_tangent": "KiCad's FR-4 default; JLCPCB gives none"
+     }
+    },
+    {
+     "name": "B.Cu",
+     "type": "copper",
+     "thickness_mm": 0.035,
+     "copper_oz": 1.0
+    },
+    {
+     "name": "B.Mask",
+     "type": "solder mask",
+     "thickness_mm": 0.0152,
+     "permittivity": 3.8
+    }
+   ],
+   "sum_of_layers_mm": 1.6008
+  },
+  "impedance": {
+   "method": "2D finite-difference field solver, quasi-static (spec/tools/impedance_fd.py): outer-layer edge-coupled microstrip over the adjacent plane, 0.2104 mm 7628 prepreg (Er 4.4), 0.035 mm copper with trapezoid edges (top 0.018 mm narrower, JLCPCB's etch note), solder mask Er 3.8 (0.015 mm over the track, 0.030 mm over bare laminate). Checked against Hammerstad-Jensen for a single microstrip without mask: within 1 %.",
+   "status": "calculated, not measured",
+   "usb_90_ohm": {
+    "width_mm": 0.19,
+    "gap_mm": 0.1,
+    "calculated_ohm": 92.0,
+    "note": "89 Ohm if the outer copper is 1.6 mil as plated (JLCPCB's calculator note); 92 Ohm at 35 um"
+   },
+   "pcie_85_ohm": {
+    "width_mm": 0.23,
+    "gap_mm": 0.1,
+    "calculated_ohm": 86.1,
+    "note": "83.6 Ohm at 1.6 mil copper"
+   },
+   "applies_to": "F.Cu over In1.Cu, and B.Cu over In2.Cu, when that inner layer is a solid plane under the pair. Inner-layer (stripline) widths were not calculated."
+  },
+  "test_rules": {
+   "purpose": "The rule set the kit carries and the finished board is judged by (KiCad DRC with these rules). JLCPCB's 4-layer minimums, rounded up to round numbers.",
+   "min_track_width_mm": 0.1,
+   "min_clearance_mm": 0.1,
+   "min_via_drill_mm": 0.2,
+   "min_via_diameter_mm": 0.5,
+   "min_via_annular_ring_mm": 0.15,
+   "via_note": "A 0.5 / 0.2 mm via: JLCPCB's preferred 0.2 mm via hole with a 0.15 mm ring, the absolute minimum ring on its capabilities page.",
+   "min_copper_to_board_edge_mm": 0.2,
+   "min_hole_to_hole_mm": {
+    "via": 0.2,
+    "pad": 0.45
+   },
+   "min_via_to_track_mm": 0.2,
+   "min_pth_to_track_mm": 0.28,
+   "min_npth_to_track_mm": 0.2,
+   "exceptions": "None of these is relaxed for any part."
+  },
+  "design_rules": {
+   "source": "https://jlcpcb.com/capabilities/pcb-capabilities (read 2026-12-10), multilayer values",
+   "min_track_width_mm": 0.09,
+   "min_clearance_mm": 0.09,
+   "min_via_drill_mm": 0.15,
+   "min_via_diameter_mm": 0.25,
+   "recommended_via_drill_mm": 0.2,
+   "min_hole_to_hole_mm": {
+    "via": 0.2,
+    "pad": 0.45
+   },
+   "min_via_to_track_mm": 0.2,
+   "min_pth_to_track_mm": 0.28,
+   "recommended_pth_to_track_mm": 0.35,
+   "min_copper_to_board_edge_mm": 0.2,
+   "outer_copper": "1 oz finished (35 um)",
+   "inner_copper": "0.5 oz (15.2 um)",
+   "role": "Reference only: JLCPCB's published minimums. The kit carries test_rules."
+  },
+  "rails": {
+   "VBUS": "5 V from USB-C, up to about 2.3 A",
+   "+3V3": "3.3 V from U2 (TPS563201), up to 3 A to the SSD (M.2 3.3 V pins)",
+   "+1V0": "1.0 V from the JMS583's own buck (LXO, L1), about 0.66 A",
+   "AVDD33": "the JMS583's internal LDO output; its own capacitor only"
+  },
+  "keepouts": [
+   {
+    "name": "under the SSD",
+    "layers": [
+     "F.Cu"
+    ],
+    "polygon": [
+     [
+      32.1,
+      2.35
+     ],
+     [
+      107.5,
+      2.35
+     ],
+     [
+      107.5,
+      11.3
+     ],
+     [
+      104.3,
+      11.3
+     ],
+     [
+      104.3,
+      16.7
+     ],
+     [
+      107.5,
+      16.7
+     ],
+     [
+      107.5,
+      25.65
+     ],
+     [
+      32.1,
+      25.65
+     ]
+    ],
+    "not_allowed": [
+     "footprints"
+    ],
+    "why": "The M.2 socket is the 3.2 mm stack-height type (H3.2), for double-sided SSDs. Spec Figure 60 leaves 0.10 mm or less between the board and the parts under a double-sided card, so no part may sit under the card. The area is the card (22 +/- 0.15 mm wide, from the socket to its end at the standoff) plus 0.5 mm, less a square around the standoff H1. Tracks, vias and copper pours are allowed under the card."
+   }
+  ]
+ },
+ "parts": [
+  {
+   "ref": "J1",
+   "value": "USB-C receptacle",
+   "rating": null,
+   "mpn": "C-ARA1-AK512",
+   "maker": "CNC Tech",
+   "lcsc": null,
+   "description": "USB Type-C receptacle, 24 contacts, full featured (USB 3.2 Gen 2), right angle, top mount",
+   "datasheet": "sources/cnctech_c-ara1/C-ARA1-AK512.pdf",
+   "package": "USB_C_Receptacle_CNCTech_C-ARA1-AK51X",
+   "body": [
+    9.4,
+    10.47
+   ],
+   "height": 3.61,
+   "pads": [
+    {
+     "name": "A1",
+     "x": -2.75,
+     "y": 3.31,
+     "width": 0.3,
+     "height": 0.7,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "A2",
+     "x": -2.25,
+     "y": 3.31,
+     "width": 0.3,
+     "height": 0.7,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "A3",
+     "x": -1.75,
+     "y": 3.31,
+     "width": 0.3,
+     "height": 0.7,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "A4",
+     "x": -1.25,
+     "y": 3.31,
+     "width": 0.3,
+     "height": 0.7,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "A5",
+     "x": -0.75,
+     "y": 3.31,
+     "width": 0.3,
+     "height": 0.7,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "A6",
+     "x": -0.25,
+     "y": 3.31,
+     "width": 0.3,
+     "height": 0.7,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "A7",
+     "x": 0.25,
+     "y": 3.31,
+     "width": 0.3,
+     "height": 0.7,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "A8",
+     "x": 0.75,
+     "y": 3.31,
+     "width": 0.3,
+     "height": 0.7,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "A9",
+     "x": 1.25,
+     "y": 3.31,
+     "width": 0.3,
+     "height": 0.7,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "A10",
+     "x": 1.75,
+     "y": 3.31,
+     "width": 0.3,
+     "height": 0.7,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "A11",
+     "x": 2.25,
+     "y": 3.31,
+     "width": 0.3,
+     "height": 0.7,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "A12",
+     "x": 2.75,
+     "y": 3.31,
+     "width": 0.3,
+     "height": 0.7,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "B1",
+     "x": 2.8,
+     "y": 2.2,
+     "width": 0.65,
+     "height": 0.65,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 0.4,
+     "plated": true
+    },
+    {
+     "name": "B2",
+     "x": 2.4,
+     "y": 1.3,
+     "width": 0.65,
+     "height": 0.65,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 0.4,
+     "plated": true
+    },
+    {
+     "name": "B3",
+     "x": 1.6,
+     "y": 1.3,
+     "width": 0.65,
+     "height": 0.65,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 0.4,
+     "plated": true
+    },
+    {
+     "name": "B4",
+     "x": 1.2,
+     "y": 2.2,
+     "width": 0.65,
+     "height": 0.65,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 0.4,
+     "plated": true
+    },
+    {
+     "name": "B5",
+     "x": 0.8,
+     "y": 1.3,
+     "width": 0.65,
+     "height": 0.65,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 0.4,
+     "plated": true
+    },
+    {
+     "name": "B6",
+     "x": 0.4,
+     "y": 2.2,
+     "width": 0.65,
+     "height": 0.65,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 0.4,
+     "plated": true
+    },
+    {
+     "name": "B7",
+     "x": -0.4,
+     "y": 2.2,
+     "width": 0.65,
+     "height": 0.65,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 0.4,
+     "plated": true
+    },
+    {
+     "name": "B8",
+     "x": -0.8,
+     "y": 1.3,
+     "width": 0.65,
+     "height": 0.65,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 0.4,
+     "plated": true
+    },
+    {
+     "name": "B9",
+     "x": -1.2,
+     "y": 2.2,
+     "width": 0.65,
+     "height": 0.65,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 0.4,
+     "plated": true
+    },
+    {
+     "name": "B10",
+     "x": -1.6,
+     "y": 1.3,
+     "width": 0.65,
+     "height": 0.65,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 0.4,
+     "plated": true
+    },
+    {
+     "name": "B11",
+     "x": -2.4,
+     "y": 1.3,
+     "width": 0.65,
+     "height": 0.65,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 0.4,
+     "plated": true
+    },
+    {
+     "name": "B12",
+     "x": -2.8,
+     "y": 2.2,
+     "width": 0.65,
+     "height": 0.65,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 0.4,
+     "plated": true
+    },
+    {
+     "name": "SH",
+     "x": -4.575,
+     "y": -2.0,
+     "width": 0.95,
+     "height": 2.28,
+     "shape": "oval",
+     "type": "thru_hole",
+     "drill": [
+      0.55,
+      1.6
+     ],
+     "drill_offset": [
+      0.0,
+      0.14
+     ],
+     "plated": true
+    },
+    {
+     "name": "SH",
+     "x": -4.39,
+     "y": 1.05,
+     "width": 1.33,
+     "height": 1.98,
+     "shape": "oval",
+     "type": "thru_hole",
+     "drill": [
+      0.93,
+      1.58
+     ],
+     "plated": true
+    },
+    {
+     "name": "SH",
+     "x": -4.295,
+     "y": 3.03,
+     "width": 0.95,
+     "height": 1.8,
+     "shape": "oval",
+     "type": "thru_hole",
+     "drill": [
+      0.55,
+      1.4
+     ],
+     "plated": true
+    },
+    {
+     "name": "SH",
+     "x": -3.375,
+     "y": 4.095,
+     "width": 0.7,
+     "height": 0.35,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "SH",
+     "x": 3.375,
+     "y": 4.095,
+     "width": 0.7,
+     "height": 0.35,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "SH",
+     "x": 4.295,
+     "y": 3.03,
+     "width": 0.95,
+     "height": 1.8,
+     "shape": "oval",
+     "type": "thru_hole",
+     "drill": [
+      0.55,
+      1.4
+     ],
+     "plated": true
+    },
+    {
+     "name": "SH",
+     "x": 4.39,
+     "y": 1.05,
+     "width": 1.33,
+     "height": 1.98,
+     "shape": "oval",
+     "type": "thru_hole",
+     "drill": [
+      0.93,
+      1.58
+     ],
+     "plated": true
+    },
+    {
+     "name": "SH",
+     "x": 4.575,
+     "y": -2.0,
+     "width": 0.95,
+     "height": 2.28,
+     "shape": "oval",
+     "type": "thru_hole",
+     "drill": [
+      0.55,
+      1.6
+     ],
+     "drill_offset": [
+      0.0,
+      0.14
+     ],
+     "plated": true
+    }
+   ],
+   "courtyard": [
+    -5.31,
+    -6.5,
+    5.31,
+    4.52
+   ],
+   "land_pattern_source": "KiCad 10 standard library Connector_USB:USB_C_Receptacle_CNCTech_C-ARA1-AK51X, pads and courtyard unchanged (read from the .kicad_mod by build_design.py). Checked against CNCTech drawing C-ARA1-00-03 rev X1 (sources/cnctech_c-ara1/C-ARA1-AK512.pdf sheet 2, 'Recommended PCB layout'): 12 SMD pads 0.30 x 0.70 at 0.50 pitch; 12 holes 0.40 in 0.65 lands, two rows 0.90 apart, 0.80 pitch, staggered by 0.40; shell holes 0.55 x 1.40 (land 0.95 x 1.80), 0.93 x 1.58 (land 1.33 x 1.98), 0.55 x 1.60 (land 0.95 x 2.28); two 0.70 x 0.35 shell pads 6.75 apart; PCB edge 3.25 in front of the front shell holes",
+   "pin1": "A1-A12 the rear SMD row (A1 at -x); B1-B12 two staggered rows of plated holes in front of it; SH = the shell (8 pads, one pin). The receptacle opening faces -y at rotation 0; KiCad's 'PCB Edge' line is at y = -5.25 (design frame), so the shell overhangs the edge by about 1 mm, as the maker's drawing shows",
+   "fixed": {
+    "x": 5.25,
+    "y": 14.0,
+    "rotation": 270
+   }
+  },
+  {
+   "ref": "J2",
+   "value": "M.2 Key M socket",
+   "rating": null,
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "M.2 Socket 3 (Key M) for a PCIe NVMe SSD, type 2280, top mount, 3.2 mm stack height (H3.2). Maker not fixed: any socket with the spec's Figure 61 land pattern",
+   "datasheet": "sources/m2_spec_rev1.1/PCI_Express_M.2_Specification_Rev1.1.pdf",
+   "package": "M.2_Socket3_KeyM_TopMount_H3.2",
+   "body": [
+    22.0,
+    7.0
+   ],
+   "height": 3.2,
+   "pads": [
+    {
+     "name": "1",
+     "x": -9.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -9.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": -8.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": -8.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": -8.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "6",
+     "x": -8.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "7",
+     "x": -7.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "8",
+     "x": -7.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "9",
+     "x": -7.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "10",
+     "x": -7.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "11",
+     "x": -6.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "12",
+     "x": -6.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "13",
+     "x": -6.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "14",
+     "x": -6.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "15",
+     "x": -5.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "16",
+     "x": -5.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "17",
+     "x": -5.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "18",
+     "x": -5.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "19",
+     "x": -4.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "20",
+     "x": -4.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "21",
+     "x": -4.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "22",
+     "x": -4.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "23",
+     "x": -3.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "24",
+     "x": -3.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "25",
+     "x": -3.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "26",
+     "x": -3.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "27",
+     "x": -2.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "28",
+     "x": -2.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "29",
+     "x": -2.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "30",
+     "x": -2.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "31",
+     "x": -1.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "32",
+     "x": -1.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "33",
+     "x": -1.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "34",
+     "x": -1.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "35",
+     "x": -0.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "36",
+     "x": -0.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "37",
+     "x": -0.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "38",
+     "x": 0.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "39",
+     "x": 0.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "40",
+     "x": 0.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "41",
+     "x": 0.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "42",
+     "x": 1.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "43",
+     "x": 1.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "44",
+     "x": 1.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "45",
+     "x": 1.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "46",
+     "x": 2.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "47",
+     "x": 2.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "48",
+     "x": 2.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "49",
+     "x": 2.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "50",
+     "x": 3.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "51",
+     "x": 3.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "52",
+     "x": 3.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "53",
+     "x": 3.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "54",
+     "x": 4.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "55",
+     "x": 4.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "56",
+     "x": 4.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "57",
+     "x": 4.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "58",
+     "x": 5.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "67",
+     "x": 7.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "68",
+     "x": 7.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "69",
+     "x": 7.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "70",
+     "x": 8.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "71",
+     "x": 8.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "72",
+     "x": 8.5,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "73",
+     "x": 8.75,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "74",
+     "x": 9.0,
+     "y": -3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "75",
+     "x": 9.25,
+     "y": 3.775,
+     "width": 0.3,
+     "height": 1.55,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "76",
+     "x": -10.35,
+     "y": 3.0,
+     "width": 1.2,
+     "height": 2.75,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "77",
+     "x": 10.35,
+     "y": 3.0,
+     "width": 1.2,
+     "height": 2.75,
+     "shape": "rect",
+     "type": "smd"
+    },
+    {
+     "name": "",
+     "x": -10.0,
+     "y": -1.5,
+     "width": 1.1,
+     "height": 1.1,
+     "shape": "circle",
+     "type": "np_thru_hole",
+     "drill": 1.1,
+     "plated": false
+    },
+    {
+     "name": "",
+     "x": 10.0,
+     "y": -1.5,
+     "width": 1.6,
+     "height": 1.6,
+     "shape": "circle",
+     "type": "np_thru_hole",
+     "drill": 1.6,
+     "plated": false
+    }
+   ],
+   "courtyard": [
+    -11.2,
+    -4.8,
+    11.2,
+    4.8
+   ],
+   "land_pattern_source": "Built from sources/m2_spec_rev1.1/PCI_Express_M.2_Specification_Rev1.1.pdf, Figure 61 (recommended land pattern, top-mount connector): 67 contacts 0.30 x 1.55 mm on 0.50 mm pitch per row, the rows 7.55 mm apart centre to centre and offset 0.25 mm; Key M removes pins 59-66; two mounting tabs; two locating posts. It matches the LOTES APCI0113 footprint in sources/cartouche_jms583_github/ pad for pad. Courtyard: pads plus 0.25 mm",
+   "pin1": "odd pins (1, 3, ... 75) in the row at +y, pin 1 at -x; even pins (2 ... 74) in the row at -y; the card lies toward -y at rotation 0 (on the board: toward +x)",
+   "fixed": {
+    "x": 27.25,
+    "y": 14.0,
+    "rotation": 90
+   }
+  },
+  {
+   "ref": "H1",
+   "value": "M.2 standoff",
+   "rating": null,
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Plated M2 hole for the 2280 card's standoff and screw, on GND",
+   "datasheet": null,
+   "package": "MountingHole_2.2mm_M2_Pad",
+   "body": [
+    4.4,
+    4.4
+   ],
+   "height": 0.0,
+   "pads": [
+    {
+     "name": "1",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 4.4,
+     "height": 4.4,
+     "shape": "circle",
+     "type": "thru_hole",
+     "drill": 2.2,
+     "plated": true
+    }
+   ],
+   "courtyard": [
+    -2.45,
+    -2.45,
+    2.45,
+    2.45
+   ],
+   "land_pattern_source": "KiCad 10 standard library MountingHole:MountingHole_2.2mm_M2_Pad, pads and courtyard unchanged (read from the .kicad_mod by build_design.py). KiCad's courtyard is a 2.45 mm circle; design.json holds rectangles, so here it is the square around that circle",
+   "pin1": "one plated pad, '1', on GND: the M.2 card's standoff and screw",
+   "fixed": {
+    "x": 107.0,
+    "y": 14.0,
+    "rotation": 0
+   }
+  },
+  {
+   "ref": "U1",
+   "value": "JMS583",
+   "rating": null,
+   "mpn": "JMS583",
+   "maker": "JMicron",
+   "lcsc": null,
+   "description": "USB 3.2 Gen 2 to PCIe Gen 3 x2 NVMe bridge (used here at x1), built-in Type-C CC detection and mux, built-in 5 V to 1.0 V buck and 5 V to 3.3 V LDO",
+   "datasheet": "sources/jms583_datasheet_wpg/JMS583_Datasheet_Rev1.0.pdf",
+   "package": "JMicron_QFN-64-1EP_8x8mm_P0.4mm_EP4.46mm",
+   "body": [
+    8.0,
+    8.0
+   ],
+   "height": 0.85,
+   "pads": [
+    {
+     "name": "1",
+     "x": -3.95,
+     "y": 3.0,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -3.95,
+     "y": 2.6,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": -3.95,
+     "y": 2.2,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": -3.95,
+     "y": 1.8,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": -3.95,
+     "y": 1.4,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "6",
+     "x": -3.95,
+     "y": 1.0,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "7",
+     "x": -3.95,
+     "y": 0.6,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "8",
+     "x": -3.95,
+     "y": 0.2,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "9",
+     "x": -3.95,
+     "y": -0.2,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "10",
+     "x": -3.95,
+     "y": -0.6,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "11",
+     "x": -3.95,
+     "y": -1.0,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "12",
+     "x": -3.95,
+     "y": -1.4,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "13",
+     "x": -3.95,
+     "y": -1.8,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "14",
+     "x": -3.95,
+     "y": -2.2,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "15",
+     "x": -3.95,
+     "y": -2.6,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "16",
+     "x": -3.95,
+     "y": -3.0,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "17",
+     "x": -3.0,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "18",
+     "x": -2.6,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "19",
+     "x": -2.2,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "20",
+     "x": -1.8,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "21",
+     "x": -1.4,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "22",
+     "x": -1.0,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "23",
+     "x": -0.6,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "24",
+     "x": -0.2,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "25",
+     "x": 0.2,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "26",
+     "x": 0.6,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "27",
+     "x": 1.0,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "28",
+     "x": 1.4,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "29",
+     "x": 1.8,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "30",
+     "x": 2.2,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "31",
+     "x": 2.6,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "32",
+     "x": 3.0,
+     "y": -3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "33",
+     "x": 3.95,
+     "y": -3.0,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "34",
+     "x": 3.95,
+     "y": -2.6,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "35",
+     "x": 3.95,
+     "y": -2.2,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "36",
+     "x": 3.95,
+     "y": -1.8,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "37",
+     "x": 3.95,
+     "y": -1.4,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "38",
+     "x": 3.95,
+     "y": -1.0,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "39",
+     "x": 3.95,
+     "y": -0.6,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "40",
+     "x": 3.95,
+     "y": -0.2,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "41",
+     "x": 3.95,
+     "y": 0.2,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "42",
+     "x": 3.95,
+     "y": 0.6,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "43",
+     "x": 3.95,
+     "y": 1.0,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "44",
+     "x": 3.95,
+     "y": 1.4,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "45",
+     "x": 3.95,
+     "y": 1.8,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "46",
+     "x": 3.95,
+     "y": 2.2,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "47",
+     "x": 3.95,
+     "y": 2.6,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "48",
+     "x": 3.95,
+     "y": 3.0,
+     "width": 0.8,
+     "height": 0.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "49",
+     "x": 3.0,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "50",
+     "x": 2.6,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "51",
+     "x": 2.2,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "52",
+     "x": 1.8,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "53",
+     "x": 1.4,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "54",
+     "x": 1.0,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "55",
+     "x": 0.6,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "56",
+     "x": 0.2,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "57",
+     "x": -0.2,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "58",
+     "x": -0.6,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "59",
+     "x": -1.0,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "60",
+     "x": -1.4,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "61",
+     "x": -1.8,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "62",
+     "x": -2.2,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "63",
+     "x": -2.6,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "64",
+     "x": -3.0,
+     "y": 3.95,
+     "width": 0.2,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "65",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 4.46,
+     "height": 4.46,
+     "shape": "rect",
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -4.6,
+    -4.6,
+    4.6,
+    4.6
+   ],
+   "land_pattern_source": "Signal pads: KiCad 10 Package_DFN_QFN:QFN-64-1EP_8x8mm_P0.4mm_EP6.5x6.5mm (0.80 x 0.20 mm roundrect, centres 3.95 mm from the middle), checked against sources/jms583_datasheet_wpg/JMS583_Datasheet_Rev1.0.pdf Figure 2 (b 0.20 nom, L 0.40 nom, e 0.40, D = E = 8.00). Exposed pad 65: the datasheet's D2 = E2 = 4.46 mm nominal (KiCad's 6.5 mm pad is for a different die pad). Courtyard: KiCad's",
+   "pin1": "pin 1 at the top of the left side (KiCad's standard numbering, counter-clockwise seen from the top): 1-16 down the left, 17-32 along the bottom left to right, 33-48 up the right, 49-64 along the top right to left; 65 = exposed pad. The datasheet's Figure 3 draws the same package turned 90 degrees (pin 1 at the left of the bottom row), also counter-clockwise",
+   "fixed": null
+  },
+  {
+   "ref": "U2",
+   "value": "TPS563201",
+   "rating": null,
+   "mpn": "TPS563201DDCR",
+   "maker": "Texas Instruments",
+   "lcsc": null,
+   "description": "3 A synchronous buck, 4.5-17 V in, SOT-23-6 (DDC): 5 V to 3.3 V for the SSD and the flash",
+   "datasheet": "sources/ti_tps563201/tps563201.pdf",
+   "package": "TSOT-23-6",
+   "body": [
+    1.6,
+    2.9
+   ],
+   "height": 1.0,
+   "pads": [
+    {
+     "name": "1",
+     "x": -1.1375,
+     "y": 0.95,
+     "width": 1.325,
+     "height": 0.6,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -1.1375,
+     "y": 0.0,
+     "width": 1.325,
+     "height": 0.6,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": -1.1375,
+     "y": -0.95,
+     "width": 1.325,
+     "height": 0.6,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": 1.1375,
+     "y": -0.95,
+     "width": 1.325,
+     "height": 0.6,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": 1.1375,
+     "y": 0.0,
+     "width": 1.325,
+     "height": 0.6,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "6",
+     "x": 1.1375,
+     "y": 0.95,
+     "width": 1.325,
+     "height": 0.6,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -2.05,
+    -1.7,
+    2.05,
+    1.7
+   ],
+   "land_pattern_source": "KiCad 10 standard library Package_TO_SOT_SMD:TSOT-23-6, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pin 1 top-left; 1-3 down the left side, 4-6 up the right side (pin 6 opposite pin 1)",
+   "fixed": null
+  },
+  {
+   "ref": "U3",
+   "value": "W25Q16JV",
+   "rating": null,
+   "mpn": "W25Q16JVUXIQ",
+   "maker": "Winbond",
+   "lcsc": null,
+   "description": "16 Mbit SPI flash, USON-8 2 x 3 mm: the bridge's firmware",
+   "datasheet": "sources/winbond_w25q16jv/w25q16jv.pdf",
+   "package": "Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm",
+   "body": [
+    3.0,
+    2.0
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -1.425,
+     "y": 0.75,
+     "width": 0.9,
+     "height": 0.25,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -1.425,
+     "y": 0.25,
+     "width": 0.9,
+     "height": 0.25,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": -1.425,
+     "y": -0.25,
+     "width": 0.9,
+     "height": 0.25,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": -1.425,
+     "y": -0.75,
+     "width": 0.9,
+     "height": 0.25,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": 1.425,
+     "y": -0.75,
+     "width": 0.9,
+     "height": 0.25,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "6",
+     "x": 1.425,
+     "y": -0.25,
+     "width": 0.9,
+     "height": 0.25,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "7",
+     "x": 1.425,
+     "y": 0.25,
+     "width": 0.9,
+     "height": 0.25,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "8",
+     "x": 1.425,
+     "y": 0.75,
+     "width": 0.9,
+     "height": 0.25,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "9",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.2,
+     "height": 1.6,
+     "shape": "rect",
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -2.13,
+    -1.25,
+    2.13,
+    1.25
+   ],
+   "land_pattern_source": "KiCad 10 standard library Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm, pads and courtyard unchanged (read from the .kicad_mod by build_design.py); KiCad's paste-only aperture over the centre pad is left out (no copper)",
+   "pin1": "pin 1 top-left; 1-4 down the left side, 5-8 up the right side; pad 9 = the 0.2 x 1.6 mm centre pad",
+   "fixed": null
+  },
+  {
+   "ref": "U4",
+   "value": "USBLC6-2SC6",
+   "rating": null,
+   "mpn": "USBLC6-2SC6",
+   "maker": "STMicroelectronics",
+   "lcsc": null,
+   "description": "ESD protection for USB 2.0 D+/D- and VBUS, SOT-23-6, flow-through",
+   "datasheet": "sources/st_usblc6/usblc6-2.pdf",
+   "package": "SOT-23-6",
+   "body": [
+    1.6,
+    2.9
+   ],
+   "height": 1.45,
+   "pads": [
+    {
+     "name": "1",
+     "x": -1.1375,
+     "y": 0.95,
+     "width": 1.325,
+     "height": 0.6,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -1.1375,
+     "y": 0.0,
+     "width": 1.325,
+     "height": 0.6,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": -1.1375,
+     "y": -0.95,
+     "width": 1.325,
+     "height": 0.6,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": 1.1375,
+     "y": -0.95,
+     "width": 1.325,
+     "height": 0.6,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": 1.1375,
+     "y": 0.0,
+     "width": 1.325,
+     "height": 0.6,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "6",
+     "x": 1.1375,
+     "y": 0.95,
+     "width": 1.325,
+     "height": 0.6,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -2.05,
+    -1.7,
+    2.05,
+    1.7
+   ],
+   "land_pattern_source": "KiCad 10 standard library Package_TO_SOT_SMD:SOT-23-6, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pin 1 top-left; 1-3 down the left side, 4-6 up the right side (pin 6 opposite pin 1)",
+   "fixed": null
+  },
+  {
+   "ref": "U5",
+   "value": "TPD4E05U06",
+   "rating": null,
+   "mpn": "TPD4E05U06DQAR",
+   "maker": "Texas Instruments",
+   "lcsc": null,
+   "description": "4-channel ESD protection for USB SuperSpeed lane 1 (TX and RX pairs), USON-10, flow-through",
+   "datasheet": "sources/ti_tpd4e05u06/tpd4e05u06.pdf",
+   "package": "USON-10_2.5x1.0mm_P0.5mm",
+   "body": [
+    1.0,
+    2.5
+   ],
+   "height": 0.55,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.385,
+     "y": 1.0,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -0.385,
+     "y": 0.5,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": -0.385,
+     "y": 0.0,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": -0.385,
+     "y": -0.5,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": -0.385,
+     "y": -1.0,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "6",
+     "x": 0.385,
+     "y": -1.0,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "7",
+     "x": 0.385,
+     "y": -0.5,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "8",
+     "x": 0.385,
+     "y": 0.0,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "9",
+     "x": 0.385,
+     "y": 0.5,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "10",
+     "x": 0.385,
+     "y": 1.0,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -1.5,
+    0.91,
+    1.5
+   ],
+   "land_pattern_source": "KiCad 10 standard library Package_SON:USON-10_2.5x1.0mm_P0.5mm, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pin 1 top-left; 1-5 down the left side, 6-10 up the right side, so pin 10 faces pin 1 (flow-through: 1-10, 2-9, 4-7, 5-6)",
+   "fixed": null
+  },
+  {
+   "ref": "U6",
+   "value": "TPD4E05U06",
+   "rating": null,
+   "mpn": "TPD4E05U06DQAR",
+   "maker": "Texas Instruments",
+   "lcsc": null,
+   "description": "4-channel ESD protection for USB SuperSpeed lane 2 (TX and RX pairs), USON-10, flow-through",
+   "datasheet": "sources/ti_tpd4e05u06/tpd4e05u06.pdf",
+   "package": "USON-10_2.5x1.0mm_P0.5mm",
+   "body": [
+    1.0,
+    2.5
+   ],
+   "height": 0.55,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.385,
+     "y": 1.0,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": -0.385,
+     "y": 0.5,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": -0.385,
+     "y": 0.0,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": -0.385,
+     "y": -0.5,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "5",
+     "x": -0.385,
+     "y": -1.0,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "6",
+     "x": 0.385,
+     "y": -1.0,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "7",
+     "x": 0.385,
+     "y": -0.5,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "8",
+     "x": 0.385,
+     "y": 0.0,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "9",
+     "x": 0.385,
+     "y": 0.5,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "10",
+     "x": 0.385,
+     "y": 1.0,
+     "width": 0.55,
+     "height": 0.3,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -1.5,
+    0.91,
+    1.5
+   ],
+   "land_pattern_source": "KiCad 10 standard library Package_SON:USON-10_2.5x1.0mm_P0.5mm, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pin 1 top-left; 1-5 down the left side, 6-10 up the right side, so pin 10 faces pin 1 (flow-through: 1-10, 2-9, 4-7, 5-6)",
+   "fixed": null
+  },
+  {
+   "ref": "Y1",
+   "value": "25MHz",
+   "rating": null,
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "25 MHz crystal, 2.0 x 1.6 mm, load capacitance 12 pF, +/-30 ppm or better, ESR 55 Ohm or less (JMS583 datasheet Table 10); maker not fixed",
+   "datasheet": "sources/jms583_datasheet_wpg/JMS583_Datasheet_Rev1.0.pdf",
+   "package": "Crystal_SMD_2016-4Pin_2.0x1.6mm",
+   "body": [
+    2.0,
+    1.6
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7,
+     "y": -0.55,
+     "width": 0.9,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7,
+     "y": -0.55,
+     "width": 0.9,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "3",
+     "x": 0.7,
+     "y": 0.55,
+     "width": 0.9,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "4",
+     "x": -0.7,
+     "y": 0.55,
+     "width": 0.9,
+     "height": 0.8,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.5,
+    -1.3,
+    1.5,
+    1.3
+   ],
+   "land_pattern_source": "KiCad 10 standard library Crystal:Crystal_SMD_2016-4Pin_2.0x1.6mm, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pin 1 bottom-left, 2 bottom-right, 3 top-right, 4 top-left: 1 and 3 the crystal, 2 and 4 the lid (ground)",
+   "fixed": null
+  },
+  {
+   "ref": "L1",
+   "value": "4.7uH",
+   "rating": null,
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "JMS583 1.0 V buck inductor (pin 64 LXO to the 1.0 V rail), 1008 (2520) size; maker not fixed: rated 1 A or more (the 1.0 V rail draws about 0.66 A, datasheet section 8)",
+   "datasheet": "sources/jms583_datasheet_wpg/JMS583_Datasheet_Rev1.0.pdf",
+   "package": "L_1008_2520Metric",
+   "body": [
+    2.5,
+    2.0
+   ],
+   "height": 1.2,
+   "pads": [
+    {
+     "name": "1",
+     "x": -1.075,
+     "y": 0.0,
+     "width": 1.25,
+     "height": 2.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.2,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 1.075,
+     "y": 0.0,
+     "width": 1.25,
+     "height": 2.2,
+     "shape": "roundrect",
+     "corner_ratio": 0.2,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.95,
+    -1.35,
+    1.95,
+    1.35
+   ],
+   "land_pattern_source": "KiCad 10 standard library Inductor_SMD:L_1008_2520Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "L2",
+   "value": "2.2uH",
+   "rating": null,
+   "mpn": "XAL4020-222MEB",
+   "maker": "Coilcraft",
+   "lcsc": null,
+   "description": "3.3 V buck inductor, 2.2 uH (TPS563201 datasheet Table 7-2 for 3.3 V out), 4 x 4 mm, saturation current above 5 A",
+   "datasheet": null,
+   "package": "L_Coilcraft_XAL4020-XXX",
+   "body": [
+    4.3,
+    4.3
+   ],
+   "height": 2.1,
+   "pads": [
+    {
+     "name": "1",
+     "x": -1.185,
+     "y": 0.0,
+     "width": 0.98,
+     "height": 3.4,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 1.185,
+     "y": 0.0,
+     "width": 0.98,
+     "height": 3.4,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -2.4,
+    -2.4,
+    2.4,
+    2.4
+   ],
+   "land_pattern_source": "KiCad 10 standard library Inductor_SMD:L_Coilcraft_XAL4020-XXX, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "D1",
+   "value": "LED green",
+   "rating": null,
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Activity LED, 0603, driven by JMS583 GPIO4 (sinks current)",
+   "datasheet": null,
+   "package": "LED_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.6,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.7875,
+     "y": 0.0,
+     "width": 0.875,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library LED_SMD:LED_0603_1608Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 (cathode) at -x, pad 2 (anode) at +x",
+   "fixed": null
+  },
+  {
+   "ref": "R1",
+   "value": "12k",
+   "rating": "1 % 1/16 W",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "REXT: PCIe PHY reference resistor, U1 pin 39 to GND (datasheet: 12 kOhm 1 %)",
+   "datasheet": null,
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "R2",
+   "value": "100k",
+   "rating": "1 % 1/16 W",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Reset pull-up, +3V3 to RST (U1 pin 15); with C3 sets the reset delay",
+   "datasheet": null,
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "R3",
+   "value": "10k",
+   "rating": "1 % 1/16 W",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Flash chip-select pull-up to +3V3 (keeps the flash deselected while the bridge starts)",
+   "datasheet": null,
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "R4",
+   "value": "1k",
+   "rating": "1 % 1/16 W",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "LED current resistor: +3V3 to D1's anode (about 1.3 mA)",
+   "datasheet": null,
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "R5",
+   "value": "10k",
+   "rating": "1 % 1/16 W",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "VBUS detect divider, top: VBUS to GPIO6 (U1 pin 10)",
+   "datasheet": null,
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "R6",
+   "value": "20k",
+   "rating": "1 % 1/16 W",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "VBUS detect divider, bottom: GPIO6 to GND (5 V x 20/30 = 3.33 V)",
+   "datasheet": null,
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "R7",
+   "value": "5.1k",
+   "rating": "1 % 1/16 W",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "CC1 Rd pull-down to GND (USB Type-C sink, 5.1 kOhm)",
+   "datasheet": null,
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "R8",
+   "value": "5.1k",
+   "rating": "1 % 1/16 W",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "CC2 Rd pull-down to GND (USB Type-C sink, 5.1 kOhm)",
+   "datasheet": null,
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "R9",
+   "value": "10k",
+   "rating": "1 % 1/16 W",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "CLKREQ# pull-up to +3V3 (open drain; M.2 spec: pull-up on the platform)",
+   "datasheet": null,
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "R10",
+   "value": "33.2k",
+   "rating": "1 % 1/16 W",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Buck feedback, top: +3V3 to VFB (Vout = 0.768 x (1 + 33.2/10) = 3.32 V)",
+   "datasheet": null,
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "R11",
+   "value": "10k",
+   "rating": "1 % 1/16 W",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Buck feedback, bottom: VFB to GND",
+   "datasheet": null,
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "R12",
+   "value": "10k",
+   "rating": "1 % 1/16 W",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Buck enable pull-up: VBUS to EN",
+   "datasheet": null,
+   "package": "R_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.35,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.51,
+     "y": 0.0,
+     "width": 0.54,
+     "height": 0.64,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.93,
+    -0.47,
+    0.93,
+    0.47
+   ],
+   "land_pattern_source": "KiCad 10 standard library Resistor_SMD:R_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C1",
+   "value": "18pF",
+   "rating": "50V C0G",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Crystal load capacitor, XIN (2 x (12 pF - 3 pF stray))",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C2",
+   "value": "18pF",
+   "rating": "50V C0G",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Crystal load capacitor, XOUT",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C3",
+   "value": "2.2uF",
+   "rating": "10V X5R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Reset capacitor, RST to GND (with R2: about 0.24 s to 2.2 V)",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C4",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Flash decoupling, U3 VCC",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U3.8",
+   "fixed": null
+  },
+  {
+   "ref": "C5",
+   "value": "10uF",
+   "rating": "16V X5R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "VDDREG bulk (5 V input of the JMS583's regulators)",
+   "datasheet": null,
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0603_1608Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C6",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "VDDREG decoupling",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U1.1",
+   "fixed": null
+  },
+  {
+   "ref": "C7",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "JMS583 VBUS pin decoupling",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U1.16",
+   "fixed": null
+  },
+  {
+   "ref": "C8",
+   "value": "22uF",
+   "rating": "6.3V X5R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "1.0 V rail bulk, at L1's output",
+   "datasheet": null,
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0603_1608Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C9",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "1.0 V decoupling, VCCK",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U1.2",
+   "fixed": null
+  },
+  {
+   "ref": "C10",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "1.0 V decoupling, U_AVDDL",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U1.20",
+   "fixed": null
+  },
+  {
+   "ref": "C11",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "1.0 V decoupling, U_AVDDL",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U1.30",
+   "fixed": null
+  },
+  {
+   "ref": "C12",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "1.0 V decoupling, P_AVDDL",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U1.40",
+   "fixed": null
+  },
+  {
+   "ref": "C13",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "1.0 V decoupling, C_AVDDL",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U1.46",
+   "fixed": null
+  },
+  {
+   "ref": "C14",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "1.0 V decoupling, VCCK",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U1.53",
+   "fixed": null
+  },
+  {
+   "ref": "C15",
+   "value": "1uF",
+   "rating": "10V X5R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "AVDD33 output capacitor (datasheet: one uF)",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U1.19",
+   "fixed": null
+  },
+  {
+   "ref": "C16",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "3.3 V decoupling, VCCO",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U1.6",
+   "fixed": null
+  },
+  {
+   "ref": "C17",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "3.3 V decoupling, VCCO",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U1.32",
+   "fixed": null
+  },
+  {
+   "ref": "C18",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "3.3 V decoupling, XAVDDH (crystal pad power)",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "U1.52",
+   "fixed": null
+  },
+  {
+   "ref": "C19",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "USB SuperSpeed TX1+ series capacitor (datasheet: 100 nF on U_TX)",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C20",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "USB SuperSpeed TX1- series capacitor",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C21",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "USB SuperSpeed TX2+ series capacitor",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C22",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "USB SuperSpeed TX2- series capacitor",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C23",
+   "value": "220nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "PCIe TX0+ series capacitor (datasheet: 220 nF on P_TX)",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C24",
+   "value": "220nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "PCIe TX0- series capacitor",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C25",
+   "value": "10uF",
+   "rating": "16V X5R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "VBUS input capacitor at the USB-C receptacle",
+   "datasheet": null,
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0603_1608Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C26",
+   "value": "10uF",
+   "rating": "16V X5R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Buck input capacitor (TPS563201 datasheet: 10 uF x 2 at VIN)",
+   "datasheet": null,
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0603_1608Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C27",
+   "value": "10uF",
+   "rating": "16V X5R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Buck input capacitor",
+   "datasheet": null,
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0603_1608Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C28",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Buck input high-frequency capacitor (datasheet: optional 0.1 uF)",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C29",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Buck bootstrap capacitor, VBST to SW (datasheet: 0.1 uF)",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C30",
+   "value": "22uF",
+   "rating": "6.3V X5R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Buck output capacitor (datasheet: 22 uF x 2)",
+   "datasheet": null,
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0603_1608Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C31",
+   "value": "22uF",
+   "rating": "6.3V X5R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "Buck output capacitor",
+   "datasheet": null,
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0603_1608Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C32",
+   "value": "22uF",
+   "rating": "6.3V X5R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "M.2 3.3 V bulk capacitor, at the socket's 3.3 V pins",
+   "datasheet": null,
+   "package": "C_0603_1608Metric",
+   "body": [
+    1.6,
+    0.8
+   ],
+   "height": 0.8,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.775,
+     "y": 0.0,
+     "width": 0.9,
+     "height": 0.95,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -1.48,
+    -0.73,
+    1.48,
+    0.73
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0603_1608Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "fixed": null
+  },
+  {
+   "ref": "C33",
+   "value": "100nF",
+   "rating": "16V X7R",
+   "mpn": null,
+   "maker": null,
+   "lcsc": null,
+   "description": "M.2 3.3 V decoupling, at the socket's 3.3 V pins",
+   "datasheet": null,
+   "package": "C_0402_1005Metric",
+   "body": [
+    1.0,
+    0.5
+   ],
+   "height": 0.5,
+   "pads": [
+    {
+     "name": "1",
+     "x": -0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    },
+    {
+     "name": "2",
+     "x": 0.48,
+     "y": 0.0,
+     "width": 0.56,
+     "height": 0.62,
+     "shape": "roundrect",
+     "corner_ratio": 0.25,
+     "type": "smd"
+    }
+   ],
+   "courtyard": [
+    -0.91,
+    -0.46,
+    0.91,
+    0.46
+   ],
+   "land_pattern_source": "KiCad 10 standard library Capacitor_SMD:C_0402_1005Metric, pads and courtyard unchanged (read from the .kicad_mod by build_design.py)",
+   "pin1": "pad 1 at -x",
+   "serves": "J2.3V3",
+   "fixed": null
+  }
+ ],
+ "nets": [
+  {
+   "name": "GND",
+   "pins": [
+    "J1.A1",
+    "J1.A12",
+    "J1.B1",
+    "J1.B12",
+    "J1.SH",
+    "J2.1",
+    "J2.3",
+    "J2.9",
+    "J2.15",
+    "J2.21",
+    "J2.27",
+    "J2.33",
+    "J2.39",
+    "J2.45",
+    "J2.51",
+    "J2.57",
+    "J2.71",
+    "J2.73",
+    "J2.75",
+    "J2.76",
+    "J2.77",
+    "H1.1",
+    "U1.63",
+    "U1.65",
+    "U1.60",
+    "R1.2",
+    "C3.2",
+    "C4.2",
+    "C5.2",
+    "C6.2",
+    "C7.2",
+    "C8.2",
+    "C9.2",
+    "C10.2",
+    "C11.2",
+    "C12.2",
+    "C13.2",
+    "C14.2",
+    "C15.2",
+    "C16.2",
+    "C17.2",
+    "C18.2",
+    "C1.2",
+    "C2.2",
+    "Y1.2",
+    "Y1.4",
+    "U3.4",
+    "U4.2",
+    "U5.3",
+    "U5.8",
+    "U6.3",
+    "U6.8",
+    "R6.2",
+    "R7.2",
+    "R8.2",
+    "R11.2",
+    "U2.1",
+    "C25.2",
+    "C26.2",
+    "C27.2",
+    "C28.2",
+    "C30.2",
+    "C31.2",
+    "C32.2",
+    "C33.2"
+   ],
+   "class": "ground"
+  },
+  {
+   "name": "VBUS",
+   "pins": [
+    "J1.A4",
+    "J1.A9",
+    "J1.B4",
+    "J1.B9",
+    "U4.5",
+    "C25.1",
+    "U1.1",
+    "U1.16",
+    "C5.1",
+    "C6.1",
+    "C7.1",
+    "R5.1",
+    "U2.3",
+    "C26.1",
+    "C27.1",
+    "C28.1",
+    "R12.1"
+   ],
+   "class": "power_5v"
+  },
+  {
+   "name": "+3V3",
+   "pins": [
+    "L2.2",
+    "C30.1",
+    "C31.1",
+    "R10.1",
+    "J2.2",
+    "J2.4",
+    "J2.12",
+    "J2.14",
+    "J2.16",
+    "J2.18",
+    "J2.70",
+    "J2.72",
+    "J2.74",
+    "C32.1",
+    "C33.1",
+    "U3.8",
+    "U3.3",
+    "U3.7",
+    "C4.1",
+    "R3.1",
+    "R9.1",
+    "R4.1",
+    "R2.1",
+    "U1.6",
+    "U1.11",
+    "U1.32",
+    "U1.56",
+    "U1.52",
+    "C16.1",
+    "C17.1",
+    "C18.1"
+   ],
+   "class": "power_3v3"
+  },
+  {
+   "name": "+1V0",
+   "pins": [
+    "L1.2",
+    "C8.1",
+    "U1.2",
+    "U1.31",
+    "U1.53",
+    "U1.20",
+    "U1.25",
+    "U1.30",
+    "U1.33",
+    "U1.36",
+    "U1.40",
+    "U1.43",
+    "U1.46",
+    "U1.49",
+    "C9.1",
+    "C10.1",
+    "C11.1",
+    "C12.1",
+    "C13.1",
+    "C14.1"
+   ],
+   "class": "power_1v0"
+  },
+  {
+   "name": "LXO",
+   "pins": [
+    "U1.64",
+    "L1.1"
+   ],
+   "class": "switch_node"
+  },
+  {
+   "name": "AVDD33",
+   "pins": [
+    "U1.19",
+    "C15.1"
+   ],
+   "class": "power_ldo"
+  },
+  {
+   "name": "SW",
+   "pins": [
+    "U2.2",
+    "L2.1",
+    "C29.2"
+   ],
+   "class": "switch_node"
+  },
+  {
+   "name": "BST",
+   "pins": [
+    "U2.6",
+    "C29.1"
+   ],
+   "class": "buck_control"
+  },
+  {
+   "name": "FB",
+   "pins": [
+    "U2.4",
+    "R10.2",
+    "R11.1"
+   ],
+   "class": "buck_control"
+  },
+  {
+   "name": "EN",
+   "pins": [
+    "U2.5",
+    "R12.2"
+   ],
+   "class": "buck_control"
+  },
+  {
+   "name": "USB_D_P",
+   "pins": [
+    "J1.A6",
+    "J1.B6",
+    "U4.1",
+    "U4.6",
+    "U1.18"
+   ],
+   "class": "usb2"
+  },
+  {
+   "name": "USB_D_N",
+   "pins": [
+    "J1.A7",
+    "J1.B7",
+    "U4.3",
+    "U4.4",
+    "U1.17"
+   ],
+   "class": "usb2"
+  },
+  {
+   "name": "USB_TX1_P",
+   "pins": [
+    "U1.21",
+    "C19.1"
+   ],
+   "class": "usb_ss"
+  },
+  {
+   "name": "USB_TX1_N",
+   "pins": [
+    "U1.22",
+    "C20.1"
+   ],
+   "class": "usb_ss"
+  },
+  {
+   "name": "USB_TX1C_P",
+   "pins": [
+    "C19.2",
+    "U5.1",
+    "U5.10",
+    "J1.A2"
+   ],
+   "class": "usb_ss"
+  },
+  {
+   "name": "USB_TX1C_N",
+   "pins": [
+    "C20.2",
+    "U5.2",
+    "U5.9",
+    "J1.A3"
+   ],
+   "class": "usb_ss"
+  },
+  {
+   "name": "USB_RX1_P",
+   "pins": [
+    "J1.B11",
+    "U5.4",
+    "U5.7",
+    "U1.26"
+   ],
+   "class": "usb_ss"
+  },
+  {
+   "name": "USB_RX1_N",
+   "pins": [
+    "J1.B10",
+    "U5.5",
+    "U5.6",
+    "U1.27"
+   ],
+   "class": "usb_ss"
+  },
+  {
+   "name": "USB_TX2_P",
+   "pins": [
+    "U1.24",
+    "C21.1"
+   ],
+   "class": "usb_ss"
+  },
+  {
+   "name": "USB_TX2_N",
+   "pins": [
+    "U1.23",
+    "C22.1"
+   ],
+   "class": "usb_ss"
+  },
+  {
+   "name": "USB_TX2C_P",
+   "pins": [
+    "C21.2",
+    "U6.1",
+    "U6.10",
+    "J1.B2"
+   ],
+   "class": "usb_ss"
+  },
+  {
+   "name": "USB_TX2C_N",
+   "pins": [
+    "C22.2",
+    "U6.2",
+    "U6.9",
+    "J1.B3"
+   ],
+   "class": "usb_ss"
+  },
+  {
+   "name": "USB_RX2_P",
+   "pins": [
+    "J1.A11",
+    "U6.4",
+    "U6.7",
+    "U1.29"
+   ],
+   "class": "usb_ss"
+  },
+  {
+   "name": "USB_RX2_N",
+   "pins": [
+    "J1.A10",
+    "U6.5",
+    "U6.6",
+    "U1.28"
+   ],
+   "class": "usb_ss"
+  },
+  {
+   "name": "PCIE_TX_P",
+   "pins": [
+    "U1.45",
+    "C23.1"
+   ],
+   "class": "pcie"
+  },
+  {
+   "name": "PCIE_TX_N",
+   "pins": [
+    "U1.44",
+    "C24.1"
+   ],
+   "class": "pcie"
+  },
+  {
+   "name": "PCIE_TXC_P",
+   "pins": [
+    "C23.2",
+    "J2.49"
+   ],
+   "class": "pcie"
+  },
+  {
+   "name": "PCIE_TXC_N",
+   "pins": [
+    "C24.2",
+    "J2.47"
+   ],
+   "class": "pcie"
+  },
+  {
+   "name": "PCIE_RX_P",
+   "pins": [
+    "J2.43",
+    "U1.42"
+   ],
+   "class": "pcie"
+  },
+  {
+   "name": "PCIE_RX_N",
+   "pins": [
+    "J2.41",
+    "U1.41"
+   ],
+   "class": "pcie"
+  },
+  {
+   "name": "PCIE_CLK_P",
+   "pins": [
+    "U1.48",
+    "J2.55"
+   ],
+   "class": "pcie"
+  },
+  {
+   "name": "PCIE_CLK_N",
+   "pins": [
+    "U1.47",
+    "J2.53"
+   ],
+   "class": "pcie"
+  },
+  {
+   "name": "PERST_N",
+   "pins": [
+    "U1.54",
+    "J2.50"
+   ],
+   "class": "control"
+  },
+  {
+   "name": "CLKREQ_N",
+   "pins": [
+    "U1.55",
+    "J2.52",
+    "R9.2"
+   ],
+   "class": "control"
+  },
+  {
+   "name": "CC1",
+   "pins": [
+    "J1.A5",
+    "U1.62",
+    "R7.1"
+   ],
+   "class": "control"
+  },
+  {
+   "name": "CC2",
+   "pins": [
+    "J1.B5",
+    "U1.61",
+    "R8.1"
+   ],
+   "class": "control"
+  },
+  {
+   "name": "VBUS_DET",
+   "pins": [
+    "U1.10",
+    "R5.2",
+    "R6.1"
+   ],
+   "class": "control"
+  },
+  {
+   "name": "RST",
+   "pins": [
+    "U1.15",
+    "R2.2",
+    "C3.1"
+   ],
+   "class": "control"
+  },
+  {
+   "name": "REXT",
+   "pins": [
+    "U1.39",
+    "R1.1"
+   ],
+   "class": "analog"
+  },
+  {
+   "name": "XIN",
+   "pins": [
+    "U1.50",
+    "Y1.1",
+    "C1.1"
+   ],
+   "class": "crystal"
+  },
+  {
+   "name": "XOUT",
+   "pins": [
+    "U1.51",
+    "Y1.3",
+    "C2.1"
+   ],
+   "class": "crystal"
+  },
+  {
+   "name": "SPI_CS_N",
+   "pins": [
+    "U1.7",
+    "U3.1",
+    "R3.2"
+   ],
+   "class": "spi"
+  },
+  {
+   "name": "SPI_SO",
+   "pins": [
+    "U1.3",
+    "U3.2"
+   ],
+   "class": "spi"
+  },
+  {
+   "name": "SPI_SI",
+   "pins": [
+    "U1.5",
+    "U3.5"
+   ],
+   "class": "spi"
+  },
+  {
+   "name": "SPI_SCK",
+   "pins": [
+    "U1.4",
+    "U3.6"
+   ],
+   "class": "spi"
+  },
+  {
+   "name": "LED_A",
+   "pins": [
+    "R4.2",
+    "D1.2"
+   ],
+   "class": "control"
+  },
+  {
+   "name": "LED_K",
+   "pins": [
+    "D1.1",
+    "U1.8"
+   ],
+   "class": "control"
+  }
+ ],
+ "no_connect": [
+  {
+   "pin": "U1.9",
+   "why": "GPIO5: not used"
+  },
+  {
+   "pin": "U1.12",
+   "why": "GPIO7: not used"
+  },
+  {
+   "pin": "U1.13",
+   "why": "UAO/GPIO8 (UART out): not used"
+  },
+  {
+   "pin": "U1.14",
+   "why": "UAI/GPIO9 (UART in): not used"
+  },
+  {
+   "pin": "U1.57",
+   "why": "GPIO12: not used"
+  },
+  {
+   "pin": "U1.58",
+   "why": "MODE0/GPIO11: the datasheet does not define the MODE pins; left open (internal pull-high, Table 1 type H). An assumption: see DESIGN.md"
+  },
+  {
+   "pin": "U1.59",
+   "why": "MODE1/GPIO10: as pin 58"
+  },
+  {
+   "pin": "U1.34",
+   "why": "P_RXN1: PCIe lane 1 not used (the link trains as x1)"
+  },
+  {
+   "pin": "U1.35",
+   "why": "P_RXP1: lane 1 not used"
+  },
+  {
+   "pin": "U1.37",
+   "why": "P_TXN1: lane 1 not used"
+  },
+  {
+   "pin": "U1.38",
+   "why": "P_TXP1: lane 1 not used"
+  },
+  {
+   "pin": "J1.A8",
+   "why": "SBU1: not used by a USB storage device"
+  },
+  {
+   "pin": "J1.B8",
+   "why": "SBU2: not used"
+  },
+  {
+   "pin": "U3.9",
+   "why": "the flash's centre pad: no electrical connection (Winbond: may be left floating)"
+  },
+  {
+   "pin": "J2.5",
+   "why": "PCIe lanes 1-3: not used (x1 link)"
+  },
+  {
+   "pin": "J2.7",
+   "why": "PCIe lanes 1-3: not used (x1 link)"
+  },
+  {
+   "pin": "J2.11",
+   "why": "PCIe lanes 1-3: not used (x1 link)"
+  },
+  {
+   "pin": "J2.13",
+   "why": "PCIe lanes 1-3: not used (x1 link)"
+  },
+  {
+   "pin": "J2.17",
+   "why": "PCIe lanes 1-3: not used (x1 link)"
+  },
+  {
+   "pin": "J2.19",
+   "why": "PCIe lanes 1-3: not used (x1 link)"
+  },
+  {
+   "pin": "J2.23",
+   "why": "PCIe lanes 1-3: not used (x1 link)"
+  },
+  {
+   "pin": "J2.25",
+   "why": "PCIe lanes 1-3: not used (x1 link)"
+  },
+  {
+   "pin": "J2.29",
+   "why": "PCIe lanes 1-3: not used (x1 link)"
+  },
+  {
+   "pin": "J2.31",
+   "why": "PCIe lanes 1-3: not used (x1 link)"
+  },
+  {
+   "pin": "J2.35",
+   "why": "PCIe lanes 1-3: not used (x1 link)"
+  },
+  {
+   "pin": "J2.37",
+   "why": "PCIe lanes 1-3: not used (x1 link)"
+  },
+  {
+   "pin": "J2.6",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.8",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.20",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.22",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.24",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.26",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.28",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.30",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.32",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.34",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.36",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.46",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.48",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.58",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.67",
+   "why": "N/C in the Socket 3 Key M pinout (spec Table 54)"
+  },
+  {
+   "pin": "J2.10",
+   "why": "LED_1#/DAS/DSS: optional; not used"
+  },
+  {
+   "pin": "J2.38",
+   "why": "DEVSLP: optional; not used"
+  },
+  {
+   "pin": "J2.40",
+   "why": "SMB_CLK (1.8 V): optional; not used"
+  },
+  {
+   "pin": "J2.42",
+   "why": "SMB_DATA (1.8 V): optional; not used"
+  },
+  {
+   "pin": "J2.44",
+   "why": "ALERT# (1.8 V): optional; not used"
+  },
+  {
+   "pin": "J2.54",
+   "why": "PEWAKE#: optional; not used"
+  },
+  {
+   "pin": "J2.56",
+   "why": "reserved for MFG DATA: no connect on the platform"
+  },
+  {
+   "pin": "J2.68",
+   "why": "SUSCLK: optional (32 kHz); not used"
+  },
+  {
+   "pin": "J2.69",
+   "why": "PEDET: tells SATA from PCIe modules; not used (PCIe only)"
+  }
+ ],
+ "net_classes": {
+  "ground": {
+   "carries": "The one ground: USB-C shell and ground pins, the M.2 socket's 14 ground pins and two tabs, the standoff, every IC ground and exposed pad, every capacitor return.",
+   "steady_current_a": "the return of every rail (up to about 2.3 A from USB-C)",
+   "kicad": "Default"
+  },
+  "power_5v": {
+   "carries": "VBUS (5 V from USB-C) to the JMS583 (VDDREG, VBUS pin), the 3.3 V buck's input, the VBUS clamp in U4 and the VBUS-detect divider.",
+   "steady_current_a": "about 2.3 A at full SSD load (3.3 V x 3 A / 5 V at about 88 % efficiency, plus about 0.25 A for the JMS583's own regulators)",
+   "kicad": "Power"
+  },
+  "power_3v3": {
+   "carries": "+3V3 from the buck (L2 output) to the M.2 socket's nine 3.3 V pins, the flash, the JMS583's VCCO and XAVDDH pins, the pull-ups and the LED.",
+   "steady_current_a": "up to 3 A (the SSD; M.2 allows 0.5 A per 3.3 V contact, spec Table 13); the rest is a few mA",
+   "kicad": "Power"
+  },
+  "power_1v0": {
+   "carries": "+1V0 from the JMS583's own buck (LXO through L1) to its VCCK and AVDDL pins.",
+   "steady_current_a": "about 0.66 A (datasheet section 8, Gen 2 x1 L0: VCCK 238 mA + AVDDL 423 mA)",
+   "kicad": "Power"
+  },
+  "power_ldo": {
+   "carries": "AVDD33, the JMS583's internal 3.3 V LDO output, to its 1 uF capacitor only.",
+   "steady_current_a": "internal use only (datasheet: under 100 mA)",
+   "kicad": "Default"
+  },
+  "switch_node": {
+   "carries": "A buck's switch node: SW (TPS563201 pin 2 to L2 and the bootstrap capacitor) and LXO (JMS583 pin 64 to L1).",
+   "steady_current_a": "SW: up to 3 A; LXO: about 0.66 A",
+   "switching": "square wave at the buck's switching frequency (TPS563201: about 580 kHz), fast edges",
+   "kicad": "Power"
+  },
+  "buck_control": {
+   "carries": "TPS563201 bootstrap (VBST), feedback (VFB) and enable (EN).",
+   "steady_current_a": "under 1 mA",
+   "kicad": "Default"
+  },
+  "usb2": {
+   "carries": "USB 2.0 D+/D- (480 Mb/s): receptacle rows A and B joined, through U4, to the JMS583.",
+   "impedance": "90 Ohm differential",
+   "kicad": "USB2"
+  },
+  "usb_ss": {
+   "carries": "USB 3.2 Gen 2 SuperSpeed (10 Gb/s) TX and RX pairs, two lanes for the two plug orientations; TX through series capacitors; ESD parts U5 (lane 1) and U6 (lane 2) flow-through.",
+   "impedance": "90 Ohm differential",
+   "kicad": "USB_SS"
+  },
+  "pcie": {
+   "carries": "PCIe Gen 3 (8 GT/s) lane 0 TX (through series capacitors) and RX, and the 100 MHz reference clock.",
+   "impedance": "85 Ohm differential",
+   "kicad": "PCIe"
+  },
+  "control": {
+   "carries": "Slow logic: PERST#, CLKREQ#, CC1/CC2, VBUS detect, reset, LED.",
+   "steady_current_a": "under 2 mA",
+   "kicad": "Default"
+  },
+  "spi": {
+   "carries": "SPI flash bus between the JMS583 and U3.",
+   "steady_current_a": "under 5 mA",
+   "kicad": "Default"
+  },
+  "crystal": {
+   "carries": "25 MHz crystal XIN/XOUT with the load capacitors.",
+   "steady_current_a": "about 0",
+   "kicad": "Default"
+  },
+  "analog": {
+   "carries": "REXT: the PCIe PHY's reference resistor.",
+   "steady_current_a": "about 0",
+   "kicad": "Default"
+  }
+ },
+ "kicad_net_classes": {
+  "Default": {
+   "track_width": 0.15,
+   "clearance": 0.1,
+   "via_diameter": 0.5,
+   "via_drill": 0.2
+  },
+  "Power": {
+   "track_width": 0.3,
+   "clearance": 0.1,
+   "via_diameter": 0.5,
+   "via_drill": 0.2
+  },
+  "USB2": {
+   "track_width": 0.19,
+   "clearance": 0.1,
+   "via_diameter": 0.5,
+   "via_drill": 0.2,
+   "diff_pair_width": 0.19,
+   "diff_pair_gap": 0.1,
+   "diff_pair_via_gap": 0.25,
+   "impedance_ohm": 90
+  },
+  "USB_SS": {
+   "track_width": 0.19,
+   "clearance": 0.1,
+   "via_diameter": 0.5,
+   "via_drill": 0.2,
+   "diff_pair_width": 0.19,
+   "diff_pair_gap": 0.1,
+   "diff_pair_via_gap": 0.25,
+   "impedance_ohm": 90
+  },
+  "PCIe": {
+   "track_width": 0.23,
+   "clearance": 0.1,
+   "via_diameter": 0.5,
+   "via_drill": 0.2,
+   "diff_pair_width": 0.23,
+   "diff_pair_gap": 0.1,
+   "diff_pair_via_gap": 0.25,
+   "impedance_ohm": 85
+  }
+ },
+ "diff_pairs": [
+  {
+   "name": "USB_D",
+   "class": "usb2",
+   "segments": [
+    [
+     "USB_D_P",
+     "USB_D_N"
+    ]
+   ],
+   "series_parts": [],
+   "from": "J1 (A6/A7 and B6/B7, joined)",
+   "to": "U1 pins 18/17 (DP/DM)",
+   "protection": "U4"
+  },
+  {
+   "name": "USB_TX1",
+   "class": "usb_ss",
+   "segments": [
+    [
+     "USB_TX1_P",
+     "USB_TX1_N"
+    ],
+    [
+     "USB_TX1C_P",
+     "USB_TX1C_N"
+    ]
+   ],
+   "series_parts": [
+    [
+     "C19",
+     "C20"
+    ]
+   ],
+   "from": "U1 pins 21/22 (transmitter)",
+   "to": "J1 A2/A3",
+   "protection": "U5"
+  },
+  {
+   "name": "USB_TX2",
+   "class": "usb_ss",
+   "segments": [
+    [
+     "USB_TX2_P",
+     "USB_TX2_N"
+    ],
+    [
+     "USB_TX2C_P",
+     "USB_TX2C_N"
+    ]
+   ],
+   "series_parts": [
+    [
+     "C21",
+     "C22"
+    ]
+   ],
+   "from": "U1 pins 24/23 (transmitter)",
+   "to": "J1 B2/B3",
+   "protection": "U6"
+  },
+  {
+   "name": "USB_RX1",
+   "class": "usb_ss",
+   "segments": [
+    [
+     "USB_RX1_P",
+     "USB_RX1_N"
+    ]
+   ],
+   "series_parts": [],
+   "from": "J1 B11/B10",
+   "to": "U1 pins 26/27 (receiver)",
+   "protection": "U5"
+  },
+  {
+   "name": "USB_RX2",
+   "class": "usb_ss",
+   "segments": [
+    [
+     "USB_RX2_P",
+     "USB_RX2_N"
+    ]
+   ],
+   "series_parts": [],
+   "from": "J1 A11/A10",
+   "to": "U1 pins 29/28 (receiver)",
+   "protection": "U6"
+  },
+  {
+   "name": "PCIE_TX",
+   "class": "pcie",
+   "segments": [
+    [
+     "PCIE_TX_P",
+     "PCIE_TX_N"
+    ],
+    [
+     "PCIE_TXC_P",
+     "PCIE_TXC_N"
+    ]
+   ],
+   "series_parts": [
+    [
+     "C23",
+     "C24"
+    ]
+   ],
+   "from": "U1 pins 45/44 (transmitter)",
+   "to": "J2 pins 49/47 (PETp0/PETn0)",
+   "protection": null
+  },
+  {
+   "name": "PCIE_RX",
+   "class": "pcie",
+   "segments": [
+    [
+     "PCIE_RX_P",
+     "PCIE_RX_N"
+    ]
+   ],
+   "series_parts": [],
+   "from": "J2 pins 43/41 (PERp0/PERn0)",
+   "to": "U1 pins 42/41 (receiver)",
+   "protection": null
+  },
+  {
+   "name": "PCIE_CLK",
+   "class": "pcie",
+   "segments": [
+    [
+     "PCIE_CLK_P",
+     "PCIE_CLK_N"
+    ]
+   ],
+   "series_parts": [],
+   "from": "U1 pins 48/47 (100 MHz reference clock out)",
+   "to": "J2 pins 55/53 (REFCLKp/REFCLKn)",
+   "protection": null
+  }
+ ]
+}
