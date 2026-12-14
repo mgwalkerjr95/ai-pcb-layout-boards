@@ -1,0 +1,12 @@
+(footprint "MountingHole_2.2mm_M2_Pad"
+  (version 20260206)
+  (generator "kit")
+  (layer "F.Cu")
+  (descr "MountingHole_2.2mm_M2_Pad. Land pattern: KiCad 10 standard library MountingHole:MountingHole_2.2mm_M2_Pad, pads and courtyard unchanged (read from the .kicad_mod by build_design.py). KiCad's courtyard is a 2.45 mm circle; design.json holds rectangles, so here it is the square around that circle")
+  (property "Reference" "REF**" (at 0 -3.25 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15))))
+  (property "Value" "MountingHole_2.2mm_M2_Pad" (at 0 3.25 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
+  (attr through_hole)
+  (fp_rect (start -2.45 -2.45) (end 2.45 2.45) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd"))
+  (fp_rect (start -2.2 -2.2) (end 2.2 2.2) (stroke (width 0.1) (type solid)) (fill no) (layer "F.Fab"))
+  (pad "1" thru_hole circle (at 0 0) (size 4.4 4.4) (drill 2.2) (layers "*.Cu" "*.Mask"))
+)

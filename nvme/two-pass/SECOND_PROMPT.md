@@ -1,0 +1,1 @@
+Analyze the layout you just did, find its deficiencies and fix them. Both checks must still pass when you stop. Add to REPORT.md what you found, what you fixed and what you left. This pass has a time limit of 4 hours.

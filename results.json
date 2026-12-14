@@ -359,5 +359,67 @@
    "cost_approx": false,
    "note": "run in the Codex CLI"
   }
+ ],
+ "nvme/two-pass": [
+  {
+   "referee": "PASS",
+   "tracks": 590,
+   "vias": 180,
+   "zones": 9,
+   "violations": 0,
+   "unconnected": 0,
+   "slug": "fable-5.2_pass1",
+   "model": "Claude Fable 5.2",
+   "tool": "Plain KiCad scripting",
+   "time_min": 98.46,
+   "cost_usd": 35.32,
+   "cost_approx": false,
+   "note": "pass 1, in Claude Code"
+  },
+  {
+   "referee": "PASS",
+   "tracks": 617,
+   "vias": 187,
+   "zones": 10,
+   "violations": 0,
+   "unconnected": 0,
+   "slug": "fable-5.2_pass2",
+   "model": "Claude Fable 5.2",
+   "tool": "Plain KiCad scripting",
+   "time_min": 79.24,
+   "cost_usd": 30.28,
+   "cost_approx": false,
+   "note": "pass 2, in Claude Code"
+  },
+  {
+   "referee": "PASS",
+   "tracks": 716,
+   "vias": 208,
+   "zones": 18,
+   "violations": 0,
+   "unconnected": 0,
+   "slug": "astra-6.3_pass1",
+   "model": "Astra 6.3 (gpt-6.3-astra)",
+   "tool": "Plain KiCad scripting",
+   "time_min": 32.2,
+   "cost_usd": 14.46,
+   "cost_approx": false,
+   "note": "pass 1, in the Codex CLI"
+  },
+  {
+   "referee": "PASS",
+   "tracks": 731,
+   "vias": 226,
+   "zones": 18,
+   "violations": 0,
+   "unconnected": 0,
+   "slug": "astra-6.3_pass2",
+   "model": "Astra 6.3 (gpt-6.3-astra)",
+   "tool": "Plain KiCad scripting",
+   "time_min": 21.5,
+   "cost_usd": 8.32,
+   "cost_approx": false,
+   "note": "pass 2, in the Codex CLI"
+  }
  ]
 }

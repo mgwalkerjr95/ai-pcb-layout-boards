@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "nvme_bridge")(type "KiCad")(uri "${KIPRJMOD}/nvme_bridge.pretty")(options "")(descr "Land patterns from design.json"))
+)

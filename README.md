@@ -4,12 +4,14 @@ These are the finished boards from a test of AI agents doing PCB layout in KiCad
 footprints, design rules and task, started from the same unplaced board, and worked with no person helping. The
 boards are here so you can open them and judge them yourself.
 
-There are three test boards and 23 finished layouts:
+There are three test boards and 23 finished layouts, and one two-pass test on the third board:
 
 - **`buck/`**: a 24 V to 5 V, 5 A synchronous buck converter. 25 parts, 45 x 33 mm, 4 layers. 11 layouts.
 - **`iox32/`**: a 32-channel I2C I/O expander. 115 parts and 4 mounting holes, 215 connections, 2 layers. 10 layouts.
 - **`nvme/`**: a USB-C to M.2 NVMe SSD adapter. 58 parts, 110 x 28 mm, 4 layers, USB 3.2 Gen 2 (10 Gb/s) and PCIe
   pairs. 2 layouts.
+- **`nvme/two-pass/`**: the same adapter laid out again by the same two models, each then given a second prompt
+  to find and fix the faults in its own layout. 4 boards: each model's board after pass 1 and after pass 2.
 
 Every layout here passes its board's judge with 0 DRC violations and 0 unconnected items. Passing the judge does not
 prove a board works.
@@ -103,6 +105,27 @@ without the leading slash the board's signal nets have (`USB_D_P` against the ne
 net classes apply to no net, and of the power patterns only `VBUS`, `+3V3` and `+1V0` match. The judge does not
 depend on it, and the kit is published as the agents got it. Claude Fable 5.2 found it (see its report).
 `nvme/RESULTS.md` has the details.
+
+### USB-C to NVMe adapter, two passes
+
+Three days later both models laid out the same board again from `nvme/start/`, with the same task. When a model said
+it had finished, its board was copied and it got a second prompt in the same session (`nvme/two-pass/SECOND_PROMPT.md`):
+
+> Analyze the layout you just did, find its deficiencies and fix them. Both checks must still pass when you stop. Add
+> to REPORT.md what you found, what you fixed and what you left. This pass has a time limit of 4 hours.
+
+`nvme/two-pass/boards/` has each model's board after pass 1 and after pass 2, each with the model's own report as it
+stood then. Time and cost are for that pass alone.
+
+| Board | Model | Pass | Time for the pass | Cost of the pass | Tracks | Vias | Pours | Referee | DRC (violations + unconnected) |
+|---|---|---|---|---|---|---|---|---|---|
+| [fable-5.2_pass1](nvme/two-pass/boards/fable-5.2_pass1) | Claude Fable 5.2 | 1 | 98.5 min | $35.32 | 590 | 180 | 9 | PASS | 0 + 0 |
+| [fable-5.2_pass2](nvme/two-pass/boards/fable-5.2_pass2) | Claude Fable 5.2 | 2 | 79.2 min | $30.28 | 617 | 187 | 10 | PASS | 0 + 0 |
+| [astra-6.3_pass1](nvme/two-pass/boards/astra-6.3_pass1) | Astra 6.3 (gpt-6.3-astra) | 1 | 32.2 min | $14.46 | 716 | 208 | 18 | PASS | 0 + 0 |
+| [astra-6.3_pass2](nvme/two-pass/boards/astra-6.3_pass2) | Astra 6.3 (gpt-6.3-astra) | 2 | 21.5 min | $8.32 | 731 | 226 | 18 | PASS | 0 + 0 |
+
+The wait between the two passes was 39 min for Fable and 15 min for Astra, and in its second pass Fable started one
+sub-agent to review its board. `nvme/two-pass/RESULTS.md` has the details.
 
 ## How the boards were judged
 
