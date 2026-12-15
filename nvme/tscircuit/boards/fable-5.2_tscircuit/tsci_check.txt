@@ -1,0 +1,159 @@
+$ tsci check
+Using entrypoint from tscircuit config: 'index.circuit.tsx'
+Errors: 0
+Warnings: 153
+- source_refdes_convention_warning: The "Y" prefix is being used with a <chip />, try using it with a <crystal />
+- source_unnamed_trace_warning: <trace#668(from:.J1 > .pin2 to:.U5 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#669(from:.J1 > .pin3 to:.U5 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#670(from:.U5 > .pin1 to:.U5 > .pin10) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#671(from:.U5 > .pin2 to:.U5 > .pin9) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#672(from:.U5 > .pin4 to:.U5 > .pin7) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#673(from:.U5 > .pin5 to:.U5 > .pin6) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#674(from:.U5 > .pin10 to:.C19 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#675(from:.U5 > .pin9 to:.C20 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#676(from:.C19 > .pin1 to:.U1 > .pin21) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#677(from:.C20 > .pin1 to:.U1 > .pin22) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#678(from:.U5 > .pin4 to:.J1 > .pin23) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#679(from:.U5 > .pin5 to:.J1 > .pin22) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#680(from:.U5 > .pin7 to:.U1 > .pin26) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#681(from:.U5 > .pin6 to:.U1 > .pin27) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#682(from:.J1 > .pin10 to:.U6 > .pin6) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#683(from:.J1 > .pin11 to:.U6 > .pin7) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#684(from:.U6 > .pin5 to:.U6 > .pin6) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#685(from:.U6 > .pin4 to:.U6 > .pin7) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#686(from:.U6 > .pin2 to:.U6 > .pin9) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#687(from:.U6 > .pin1 to:.U6 > .pin10) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#688(from:.U6 > .pin5 to:.U1 > .pin28) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#689(from:.U6 > .pin4 to:.U1 > .pin29) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#690(from:.U6 > .pin9 to:.J1 > .pin15) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#691(from:.U6 > .pin10 to:.J1 > .pin14) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#692(from:.U6 > .pin2 to:.C22 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#693(from:.U6 > .pin1 to:.C21 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#694(from:.C22 > .pin1 to:.U1 > .pin23) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#695(from:.C21 > .pin1 to:.U1 > .pin24) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#696(from:.J1 > .pin6 to:.J1 > .pin18) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#697(from:.J1 > .pin7 to:.J1 > .pin19) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#698(from:.U4 > .pin3 to:.J1 > .pin19) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#699(from:.U4 > .pin1 to:.J1 > .pin18) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#700(from:.U4 > .pin3 to:.U4 > .pin4) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#701(from:.U4 > .pin1 to:.U4 > .pin6) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#702(from:.U4 > .pin4 to:.U1 > .pin17) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#703(from:.U4 > .pin6 to:.U1 > .pin18) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#704(from:.U1 > .pin41 to:.J2 > .pin41) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#705(from:.U1 > .pin42 to:.J2 > .pin43) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#706(from:.U1 > .pin44 to:.C24 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#707(from:.U1 > .pin45 to:.C23 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#708(from:.C24 > .pin2 to:.J2 > .pin47) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#709(from:.C23 > .pin2 to:.J2 > .pin49) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#710(from:.U1 > .pin47 to:.J2 > .pin53) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#711(from:.U1 > .pin48 to:.J2 > .pin55) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#712(from:.U1 > .pin50 to:.Y1 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#713(from:.U1 > .pin51 to:.Y1 > .pin3) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#714(from:.Y1 > .pin3 to:.C2 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#715(from:.Y1 > .pin1 to:.C1 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#716(from:.U1 > .pin39 to:.R1 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#717(from:.U1 > .pin15 to:.C3 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#718(from:.C3 > .pin1 to:.R2 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#719(from:.U1 > .pin10 to:.R5 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#720(from:.R5 > .pin2 to:.R6 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#721(from:.U1 > .pin8 to:.D1 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#722(from:.D1 > .pin2 to:.R4 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#723(from:.U1 > .pin62 to:.J1 > .pin5) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#725(from:.U1 > .pin61 to:.J1 > .pin17) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#727(from:.U1 > .pin54 to:.J2 > .pin50) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#728(from:.U1 > .pin55 to:.J2 > .pin52) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#730(from:.U1 > .pin3 to:.U3 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#731(from:.U1 > .pin4 to:.U3 > .pin6) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#732(from:.U1 > .pin5 to:.U3 > .pin5) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#733(from:.U1 > .pin7 to:.U3 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#734(from:.U3 > .pin1 to:.R3 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#735(from:.U1 > .pin6 to:.C16 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#739(from:.U1 > .pin32 to:.C17 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#741(from:.U1 > .pin52 to:.C18 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#744(from:.C4 > .pin1 to:.U3 > .pin8) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#745(from:.U3 > .pin8 to:.U3 > .pin7) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#746(from:.U3 > .pin3 to:.R3 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#752(from:.U1 > .pin2 to:.C9 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#763(from:.U1 > .pin20 to:.C10 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#764(from:.U1 > .pin30 to:.C11 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#765(from:.U1 > .pin40 to:.C12 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#766(from:.U1 > .pin49 to:.C13 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#767(from:.U1 > .pin53 to:.C14 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#769(from:.U1 > .pin19 to:.C15 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#770(from:.U1 > .pin64 to:.L1 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#771(from:.J1 > .pin4 to:.J1 > .pin21) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#772(from:.J1 > .pin9 to:.J1 > .pin16) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#773(from:.U1 > .pin1 to:.C6 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#774(from:.C6 > .pin1 to:.C5 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#775(from:.U1 > .pin16 to:.C7 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#780(from:.U2 > .pin6 to:.C29 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#781(from:.U2 > .pin4 to:.R10 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#782(from:.R10 > .pin2 to:.R11 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#783(from:.U2 > .pin5 to:.R12 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#784(from:.R10 > .pin1 to:.C30 > .pin1) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#788(from:.J1 > .pin1 to:.J1 > .pin24) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#789(from:.U1 > .pin60 to:.U1 > .pin65) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#790(from:.C14 > .pin2 to:.U1 > .pin60) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#791(from:.R7 > .pin2 to:.C15 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#792(from:.C15 > .pin2 to:.C10 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#793(from:.Y1 > .pin4 to:.Y1 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#794(from:.C2 > .pin2 to:.C1 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#795(from:.Y1 > .pin2 to:.C2 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#796(from:.C6 > .pin2 to:.C9 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#797(from:.C9 > .pin2 to:.C16 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_unnamed_trace_warning: <trace#798(from:.C33 > .pin2 to:.C32 > .pin2) /> is missing a name. Add a name prop to make the trace easier to identify.
+- source_component_pins_underspecified_warning: All pins on H1 are underspecified (no pinAttributes set)
+- source_no_power_pin_defined_warning: U1 has no pin with requires_power=true
+- source_no_ground_pin_defined_warning: U1 has no pin with requires_ground=true
+- source_no_power_pin_defined_warning: U2 has no pin with requires_power=true
+- source_no_ground_pin_defined_warning: U2 has no pin with requires_ground=true
+- source_component_pins_underspecified_warning: All pins on U2 are underspecified (no pinAttributes set)
+- source_no_power_pin_defined_warning: U3 has no pin with requires_power=true
+- source_no_ground_pin_defined_warning: U3 has no pin with requires_ground=true
+- source_no_power_pin_defined_warning: U4 has no pin with requires_power=true
+- source_no_ground_pin_defined_warning: U4 has no pin with requires_ground=true
+- source_component_pins_underspecified_warning: All pins on U4 are underspecified (no pinAttributes set)
+- source_no_power_pin_defined_warning: U5 has no pin with requires_power=true
+- source_no_ground_pin_defined_warning: U5 has no pin with requires_ground=true
+- source_component_pins_underspecified_warning: All pins on U5 are underspecified (no pinAttributes set)
+- source_no_power_pin_defined_warning: U6 has no pin with requires_power=true
+- source_no_ground_pin_defined_warning: U6 has no pin with requires_ground=true
+- source_component_pins_underspecified_warning: All pins on U6 are underspecified (no pinAttributes set)
+- source_no_power_pin_defined_warning: Y1 has no pin with requires_power=true
+- source_no_ground_pin_defined_warning: Y1 has no pin with requires_ground=true
+- source_component_pins_underspecified_warning: All pins on Y1 are underspecified (no pinAttributes set)
+- source_no_power_pin_defined_warning: D1 has no pin with requires_power=true
+- source_no_ground_pin_defined_warning: D1 has no pin with requires_ground=true
+- source_component_pins_underspecified_warning: All pins on D1 are underspecified (no pinAttributes set)
+- schematic_missing_sheet_warning: No <schematicsheet> was found. Add a <schematicsheet> to define the schematic drawing area.
+- pcb_connector_not_in_accessible_orientation_warning: J2 is facing x+ but should face y- so the connector is accessible from the board edge
+- source_missing_manufacturer_part_number_warning: <connector#33 name=".J2" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+- source_missing_manufacturer_part_number_warning: <chip#103 name=".H1" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+- source_missing_manufacturer_part_number_warning: <chip#216 name=".Y1" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+- source_missing_manufacturer_part_number_warning: <chip#225 name=".D1" /> is missing a manufacturer part number and could not be resolved to a supplier part. Specify mpn, manufacturerPartNumber, or mfn, provide supplierPartNumbers, or configure a parts engine to select a part. If this part will not be assembled, mark it doNotPlace.
+- schematic_component_styling_warning: R5 overlaps C7. Separate their schematic bodies, preserving pin connections and rerouting attached traces.
+- schematic_component_styling_warning: R11 overlaps C30. Separate their schematic bodies, preserving pin connections and rerouting attached traces.
+- schematic_component_styling_warning: Net labels attached to J1 or U1 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to U1 or J1 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to U4 or J1 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to J2 or U1 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to Y1 or J2 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to C1 or J2 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to J2 or C23 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to J2 or C24 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to C22 or U1 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to U5 or U3 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to L1 or U3 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to C6 or U5 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to C19 or U5 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to R5 or R6 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to R6 or R5 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to R11 or C30 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to C30 or R11 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to C20 or C21 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to C21 or C20 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to C20 or C22 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- schematic_component_styling_warning: Net labels attached to C21 or C22 overlap the other component or its labels. Separate the components and their attached labels, preserving pin connections and rerouting affected traces.
+- supplier_footprint_mismatch_warning: chip "U4": the courtyard could not be checked because numbered pad positions do not match the USBLC6-2SC6 reference footprint. Check the selected package and pin layout.
+Warning: 2 chip overlaps detected in final layout: R5 overlaps C7 (area: 0.0469), R11 overlaps C30 (area: 0.1428)
+(exit 0)

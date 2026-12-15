@@ -1,0 +1,23 @@
+$ python3 judge/referee.py --tscircuit . --finished --rebuild
+(built a temporary copy of .: tsci build exit 0 after 26.5 s)
+== tscircuit: <a temporary folder>/dist/index/circuit.json
+   58 parts, 310 pads, 47 nets, 4 copper layers, outline 110.000 x 28.000 mm
+   copper drawn: 414 tracks, 336 vias, 96 zones/pours
+   unrouted: tscircuit reports 0 port(s) not connected by copper
+PASS (tscircuit): parts, pads, nets, outline, layers, fixed parts and sides equal design.json; every part inside the outline, no courtyard overlap
+PASS
+(exit 0)
+
+$ python3 judge/same_rules_drc.py --tscircuit . --rebuild
+(built a temporary copy of .: tsci build exit 0 after 26.2 s)
+== rule check: tscircuit .
+   tsci export: exit 0 after 2.1 s
+   hole offsets put back in the pad's axes on 2 turned pad(s) (an export error; see fix_drill_offsets)
+   corner rounding given back to 2 plated-hole pad(s) (an export error; see fix_rounded_hole_pads)
+   rules: clearance 0.1, track 0.1, via diameter 0.5, hole 0.2, edge 0.2, hole clearance 0.2, hole to hole 0.2; default clearance/track/via/drill 0.1/0.15/0.5/0.2; plus the custom rules
+   converted board: 4 copper layers, 58 parts, 592 tracks, 336 vias, 96 zones
+   violations by type: none
+   unconnected items: 0
+   set aside by filter 'library links': lib_footprint_issues x58
+TOTAL: 0 violations + 0 unconnected = 0
+(exit 0)

@@ -421,5 +421,32 @@
    "cost_approx": false,
    "note": "pass 2, in the Codex CLI"
   }
+ ],
+ "nvme/tscircuit": [
+  {
+   "referee": "PASS",
+   "tracks": 414,
+   "vias": 336,
+   "zones": 96,
+   "violations": 0,
+   "unconnected": 0,
+   "tsci_check_exit": 0,
+   "tsci_check_warnings": 153,
+   "tsci_check_errors": 0,
+   "export": {
+    "tsci_export_exit": 0,
+    "tsci_export_seconds": 2.1,
+    "export_file_version": "20241229",
+    "drill_offsets_fixed": 2,
+    "rounded_hole_pads_fixed": 2
+   },
+   "slug": "fable-5.2_tscircuit",
+   "model": "Claude Fable 5.2",
+   "tool": "tscircuit 0.0.3362",
+   "time_min": 50.9,
+   "cost_usd": 20.74,
+   "cost_approx": false,
+   "note": "in Claude Code; the agent switched tscircuit's autorouter off and wrote the layout as code"
+  }
  ]
 }

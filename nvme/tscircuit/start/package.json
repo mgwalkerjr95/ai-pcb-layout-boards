@@ -1,0 +1,16 @@
+{
+  "name": "nvme-bridge",
+  "version": "4.0.0",
+  "private": true,
+  "description": "USB-C to M.2 NVMe SSD adapter (JMicron JMS583)",
+  "main": "index.circuit.tsx",
+  "scripts": {
+    "build": "tsci build",
+    "dev": "tsci dev",
+    "snapshot": "tsci snapshot"
+  },
+  "devDependencies": {
+    "@tscircuit/cli": "0.1.2511",
+    "tscircuit": "0.0.3362"
+  }
+}

@@ -4,7 +4,8 @@ These are the finished boards from a test of AI agents doing PCB layout in KiCad
 footprints, design rules and task, started from the same unplaced board, and worked with no person helping. The
 boards are here so you can open them and judge them yourself.
 
-There are three test boards and 23 finished layouts, and one two-pass test on the third board:
+There are three test boards and 23 finished layouts, one two-pass test on the third board, and one layout of the
+third board made in tscircuit, not KiCad:
 
 - **`buck/`**: a 24 V to 5 V, 5 A synchronous buck converter. 25 parts, 45 x 33 mm, 4 layers. 11 layouts.
 - **`iox32/`**: a 32-channel I2C I/O expander. 115 parts and 4 mounting holes, 215 connections, 2 layers. 10 layouts.
@@ -12,6 +13,8 @@ There are three test boards and 23 finished layouts, and one two-pass test on th
   pairs. 2 layouts.
 - **`nvme/two-pass/`**: the same adapter laid out again by the same two models, each then given a second prompt
   to find and fix the faults in its own layout. 4 boards: each model's board after pass 1 and after pass 2.
+- **`nvme/tscircuit/`**: the same adapter laid out by Claude Fable 5.2 in tscircuit, where the board is a
+  TypeScript file. 1 layout, with its own starting kit and judge.
 
 Every layout here passes its board's judge with 0 DRC violations and 0 unconnected items. Passing the judge does not
 prove a board works.
@@ -127,6 +130,25 @@ stood then. Time and cost are for that pass alone.
 The wait between the two passes was 39 min for Fable and 15 min for Astra, and in its second pass Fable started one
 sub-agent to review its board. `nvme/two-pass/RESULTS.md` has the details.
 
+### USB-C to NVMe adapter in tscircuit
+
+Claude Fable 5.2 laid out the same adapter in [tscircuit](https://tscircuit.com), with the newest tscircuit and
+tscircuit's own skill for AI agents installed. The task is the KiCad one with three changes
+(`nvme/tscircuit/start/TASK.md`, 302 words): it says "with tscircuit", it describes the tscircuit board file, and
+"finished" also needs `tsci check` to pass. It says nothing about how to route. The agent switched tscircuit's
+autorouter off and wrote every part position, track, via and copper area itself as code, so this board does not test
+the autorouter.
+
+| Run | Model | Tool | Time | Cost | Tracks | Vias | Pours | Referee | DRC (violations + unconnected) | `tsci check` |
+|---|---|---|---|---|---|---|---|---|---|---|
+| [fable-5.2_tscircuit](nvme/tscircuit/boards/fable-5.2_tscircuit) | Claude Fable 5.2 | tscircuit 0.0.3362 | 50.9 min | $20.74 | 414 | 336 | 96 | PASS | 0 + 0 | 0 errors, 153 warnings |
+
+The delivered board is `index.circuit.tsx`. The rule check is still KiCad's, with the same rules as the KiCad
+boards: the judge exports the tscircuit board to KiCad's format and checks that. The export is in the folder as
+`export.kicad_pcb`, so the board can be opened in KiCad too. The time and cost are not like for like with the KiCad
+runs above: the task differs in those three places and this agent had a skill written for its tool.
+`nvme/tscircuit/RESULTS.md` has the details and how to rerun the judge.
+
 ## How the boards were judged
 
 The scripts are in each board's `start/judge/` and need Python 3 and KiCad 10.0 (`kicad-cli`).
@@ -138,7 +160,8 @@ The scripts are in each board's `start/judge/` and need Python 3 and KiCad 10.0 
 - **`score.py`** (I/O expander only) measures track length and counts vias.
 
 The USB-C to NVMe adapter's judge has the first two only. Its `same_rules_drc.py` reads the kit's rules from
-`judge/test_rules.json`.
+`judge/test_rules.json`. The tscircuit layout has its own copy of the two scripts in `nvme/tscircuit/start/judge/`,
+which build the tscircuit project first and also need the installed tscircuit.
 
 To rerun them on a board:
 
