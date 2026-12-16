@@ -1,0 +1,21 @@
+{
+ "note": "Every failure on the unaltered files was re-derived by hand from the raw file text (awk/grep on coordinates and aperture sizes), without the checker's geometry code. All were real; none was a reader artefact. One artefact was found and fixed during development: an early version took a via pad lying inside a component pad for the pad itself, which gave board B a false pad-to-pad failure of 0.114 mm. Pads are now taken as the flash centred on the pad position.",
+ "A tscircuit (NVMe-A1)": [
+  {"finding": "SMD pad to pad 0.100 mm (limit 0.15)", "verdict": "real",
+   "by_hand": "L4-Bottom.GBL lines 115 and 121 flash aperture D16 (rectangle 0.57 x 0.54) at (12.55, 17.51) and (12.55, 16.87). Facing edges at y = 17.51 - 0.27 = 17.24 and 16.87 + 0.27 = 17.14: gap 0.10 mm. Pads C25.1 (V1V0) and C26.2 (GND). Two more pairs: C23.2/C29.1 0.12 mm, C29.2/C30.1 0.135 mm."},
+  {"finding": "Component-hole annular ring 0.125 mm (absolute minimum 0.15, recommended 0.20)", "verdict": "real",
+   "by_hand": "PLATED.drl tool T05 = 0.40 mm (12 holes, J1 pins) lands are C,0.65 flashes: (0.65 - 0.40)/2 = 0.125. Tool T06 = 1.10 mm (4 holes, J1 shell) lands are C,1.35 flashes: (1.35 - 1.10)/2 = 0.125. Same on all four layers. 16 holes."},
+  {"finding": "Component hole wall to other-net copper, outer layer 0.248 mm (limit 0.28)", "verdict": "real",
+   "by_hand": "L4-Bottom.GBL lines 196-199: track with aperture D22 (0.207 mm) turns at (13.40, 7.31). J1 pin hole 0.40 mm at (13.80, 7.69). Distance centre to corner = sqrt(0.40^2 + 0.38^2) = 0.5517; minus half track 0.1035, minus hole radius 0.20 = 0.248 mm. 12 holes are under the limit."},
+  {"finding": "Component hole wall to other-net copper, inner layers 0.275 mm (limit 0.30)", "verdict": "real",
+   "by_hand": "J1 pins sit at 0.80 mm pitch in a row (for example (12.60, 6.99) and (13.40, 6.99)) with 0.40 mm holes and 0.65 mm pads on L2 and L3: 0.80 - 0.20 - 0.325 = 0.275 mm from one pin's hole to the next pin's pad. All 16 J1 holes are under the limit on an inner layer."},
+  {"finding": "Hole to hole 0.333 mm where a component hole is involved (limit 0.45); 19 pairs", "verdict": "real",
+   "by_hand": "Plated 1.10 mm at (15.13, 7.09) and non-plated 0.95 mm at (14.60, 8.34): sqrt(0.53^2 + 1.25^2) = 1.3577; minus 0.55 and 0.475 = 0.333 mm. J1 pins 0.40 mm at 0.80 mm pitch give 0.40 mm. Every one of the 19 pairs includes a J1 hole; one pair is via (10.22, 8.27) to pin (10.60, 7.69) at 0.393 mm."}
+ ],
+ "B KiCad (Kestrel A1)": [
+  {"finding": "Non-plated hole wall to copper on inner layers 0.1805 mm (limit 0.20)", "verdict": "real",
+   "by_hand": "Kestrel-NPTH.drl: 1.10 mm hole at (118.25, -109.0). Kestrel-In2_Cu.gbr line 2114 has pour vertex (118.392513, -109.716464): distance to the hole centre 0.7305; minus radius 0.55 = 0.1805 mm. Kestrel-In1_Cu.gbr line 402 gives the same 0.1805. Around the 1.60 mm hole at (118.25, -89.0) the nearest pour vertices (In1 line 4021, In2 line 5543) are 0.9808 from the centre: 0.1808 mm from the wall. 2 holes under the limit."},
+  {"finding": "Via in pad (89 vias with the hole centre inside an SMD pad, 7 more overlapping a pad edge)", "verdict": "real (one example checked)",
+   "by_hand": "Kestrel-F_Cu.gbr line 269 flashes pad U3.5 (rounded rectangle 1.95 x 0.60) at (91.875, -94.745); line 901 flashes a via pad at (91.90, -94.75); Kestrel-PTH.drl has a 0.20 mm hole there; Kestrel-F_Paste.gbr line 105 has a paste opening over it. The count of 96 matches the separate count of via holes under paste openings (96)."}
+ ]
+}

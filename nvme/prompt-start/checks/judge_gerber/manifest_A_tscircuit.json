@@ -1,0 +1,32 @@
+{
+ "name": "A tscircuit (NVMe-A1)",
+ "root": "../../boards/astra-6.3_tscircuit/output/Gerbers",
+ "copper": {
+  "L1": "L1-Top.GTL",
+  "L2": "L2-Ground.G2",
+  "L3": "L3-Power.G3",
+  "L4": "L4-Bottom.GBL"
+ },
+ "plated_drills": [
+  "PLATED.drl"
+ ],
+ "nonplated_drills": [
+  "NON_PLATED.drl"
+ ],
+ "profile": "Profile.GKO",
+ "mask": {
+  "top": "top.GTM",
+  "bottom": "bottom.GBM"
+ },
+ "paste": {
+  "top": "top.GTP",
+  "bottom": "bottom.GBP"
+ },
+ "netlist": "netlists/A_tscircuit.json",
+ "special_handling": [
+  "Layer files named by the board's README: L1-Top.GTL, L2-Ground.G2, L3-Power.G3, L4-Bottom.GBL.",
+  "Netlist coordinates (Circuit JSON, board-centred) shifted by (+55, +14) mm to the Gerber origin at the lower-left corner.",
+  "Inner layers use clear polarity (LPC) regions cut out of dark pours, then further dark objects; applied in file order.",
+  "Pads without a net in Circuit JSON (42) are treated as one-pad nets, like KiCad's 'unconnected-(...)' nets."
+ ]
+}

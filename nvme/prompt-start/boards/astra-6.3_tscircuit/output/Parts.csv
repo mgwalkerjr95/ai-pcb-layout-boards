@@ -1,0 +1,24 @@
+﻿References,Qty,Value or type,Package,Manufacturer,Candidate part number,Selection notes
+U1,1,JMS583,QFN64-8x8-0.4-EP4.46,JMicron,JMS583,"QFN64 8x8, 0.4 pitch. Confirm mask revision, straps and firmware with distributor."
+U3,1,W25X40CLSSIG,SOIC-8,Winbond,W25X40CLSSIG,4 Mbit 3.3 V SPI NOR. Check sourcing and approved image before fitting.
+U4,1,TPS3839K33DBZR,SOT-23,TI,TPS3839K33DBZR,"2.93 V threshold, active low, push-pull"
+U2,1,TPS563201DDCR,SOT-23-6,TI,TPS563201DDCR,"DDC, 3 A synchronous step-down"
+J2,1,1-2199230-6,M.2-M,TE Connectivity,1-2199230-6,"Key M, 4.2 mm body, 67 contacts"
+J1,1,12401548E4#2A,USB-C Gen2,Amphenol,12401548E4#2A,24-pin hybrid USB 3.2 Gen 2. Obsolete. Secure stock or requalify replacement first.
+Y1,1,25MHz,3225,Epson,TSX-3225 25.0000MF10Z-C0,"25 MHz, 10 pF load, 40 ohm ESR. Confirm ordering suffix and load trim."
+L2,1,4.7uH,XAL4030,Coilcraft,XAL4030-472MEC,"4.7 uH shielded, 4.6 A Isat typical"
+L1,1,2.2uH,XAL5030,Coilcraft,XAL5030-222MEC,"2.2 uH shielded, 9.2 A Isat typical"
+R1,1,12k,0402,Yageo,RC0402FR-0712KL,1% thick film
+"R2, R4, R7, R8, R10",5,10k,0402,Yageo,RC0402FR-0710KL,1% thick film
+R3,1,15k,0402,Yageo,RC0402FR-0715KL,1% thick film
+"R5, R6",2,5.1k,0402,Yageo,RC0402FR-075.1KL,1% thick film
+R9,1,33.2k,0402,Yageo,RC0402FR-0733.2KL,1% thick film
+"C5, C6, C7, C8",4,220nF,0402,Murata,GRM155R61A224KE19D,10 V X5R 10%
+"C1, C2, C3, C4, C9, C12, C23, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C36",20,100nF,0402,Murata,GRM155R71C104KA88D,16 V X7R 10%
+"C10, C18",2,10uF,0805,Murata,GRM21BR61A106KE19L,10 V X5R 10%
+"C11, C13",2,1uF,0402,Murata,GRM155R61A105KE15D,10 V X5R 10%
+"C14, C21, C22",3,4.7uF,0603,Murata,GRM188R61A475KE15D,10 V X5R 10%
+"C15, C16",2,15pF,0402,Murata,GRM1555C1H150JA01D,50 V C0G 5%
+C17,1,100nF,0603,Murata,GRM188R71C104KA01D,16 V X7R 10%
+"C19, C20",2,22uF,1206,Murata,GRM31CR61A226KE15L,10 V X5R 10%. Verify effective capacitance under bias.
+H1,1,M2 spacer + fastener kit,2.30 mm NPTH,Mechanical,Select to enclosure,"Nominal 2.48 mm card seating plane. Verify spacer, screw length and insulation before procurement."

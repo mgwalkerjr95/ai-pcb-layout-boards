@@ -1,0 +1,27 @@
+{
+  "name": "jms583-nvme-a1",
+  "version": "1.0.0",
+  "description": "USB-C to M-key 2280 NVMe, PCIe x2",
+  "main": "index.circuit.tsx",
+  "keywords": [
+    "tscircuit",
+    "circuit",
+    "pcb",
+    "electronics"
+  ],
+  "scripts": {
+    "dev": "tsci dev",
+    "build": "bash design/release.sh",
+    "snapshot": "tsci snapshot",
+    "snapshot:update": "tsci snapshot --update",
+    "start": "tsci dev",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "tscircuit": "0.0.3366",
+    "typescript": "~5.9.3",
+    "@tscircuit/checks": "0.0.285",
+    "@types/react": "^19.0.0"
+  },
+  "private": true
+}

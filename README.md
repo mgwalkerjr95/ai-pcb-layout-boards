@@ -4,8 +4,8 @@ These are the finished boards from a test of AI agents doing PCB layout in KiCad
 footprints, design rules and task, started from the same unplaced board, and worked with no person helping. The
 boards are here so you can open them and judge them yourself.
 
-There are three test boards and 23 finished layouts, one two-pass test on the third board, and one layout of the
-third board made in tscircuit, not KiCad:
+There are three test boards and 23 finished layouts, one two-pass test on the third board, one layout of the
+third board made in tscircuit, not KiCad, and one test that starts from a prompt and no files at all:
 
 - **`buck/`**: a 24 V to 5 V, 5 A synchronous buck converter. 25 parts, 45 x 33 mm, 4 layers. 11 layouts.
 - **`iox32/`**: a 32-channel I2C I/O expander. 115 parts and 4 mounting holes, 215 connections, 2 layers. 10 layouts.
@@ -15,9 +15,12 @@ third board made in tscircuit, not KiCad:
   to find and fix the faults in its own layout. 4 boards: each model's board after pass 1 and after pass 2.
 - **`nvme/tscircuit/`**: the same adapter laid out by Claude Fable 5.2 in tscircuit, where the board is a
   TypeScript file. 1 layout, with its own starting kit and judge.
+- **`nvme/prompt-start/`**: the adapter designed from a one-paragraph prompt in an empty folder, with no schematic
+  and no footprints given, by Astra 6.3 once in tscircuit and once in KiCad. 2 boards, each with its own schematic.
 
-Every layout here passes its board's judge with 0 DRC violations and 0 unconnected items. Passing the judge does not
-prove a board works.
+Every layout in the first five passes its board's judge with 0 DRC violations and 0 unconnected items. Passing the
+judge does not prove a board works. The two boards of `nvme/prompt-start/` have no starting kit to be judged against;
+they were checked from their Gerber files (see below).
 
 ## What is in each folder
 
@@ -149,6 +152,33 @@ boards: the judge exports the tscircuit board to KiCad's format and checks that.
 runs above: the task differs in those three places and this agent had a skill written for its tool.
 `nvme/tscircuit/RESULTS.md` has the details and how to rerun the judge.
 
+### USB-C to NVMe adapter from a prompt
+
+Astra 6.3 (gpt-6.3-astra, high reasoning effort, in the Codex CLI) got one paragraph and an empty folder, once with
+tscircuit and once with KiCad. The two prompts differ in the tool's name only (`nvme/prompt-start/prompts/`):
+
+> Design a USB-C to M.2 NVMe SSD adapter using tscircuit. Use a JMS583 bridge chip and a TPS563201 regulator for the
+> 3.3 V rail. The board is 110 × 28 mm with 4 layers on JLCPCB's JLC04161H-7628 stackup. It takes a 2280 SSD over
+> PCIe x2, runs USB at 10 Gb/s, and the 3.3 V rail supplies 3 A in total. Give me the schematic, the routed board,
+> Gerber files, a parts list and a short report of what you checked.
+
+There was no schematic, footprint or board file to start from. Each agent picked the parts, drew the schematic, laid
+out the board and wrote the fabrication files. Both had the same web access. The tscircuit run had tscircuit and
+tscircuit's own skill for AI agents; the KiCad run had plain KiCad with its standard libraries.
+
+| Run | Tool | Time | Cost (estimate) | Parts | Vias | Opens / shorts | JLCPCB limits not met |
+|---|---|---|---|---|---|---|---|
+| [astra-6.3_tscircuit](nvme/prompt-start/boards/astra-6.3_tscircuit) | tscircuit 0.0.3366 | 31.7 min | $11.51 | 55 | 136 | 0 / 0 | 5 |
+| [astra-6.3_kicad](nvme/prompt-start/boards/astra-6.3_kicad) | KiCad 10.0.8 | 24.6 min | $8.53 | 58 | 199 | 0 / 0 | 1 |
+
+These two boards are different circuits with different parts, so the judge of `nvme/start/` does not apply. The last
+two columns are from one script that reads each board's Gerber and drill files and measures them against JLCPCB's
+published limits (`nvme/prompt-start/checks/`). The KiCad board also needs filled and capped vias, which cost extra.
+In tscircuit the agent switched the autorouter off and wrote every track from a Python script; in KiCad it wrote the
+high-speed and power tracks by hand in Python and a small router of its own in C++ for the rest. Neither board has
+been built. `nvme/prompt-start/RESULTS.md` has the side-by-side pictures, the checks and an AI review of each
+circuit.
+
 ## How the boards were judged
 
 The scripts are in each board's `start/judge/` and need Python 3 and KiCad 10.0 (`kicad-cli`).
@@ -188,4 +218,5 @@ python3 ../../start/judge/score.py --kicad iox32.kicad_pcb
 ## What is not here
 
 Only the boards, the starting kit, the judge and the agents' reports are in this repository. The agents' own
-scripts, the session logs and the time-lapse recordings are not.
+scripts, the session logs and the time-lapse recordings are not. `nvme/prompt-start/` is the one exception for
+scripts: there the agents' scripts are how the boards were written, so they are included.

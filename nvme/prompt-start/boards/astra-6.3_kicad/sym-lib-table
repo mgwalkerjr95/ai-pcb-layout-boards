@@ -1,0 +1,4 @@
+(sym_lib_table
+ (version 7)
+ (lib (name "Kestrel")(type "KiCad")(uri "${KIPRJMOD}/Kestrel.kicad_sym")(options "")(descr "Local symbols"))
+)

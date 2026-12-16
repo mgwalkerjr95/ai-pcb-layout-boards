@@ -1,0 +1,271 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "rules": {
+        "min_clearance": 0.1,
+        "min_track_width": 0.1,
+        "min_via_diameter": 0.45,
+        "min_through_hole_diameter": 0.2,
+        "min_via_annular_width": 0.1,
+        "min_hole_clearance": 0.18,
+        "min_hole_to_hole": 0.25,
+        "min_copper_edge_clearance": 0.3,
+        "min_silk_clearance": 0.1,
+        "min_silk_text_height": 0.65,
+        "min_silk_text_thickness": 0.1
+      },
+      "track_widths": [
+        0,
+        0.125,
+        0.16,
+        0.2,
+        0.255,
+        0.27,
+        0.55,
+        1.0
+      ],
+      "via_dimensions": [
+        {
+          "diameter": 0,
+          "drill": 0
+        },
+        {
+          "diameter": 0.45,
+          "drill": 0.2
+        }
+      ]
+    }
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "Kestrel.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.1,
+        "track_width": 0.16,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.255,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "bus_width": 12,
+        "wire_width": 6
+      },
+      {
+        "name": "USB Gen2",
+        "clearance": 0.1,
+        "track_width": 0.29,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_gap": 0.21,
+        "diff_pair_width": 0.29,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "bus_width": 12,
+        "wire_width": 6
+      },
+      {
+        "name": "PCIe Gen3",
+        "clearance": 0.1,
+        "track_width": 0.31,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_gap": 0.19,
+        "diff_pair_width": 0.31,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "bus_width": 12,
+        "wire_width": 6
+      },
+      {
+        "name": "Clock",
+        "clearance": 0.1,
+        "track_width": 0.25,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_width": 0.25,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "bus_width": 12,
+        "wire_width": 6
+      },
+      {
+        "name": "USB2",
+        "clearance": 0.1,
+        "track_width": 0.19,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_gap": 0.18,
+        "diff_pair_width": 0.19,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "bus_width": 12,
+        "wire_width": 6
+      },
+      {
+        "name": "Supply",
+        "clearance": 0.1,
+        "track_width": 0.55,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_gap": 0.2,
+        "diff_pair_width": 0.55,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "bus_width": 12,
+        "wire_width": 6
+      }
+    ],
+    "meta": {
+      "version": 3
+    },
+    "netclass_patterns": [
+      {
+        "netclass": "USB Gen2",
+        "pattern": "TX1C_P"
+      },
+      {
+        "netclass": "USB Gen2",
+        "pattern": "TX1C_N"
+      },
+      {
+        "netclass": "USB Gen2",
+        "pattern": "TX2C_N"
+      },
+      {
+        "netclass": "USB Gen2",
+        "pattern": "TX2C_P"
+      },
+      {
+        "netclass": "USB Gen2",
+        "pattern": "RX1_P"
+      },
+      {
+        "netclass": "USB Gen2",
+        "pattern": "RX1_N"
+      },
+      {
+        "netclass": "USB Gen2",
+        "pattern": "RX2_N"
+      },
+      {
+        "netclass": "USB Gen2",
+        "pattern": "RX2_P"
+      },
+      {
+        "netclass": "USB Gen2",
+        "pattern": "TX1_P"
+      },
+      {
+        "netclass": "USB Gen2",
+        "pattern": "TX1_N"
+      },
+      {
+        "netclass": "USB Gen2",
+        "pattern": "TX2_P"
+      },
+      {
+        "netclass": "USB Gen2",
+        "pattern": "TX2_N"
+      },
+      {
+        "netclass": "PCIe Gen3",
+        "pattern": "PRX1_N"
+      },
+      {
+        "netclass": "PCIe Gen3",
+        "pattern": "PRX1_P"
+      },
+      {
+        "netclass": "PCIe Gen3",
+        "pattern": "PTX1C_N"
+      },
+      {
+        "netclass": "PCIe Gen3",
+        "pattern": "PTX1C_P"
+      },
+      {
+        "netclass": "PCIe Gen3",
+        "pattern": "PRX0_N"
+      },
+      {
+        "netclass": "PCIe Gen3",
+        "pattern": "PRX0_P"
+      },
+      {
+        "netclass": "PCIe Gen3",
+        "pattern": "PTX0C_N"
+      },
+      {
+        "netclass": "PCIe Gen3",
+        "pattern": "PTX0C_P"
+      },
+      {
+        "netclass": "PCIe Gen3",
+        "pattern": "PTX1_N"
+      },
+      {
+        "netclass": "PCIe Gen3",
+        "pattern": "PTX1_P"
+      },
+      {
+        "netclass": "PCIe Gen3",
+        "pattern": "PTX0_N"
+      },
+      {
+        "netclass": "PCIe Gen3",
+        "pattern": "PTX0_P"
+      },
+      {
+        "netclass": "Clock",
+        "pattern": "REF_N"
+      },
+      {
+        "netclass": "Clock",
+        "pattern": "REF_P"
+      },
+      {
+        "netclass": "USB2",
+        "pattern": "USB_N"
+      },
+      {
+        "netclass": "USB2",
+        "pattern": "USB_P"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "+5V_SW"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "+1V0"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "VBUS"
+      }
+    ]
+  },
+  "pcbnew": {
+    "page_layout_descr_file": ""
+  },
+  "sheets": [],
+  "text_variables": {}
+}

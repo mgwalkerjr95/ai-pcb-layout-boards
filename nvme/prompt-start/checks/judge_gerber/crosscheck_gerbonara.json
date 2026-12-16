@@ -1,0 +1,70 @@
+{
+ "A tscircuit (NVMe-A1)": {
+  "L1": {
+   "file": "L1-Top.GTL",
+   "area_gerber_py_mm2": 183.7049,
+   "area_gerbonara_mm2": 183.7049,
+   "area_where_images_differ_mm2": 0.0,
+   "islands_gerber_py": 209,
+   "islands_gerbonara": 209
+  },
+  "L2": {
+   "file": "L2-Ground.G2",
+   "area_gerber_py_mm2": 2928.1626,
+   "area_gerbonara_mm2": 2928.1626,
+   "area_where_images_differ_mm2": 0.0,
+   "islands_gerber_py": 84,
+   "islands_gerbonara": 84
+  },
+  "L3": {
+   "file": "L3-Power.G3",
+   "area_gerber_py_mm2": 2894.7009,
+   "area_gerbonara_mm2": 2894.7009,
+   "area_where_images_differ_mm2": 0.0,
+   "islands_gerber_py": 108,
+   "islands_gerbonara": 108
+  },
+  "L4": {
+   "file": "L4-Bottom.GBL",
+   "area_gerber_py_mm2": 119.7777,
+   "area_gerbonara_mm2": 119.7777,
+   "area_where_images_differ_mm2": 0.0,
+   "islands_gerber_py": 129,
+   "islands_gerbonara": 129
+  }
+ },
+ "B KiCad (Kestrel A1)": {
+  "L1": {
+   "file": "Kestrel-F_Cu.gbr",
+   "area_gerber_py_mm2": 2220.0547,
+   "area_gerbonara_mm2": 2220.0547,
+   "area_where_images_differ_mm2": 0.0,
+   "islands_gerber_py": 209,
+   "islands_gerbonara": 209
+  },
+  "L2": {
+   "file": "Kestrel-In1_Cu.gbr",
+   "area_gerber_py_mm2": 2967.0228,
+   "area_gerbonara_mm2": 2967.0228,
+   "area_where_images_differ_mm2": 0.0,
+   "islands_gerber_py": 93,
+   "islands_gerbonara": 93
+  },
+  "L3": {
+   "file": "Kestrel-In2_Cu.gbr",
+   "area_gerber_py_mm2": 2932.3111,
+   "area_gerbonara_mm2": 2932.3111,
+   "area_where_images_differ_mm2": 0.0,
+   "islands_gerber_py": 143,
+   "islands_gerbonara": 143
+  },
+  "L4": {
+   "file": "Kestrel-B_Cu.gbr",
+   "area_gerber_py_mm2": 2155.8837,
+   "area_gerbonara_mm2": 2155.8837,
+   "area_where_images_differ_mm2": 0.0,
+   "islands_gerber_py": 135,
+   "islands_gerbonara": 135
+  }
+ }
+}

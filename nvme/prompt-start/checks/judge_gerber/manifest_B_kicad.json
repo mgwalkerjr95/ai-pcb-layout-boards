@@ -1,0 +1,34 @@
+{
+ "name": "B KiCad (Kestrel A1)",
+ "root": "../../boards/astra-6.3_kicad/Fabrication",
+ "copper": {
+  "L1": "Kestrel-F_Cu.gbr",
+  "L2": "Kestrel-In1_Cu.gbr",
+  "L3": "Kestrel-In2_Cu.gbr",
+  "L4": "Kestrel-B_Cu.gbr"
+ },
+ "plated_drills": [
+  "Kestrel-PTH.drl"
+ ],
+ "nonplated_drills": [
+  "Kestrel-NPTH.drl"
+ ],
+ "profile": "Kestrel-Edge_Cuts.gbr",
+ "mask": {
+  "top": "Kestrel-F_Mask.gbr",
+  "bottom": "Kestrel-B_Mask.gbr"
+ },
+ "paste": {
+  "top": "Kestrel-F_Paste.gbr",
+  "bottom": "Kestrel-B_Paste.gbr"
+ },
+ "netlist": "netlists/B_kicad.json",
+ "special_handling": [
+  "Layer files named by KiCad: F_Cu, In1_Cu, In2_Cu, B_Cu (order confirmed by the .gbrjob file and the drill report).",
+  "Netlist coordinates (KiCad board file, Y down) have Y negated to match KiCad's Gerber export; no offset.",
+  "Pours are single dark regions whose holes are cut in with zero-width slits; made into proper polygons with shapely make_valid.",
+  "Pads use aperture macros (RoundRect etc.); profile uses arcs; the plated drill file has four routed slots (G00/M15/G01/M16).",
+  "Gerber X2 net attributes (%TO.N) are present in these files and are ignored.",
+  "11 paste-only pads with no copper layer (U1 x9, U4 x2) are left out of the netlist."
+ ]
+}

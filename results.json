@@ -448,5 +448,45 @@
    "cost_approx": false,
    "note": "in Claude Code; the agent switched tscircuit's autorouter off and wrote the layout as code"
   }
+ ],
+ "nvme/prompt-start": [
+  {
+   "model": "GPT-6.3 Astra (high), in Codex CLI 0.177.1",
+   "date": "2026-12-16",
+   "cost_approx": true,
+   "opens": 0,
+   "shorts": 0,
+   "slug": "astra-6.3_tscircuit",
+   "tool": "tscircuit 0.0.3366",
+   "time_min": 31.7,
+   "cost_usd": 11.51,
+   "input_tokens": 19275016,
+   "cached_input_tokens": 19075707,
+   "output_tokens": 57171,
+   "parts": 55,
+   "vias": 136,
+   "jlcpcb_limits_not_met": 5,
+   "needs_filled_vias": false,
+   "note": "from a one-paragraph prompt in an empty folder; the agent switched tscircuit's autorouter off and wrote the layout from a Python script"
+  },
+  {
+   "model": "GPT-6.3 Astra (high), in Codex CLI 0.177.1",
+   "date": "2026-12-16",
+   "cost_approx": true,
+   "opens": 0,
+   "shorts": 0,
+   "slug": "astra-6.3_kicad",
+   "tool": "KiCad 10.0.8",
+   "time_min": 24.6,
+   "cost_usd": 8.53,
+   "input_tokens": 12563521,
+   "cached_input_tokens": 12380086,
+   "output_tokens": 52831,
+   "parts": 58,
+   "vias": 199,
+   "jlcpcb_limits_not_met": 1,
+   "needs_filled_vias": true,
+   "note": "from a one-paragraph prompt in an empty folder; the agent wrote the layout from Python scripts, with a small router of its own in C++ for the less critical tracks"
+  }
  ]
 }

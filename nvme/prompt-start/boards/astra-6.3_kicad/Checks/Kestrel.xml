@@ -1,0 +1,2399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>Kestrel.kicad_sch</source>
+    <date>2026-12-16T13:05:01</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>KESTREL  /  USB-C to M.2 NVMe</title>
+        <company/>
+        <rev>A1</rev>
+        <date>2026-12-16</date>
+        <source>Kestrel.kicad_sch</source>
+        <comment number="1" value="JMS583    |    TPS563201    |    5 V input"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>10u</value>
+      <footprint>Kestrel:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM21BR61A106KE19L</field>
+        <field name="Footprint">Kestrel:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM21BR61A106KE19L"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7b2caaf-5560-5bec-b348-d4bc142284e6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>02559f1e-5cd1-55cb-8cbb-3604b81215e8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5250e404-26f2-5ca5-84d2-6b3a0e97cf12</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>22u</value>
+      <footprint>Kestrel:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM21BR61A226ME44L</field>
+        <field name="Footprint">Kestrel:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM21BR61A226ME44L"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>07ab02c3-dc33-570b-af6a-334373e45376</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>22u</value>
+      <footprint>Kestrel:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM21BR61A226ME44L</field>
+        <field name="Footprint">Kestrel:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM21BR61A226ME44L"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c3b907be-5f00-5929-ae84-5dc182ab4ae9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>220n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R61A224KE19D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R61A224KE19D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ae19d4f5-c724-5e76-bf2c-582aab0aacd8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>220n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R61A224KE19D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R61A224KE19D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd97f48d-c0df-55e1-adf1-e64cf5cf1a67</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>220n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R61A224KE19D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R61A224KE19D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8bafc9c4-6ae7-55ac-97b6-7c8fe215fad9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>220n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R61A224KE19D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R61A224KE19D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2f012c3b-0dc6-5744-adda-5946762eb8a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9e343c93-9b10-586d-acd2-c9bf4af0d3dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7722d3dd-35b6-5833-854a-318d6e60139e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C12">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4ba7d5e7-0fe0-51f4-92f5-f58a85dc505c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C13">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0b56ae4c-1c1d-5331-8e82-3a801bb49de3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C14">
+      <value>4.7u</value>
+      <footprint>Kestrel:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM188R61A475KE15D</field>
+        <field name="Footprint">Kestrel:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM188R61A475KE15D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b1ef6265-ced7-578e-961f-3277518dd23f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C15">
+      <value>10u</value>
+      <footprint>Kestrel:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM21BR61A106KE19L</field>
+        <field name="Footprint">Kestrel:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM21BR61A106KE19L"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2fc12799-db79-5267-b475-c825671d530d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C16">
+      <value>4.7u</value>
+      <footprint>Kestrel:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM188R61A475KE15D</field>
+        <field name="Footprint">Kestrel:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM188R61A475KE15D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>511e4b58-dc6a-50a8-894a-251ba70f7cc8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C17">
+      <value>1u</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R61A105KE15D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R61A105KE15D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>021caea2-7840-51d6-b084-6c1e0f04ea34</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C18">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>263f78fe-52cf-562b-81f1-beaed8034c82</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C19">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1850c8aa-9e07-5acb-a035-d883e00db979</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f708879d-6f93-5e4d-9519-ee424185d96a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>851b2b9a-e12a-5f88-b3a3-6adfe0d4a551</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>caf979fb-2475-515e-b695-701015a01fc2</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ac63fe72-5af7-5191-ada5-3701ba7e7bb9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c497e331-1845-5f3f-94ca-6ae1d92de23e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b7551855-126c-50b0-a3a4-e5ddb475d361</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1b1dc1c2-0c4e-57d9-a796-ca5b1436619a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f607d0b3-34d2-50d8-8f19-8949f38f616e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>60a4c784-0013-5ea2-a183-893734b857fc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C29">
+      <value>1u</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R61A105KE15D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R61A105KE15D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e5ef5b2-be52-5cbe-9a07-8be197923e69</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>10u</value>
+      <footprint>Kestrel:C_0805_2012Metric</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM21BR61A106KE19L</field>
+        <field name="Footprint">Kestrel:C_0805_2012Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM21BR61A106KE19L"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>507c136c-e2e5-5745-ba5d-143479ff8f2e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>1u</value>
+      <footprint>Kestrel:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM188R61A105KA61D</field>
+        <field name="Footprint">Kestrel:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM188R61A105KA61D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a6d2cb77-0b78-53e0-81c2-c5c73ceeb062</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>15p</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM1555C1H150JA01D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM1555C1H150JA01D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7921fe50-9027-5e51-a17c-4e0e92e46aca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C33">
+      <value>15p</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM1555C1H150JA01D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM1555C1H150JA01D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ade3719e-739d-5b92-9916-38656d9e9ee3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C34">
+      <value>4.7u</value>
+      <footprint>Kestrel:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM188R61A475KE15D</field>
+        <field name="Footprint">Kestrel:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM188R61A475KE15D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b278662f-4b01-5d5d-82fb-2f285789a38d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C35">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>77060620-d114-548c-bcf1-9a74b7d2bd0e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C36">
+      <value>100n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71C104KA88D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C_vertical" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71C104KA88D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8d206813-0f2b-5570-9598-5f5a7d6ce8f6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C37">
+      <value>4.7u</value>
+      <footprint>Kestrel:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM188R61A475KE15D</field>
+        <field name="Footprint">Kestrel:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM188R61A475KE15D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>83bd925f-7f2a-5658-9abd-e876cf2059fb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C38">
+      <value>1n</value>
+      <footprint>Kestrel:C_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Murata GRM155R71H102KA01D</field>
+        <field name="Footprint">Kestrel:C_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="C" description=""/>
+      <property name="Manufacturer part" value="Murata GRM155R71H102KA01D"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>594c28e4-5d7e-5a36-a174-bf63d67135d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="H1">
+      <value>M2 / 2280</value>
+      <footprint>Kestrel:MountingHole_2.2mm_M2_Pad</footprint>
+      <fields>
+        <field name="Manufacturer part">M2 through screw, spacer and nut kit</field>
+        <field name="Footprint">Kestrel:MountingHole_2.2mm_M2_Pad</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="SSD_mount" description=""/>
+      <property name="Manufacturer part" value="M2 through screw, spacer and nut kit"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8c04226-5f5d-5ccb-b641-838e06a6c222</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>USB-C 10G</value>
+      <footprint>Kestrel:USB_C_Receptacle_Molex_105450-0101</footprint>
+      <fields>
+        <field name="Manufacturer part">Molex 105450-0101</field>
+        <field name="Footprint">Kestrel:USB_C_Receptacle_Molex_105450-0101</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="USB_C_24" description=""/>
+      <property name="Manufacturer part" value="Molex 105450-0101"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c85b6108-0080-5385-bb6c-802f1d448d80</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="A1"/>
+            <pin num="A2"/>
+            <pin num="A3"/>
+            <pin num="A4"/>
+            <pin num="A5"/>
+            <pin num="A6"/>
+            <pin num="A7"/>
+            <pin num="A8"/>
+            <pin num="A9"/>
+            <pin num="A10"/>
+            <pin num="A11"/>
+            <pin num="A12"/>
+            <pin num="SH"/>
+            <pin num="B1"/>
+            <pin num="B2"/>
+            <pin num="B3"/>
+            <pin num="B4"/>
+            <pin num="B5"/>
+            <pin num="B6"/>
+            <pin num="B7"/>
+            <pin num="B8"/>
+            <pin num="B9"/>
+            <pin num="B10"/>
+            <pin num="B11"/>
+            <pin num="B12"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>M.2 M-key</value>
+      <footprint>Kestrel:TE_M.2_M_2x38-1MP_P0.5mm</footprint>
+      <fields>
+        <field name="Manufacturer part">TE Connectivity 1-2199230-6</field>
+        <field name="Footprint">Kestrel:TE_M.2_M_2x38-1MP_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="M2_Key_M" description=""/>
+      <property name="Manufacturer part" value="TE Connectivity 1-2199230-6"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cb43484d-9638-5b71-8f4e-f8a4d47105b7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="9"/>
+            <pin num="11"/>
+            <pin num="13"/>
+            <pin num="15"/>
+            <pin num="17"/>
+            <pin num="19"/>
+            <pin num="21"/>
+            <pin num="23"/>
+            <pin num="25"/>
+            <pin num="27"/>
+            <pin num="29"/>
+            <pin num="31"/>
+            <pin num="33"/>
+            <pin num="35"/>
+            <pin num="37"/>
+            <pin num="39"/>
+            <pin num="41"/>
+            <pin num="43"/>
+            <pin num="45"/>
+            <pin num="47"/>
+            <pin num="49"/>
+            <pin num="51"/>
+            <pin num="53"/>
+            <pin num="55"/>
+            <pin num="57"/>
+            <pin num="67"/>
+            <pin num="69"/>
+            <pin num="71"/>
+            <pin num="73"/>
+            <pin num="75"/>
+            <pin num="2"/>
+            <pin num="4"/>
+            <pin num="6"/>
+            <pin num="8"/>
+            <pin num="10"/>
+            <pin num="12"/>
+            <pin num="14"/>
+            <pin num="16"/>
+            <pin num="18"/>
+            <pin num="20"/>
+            <pin num="22"/>
+            <pin num="24"/>
+            <pin num="26"/>
+            <pin num="28"/>
+            <pin num="30"/>
+            <pin num="32"/>
+            <pin num="34"/>
+            <pin num="36"/>
+            <pin num="38"/>
+            <pin num="40"/>
+            <pin num="42"/>
+            <pin num="44"/>
+            <pin num="46"/>
+            <pin num="48"/>
+            <pin num="50"/>
+            <pin num="52"/>
+            <pin num="54"/>
+            <pin num="56"/>
+            <pin num="58"/>
+            <pin num="68"/>
+            <pin num="70"/>
+            <pin num="72"/>
+            <pin num="74"/>
+            <pin num="MP"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L1">
+      <value>2.2uH</value>
+      <footprint>Kestrel:L_Coilcraft_XAL4020-XXX</footprint>
+      <fields>
+        <field name="Manufacturer part">Coilcraft XAL4020-222MEC</field>
+        <field name="Footprint">Kestrel:L_Coilcraft_XAL4020-XXX</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="L" description=""/>
+      <property name="Manufacturer part" value="Coilcraft XAL4020-222MEC"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7f5262e4-e131-5159-9deb-3fc117806f21</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="L2">
+      <value>4.7uH</value>
+      <footprint>Kestrel:L_Coilcraft_XAL4020-XXX</footprint>
+      <fields>
+        <field name="Manufacturer part">Coilcraft XAL4020-472MEC</field>
+        <field name="Footprint">Kestrel:L_Coilcraft_XAL4020-XXX</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="L" description=""/>
+      <property name="Manufacturer part" value="Coilcraft XAL4020-472MEC"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0834a69e-b6ae-58ec-99a8-f460d3a1fcb7</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>33K2</value>
+      <footprint>Kestrel:R_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Yageo RC0402FR-0733K2L</field>
+        <field name="Footprint">Kestrel:R_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="R" description=""/>
+      <property name="Manufacturer part" value="Yageo RC0402FR-0733K2L"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>88144ca1-d743-5a30-9939-6d45f58cde9a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10K</value>
+      <footprint>Kestrel:R_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Yageo RC0402FR-0710KL</field>
+        <field name="Footprint">Kestrel:R_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="R" description=""/>
+      <property name="Manufacturer part" value="Yageo RC0402FR-0710KL"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb76f939-efee-5a9e-ba0e-f03936505ae0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>12K</value>
+      <footprint>Kestrel:R_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Yageo RC0402FR-0712KL</field>
+        <field name="Footprint">Kestrel:R_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="R" description=""/>
+      <property name="Manufacturer part" value="Yageo RC0402FR-0712KL"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>76dc829c-bf3f-562a-b382-c7dc043a84e1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>5K1</value>
+      <footprint>Kestrel:R_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Yageo RC0402FR-075K1L</field>
+        <field name="Footprint">Kestrel:R_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="R" description=""/>
+      <property name="Manufacturer part" value="Yageo RC0402FR-075K1L"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>744ee2b3-4626-5232-ad6b-450d5f289c01</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>5K1</value>
+      <footprint>Kestrel:R_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Yageo RC0402FR-075K1L</field>
+        <field name="Footprint">Kestrel:R_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="R" description=""/>
+      <property name="Manufacturer part" value="Yageo RC0402FR-075K1L"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>251743cf-d018-5a65-a63c-0dae8280b19f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10K</value>
+      <footprint>Kestrel:R_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Yageo RC0402FR-0710KL</field>
+        <field name="Footprint">Kestrel:R_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="R" description=""/>
+      <property name="Manufacturer part" value="Yageo RC0402FR-0710KL"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bcb111f9-6423-53b4-991b-caf77db39221</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>15K</value>
+      <footprint>Kestrel:R_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Yageo RC0402FR-0715KL</field>
+        <field name="Footprint">Kestrel:R_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="R" description=""/>
+      <property name="Manufacturer part" value="Yageo RC0402FR-0715KL"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e4776c3c-230d-52e7-ba05-61923f7f6f89</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>68K</value>
+      <footprint>Kestrel:R_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Yageo RC0402FR-0768KL</field>
+        <field name="Footprint">Kestrel:R_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="R" description=""/>
+      <property name="Manufacturer part" value="Yageo RC0402FR-0768KL"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f9e21760-166e-5191-9d85-939dc2027de8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>10K</value>
+      <footprint>Kestrel:R_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Yageo RC0402FR-0710KL</field>
+        <field name="Footprint">Kestrel:R_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="R" description=""/>
+      <property name="Manufacturer part" value="Yageo RC0402FR-0710KL"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>89b968f0-c46f-59ce-a1de-13286a410fe8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>10K</value>
+      <footprint>Kestrel:R_0402_Dense</footprint>
+      <fields>
+        <field name="Manufacturer part">Yageo RC0402FR-0710KL</field>
+        <field name="Footprint">Kestrel:R_0402_Dense</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="R" description=""/>
+      <property name="Manufacturer part" value="Yageo RC0402FR-0710KL"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a74f903-6541-5ff8-9454-13032e73d08a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>JMS583</value>
+      <footprint>Kestrel:QFN64_8x8_P0.4_EP4.46</footprint>
+      <fields>
+        <field name="Manufacturer part">JMicron JMS583 (QFN64)</field>
+        <field name="Footprint">Kestrel:QFN64_8x8_P0.4_EP4.46</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="JMS583" description=""/>
+      <property name="Manufacturer part" value="JMicron JMS583 (QFN64)"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2915da38-3f2d-5c4a-b03a-a893602e299f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="24"/>
+            <pin num="23"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="29"/>
+            <pin num="28"/>
+            <pin num="18"/>
+            <pin num="17"/>
+            <pin num="62"/>
+            <pin num="61"/>
+            <pin num="16"/>
+            <pin num="19"/>
+            <pin num="15"/>
+            <pin num="60"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="57"/>
+            <pin num="58"/>
+            <pin num="59"/>
+            <pin num="50"/>
+            <pin num="51"/>
+            <pin num="39"/>
+            <pin num="63"/>
+            <pin num="45"/>
+            <pin num="44"/>
+            <pin num="42"/>
+            <pin num="41"/>
+            <pin num="38"/>
+            <pin num="37"/>
+            <pin num="35"/>
+            <pin num="34"/>
+            <pin num="48"/>
+            <pin num="47"/>
+            <pin num="54"/>
+            <pin num="55"/>
+            <pin num="1"/>
+            <pin num="64"/>
+            <pin num="6"/>
+            <pin num="11"/>
+            <pin num="32"/>
+            <pin num="56"/>
+            <pin num="52"/>
+            <pin num="2"/>
+            <pin num="31"/>
+            <pin num="53"/>
+            <pin num="20"/>
+            <pin num="25"/>
+            <pin num="30"/>
+            <pin num="33"/>
+            <pin num="36"/>
+            <pin num="40"/>
+            <pin num="43"/>
+            <pin num="46"/>
+            <pin num="49"/>
+            <pin num="65"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>TPS563201</value>
+      <footprint>Kestrel:SOT-23-6</footprint>
+      <fields>
+        <field name="Manufacturer part">Texas Instruments TPS563201DDCR</field>
+        <field name="Footprint">Kestrel:SOT-23-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="TPS563201" description=""/>
+      <property name="Manufacturer part" value="Texas Instruments TPS563201DDCR"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1f30b1e4-f1a5-55e8-94f3-73c63f781f83</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="3"/>
+            <pin num="5"/>
+            <pin num="1"/>
+            <pin num="6"/>
+            <pin num="2"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>W25Q16JV</value>
+      <footprint>Kestrel:SOIC-8_3.9x4.9mm_P1.27mm</footprint>
+      <fields>
+        <field name="Manufacturer part">Winbond W25Q16JVSNIQ</field>
+        <field name="Footprint">Kestrel:SOIC-8_3.9x4.9mm_P1.27mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="W25Q16JV" description=""/>
+      <property name="Manufacturer part" value="Winbond W25Q16JVSNIQ"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>87f850d4-efb1-5c17-9ec3-a220ea6c05a9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>TPS22975</value>
+      <footprint>Kestrel:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm</footprint>
+      <fields>
+        <field name="Manufacturer part">Texas Instruments TPS22975DSGR</field>
+        <field name="Footprint">Kestrel:Texas_DSG0008A_WSON-8-1EP_2x2mm_P0.5mm_EP0.9x1.6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="TPS22975" description=""/>
+      <property name="Manufacturer part" value="Texas Instruments TPS22975DSGR"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0438443f-e9a7-5e60-ac1e-b701bfd1b17d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="8"/>
+            <pin num="7"/>
+            <pin num="6"/>
+            <pin num="5"/>
+            <pin num="9"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Y1">
+      <value>25 MHz</value>
+      <footprint>Kestrel:Crystal_SMD_3225-4Pin_3.2x2.5mm</footprint>
+      <fields>
+        <field name="Manufacturer part">Kyocera CX3225FB25000F0FZZH1</field>
+        <field name="Footprint">Kestrel:Crystal_SMD_3225-4Pin_3.2x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Kestrel" part="Quartz_4" description=""/>
+      <property name="Manufacturer part" value="Kyocera CX3225FB25000F0FZZH1"/>
+      <property name="Sheetname" value="Kestrel"/>
+      <property name="Sheetfile" value="Kestrel.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fd876e72-3962-5724-99ec-4b3c2bb58fc0</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Kestrel" part="C">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Kestrel" part="C_vertical">
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_vertical</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Kestrel" part="JMS583">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">JMS583</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VDDREG" type="power_in"/>
+        <pin num="2" name="VCCK" type="power_in"/>
+        <pin num="3" name="GPIO0/SO" type="input"/>
+        <pin num="4" name="GPIO1/SCK" type="output"/>
+        <pin num="5" name="GPIO2/SI" type="output"/>
+        <pin num="6" name="VCCO" type="power_in"/>
+        <pin num="7" name="GPIO3/CS#" type="output"/>
+        <pin num="8" name="GPIO4/LED" type="bidirectional"/>
+        <pin num="9" name="GPIO5" type="bidirectional"/>
+        <pin num="10" name="GPIO6/DET" type="input"/>
+        <pin num="11" name="VCCO" type="power_in"/>
+        <pin num="12" name="GPIO7" type="bidirectional"/>
+        <pin num="13" name="GPIO8/TX" type="bidirectional"/>
+        <pin num="14" name="GPIO9/RX" type="bidirectional"/>
+        <pin num="15" name="RST#" type="input"/>
+        <pin num="16" name="VBUS" type="power_in"/>
+        <pin num="17" name="DM" type="bidirectional"/>
+        <pin num="18" name="DP" type="bidirectional"/>
+        <pin num="19" name="AVDD33" type="power_out"/>
+        <pin num="20" name="AVDDL" type="power_in"/>
+        <pin num="21" name="U_TXP1" type="output"/>
+        <pin num="22" name="U_TXN1" type="output"/>
+        <pin num="23" name="U_TXN2" type="output"/>
+        <pin num="24" name="U_TXP2" type="output"/>
+        <pin num="25" name="AVDDL" type="power_in"/>
+        <pin num="26" name="U_RXP1" type="input"/>
+        <pin num="27" name="U_RXN1" type="input"/>
+        <pin num="28" name="U_RXN2" type="input"/>
+        <pin num="29" name="U_RXP2" type="input"/>
+        <pin num="30" name="AVDDL" type="power_in"/>
+        <pin num="31" name="VCCK" type="power_in"/>
+        <pin num="32" name="VCCO" type="power_in"/>
+        <pin num="33" name="AVDDL" type="power_in"/>
+        <pin num="34" name="P_RXN1" type="input"/>
+        <pin num="35" name="P_RXP1" type="input"/>
+        <pin num="36" name="AVDDL" type="power_in"/>
+        <pin num="37" name="P_TXN1" type="output"/>
+        <pin num="38" name="P_TXP1" type="output"/>
+        <pin num="39" name="REXT" type="input"/>
+        <pin num="40" name="AVDDL" type="power_in"/>
+        <pin num="41" name="P_RXN0" type="input"/>
+        <pin num="42" name="P_RXP0" type="input"/>
+        <pin num="43" name="AVDDL" type="power_in"/>
+        <pin num="44" name="P_TXN0" type="output"/>
+        <pin num="45" name="P_TXP0" type="output"/>
+        <pin num="46" name="AVDDL" type="power_in"/>
+        <pin num="47" name="CLKN" type="output"/>
+        <pin num="48" name="CLKP" type="output"/>
+        <pin num="49" name="AVDDL" type="power_in"/>
+        <pin num="50" name="XIN" type="input"/>
+        <pin num="51" name="XOUT" type="output"/>
+        <pin num="52" name="XAVDDH" type="power_in"/>
+        <pin num="53" name="VCCK" type="power_in"/>
+        <pin num="54" name="P_RSTN" type="output"/>
+        <pin num="55" name="P_CLKREQN" type="bidirectional"/>
+        <pin num="56" name="VCCO" type="power_in"/>
+        <pin num="57" name="GPIO12" type="bidirectional"/>
+        <pin num="58" name="GPIO11" type="bidirectional"/>
+        <pin num="59" name="GPIO10" type="bidirectional"/>
+        <pin num="60" name="TME" type="input"/>
+        <pin num="61" name="CC2" type="input"/>
+        <pin num="62" name="CC1" type="input"/>
+        <pin num="63" name="GND" type="power_in"/>
+        <pin num="64" name="LXO" type="power_out"/>
+        <pin num="65" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Kestrel" part="L">
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">L</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Kestrel" part="M2_Key_M">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">M2_Key_M</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="passive"/>
+        <pin num="2" name="3.3V" type="passive"/>
+        <pin num="3" name="GND" type="passive"/>
+        <pin num="4" name="3.3V" type="passive"/>
+        <pin num="5" name="PERn3" type="passive"/>
+        <pin num="6" name="NC" type="passive"/>
+        <pin num="7" name="PERp3" type="passive"/>
+        <pin num="8" name="NC" type="passive"/>
+        <pin num="9" name="GND" type="passive"/>
+        <pin num="10" name="DAS" type="passive"/>
+        <pin num="11" name="PETn3" type="passive"/>
+        <pin num="12" name="3.3V" type="passive"/>
+        <pin num="13" name="PETp3" type="passive"/>
+        <pin num="14" name="3.3V" type="passive"/>
+        <pin num="15" name="GND" type="passive"/>
+        <pin num="16" name="3.3V" type="passive"/>
+        <pin num="17" name="PERn2" type="passive"/>
+        <pin num="18" name="3.3V" type="passive"/>
+        <pin num="19" name="PERp2" type="passive"/>
+        <pin num="20" name="NC" type="passive"/>
+        <pin num="21" name="GND" type="passive"/>
+        <pin num="22" name="NC" type="passive"/>
+        <pin num="23" name="PETn2" type="passive"/>
+        <pin num="24" name="NC" type="passive"/>
+        <pin num="25" name="PETp2" type="passive"/>
+        <pin num="26" name="NC" type="passive"/>
+        <pin num="27" name="GND" type="passive"/>
+        <pin num="28" name="NC" type="passive"/>
+        <pin num="29" name="PERn1" type="passive"/>
+        <pin num="30" name="NC" type="passive"/>
+        <pin num="31" name="PERp1" type="passive"/>
+        <pin num="32" name="NC" type="passive"/>
+        <pin num="33" name="GND" type="passive"/>
+        <pin num="34" name="NC" type="passive"/>
+        <pin num="35" name="PETn1" type="passive"/>
+        <pin num="36" name="NC" type="passive"/>
+        <pin num="37" name="PETp1" type="passive"/>
+        <pin num="38" name="DEVSLP" type="passive"/>
+        <pin num="39" name="GND" type="passive"/>
+        <pin num="40" name="NC" type="passive"/>
+        <pin num="41" name="PERn0" type="passive"/>
+        <pin num="42" name="NC" type="passive"/>
+        <pin num="43" name="PERp0" type="passive"/>
+        <pin num="44" name="NC" type="passive"/>
+        <pin num="45" name="GND" type="passive"/>
+        <pin num="46" name="NC" type="passive"/>
+        <pin num="47" name="PETn0" type="passive"/>
+        <pin num="48" name="NC" type="passive"/>
+        <pin num="49" name="PETp0" type="passive"/>
+        <pin num="50" name="~{PERST}" type="passive"/>
+        <pin num="51" name="GND" type="passive"/>
+        <pin num="52" name="~{CLKREQ}" type="passive"/>
+        <pin num="53" name="REFCLKn" type="passive"/>
+        <pin num="54" name="~{PEWAKE}" type="passive"/>
+        <pin num="55" name="REFCLKp" type="passive"/>
+        <pin num="56" name="NC" type="passive"/>
+        <pin num="57" name="GND" type="passive"/>
+        <pin num="58" name="NC" type="passive"/>
+        <pin num="67" name="NC" type="passive"/>
+        <pin num="68" name="SUSCLK" type="passive"/>
+        <pin num="69" name="PEDET" type="passive"/>
+        <pin num="70" name="3.3V" type="passive"/>
+        <pin num="71" name="GND" type="passive"/>
+        <pin num="72" name="3.3V" type="passive"/>
+        <pin num="73" name="GND" type="passive"/>
+        <pin num="74" name="3.3V" type="passive"/>
+        <pin num="75" name="GND" type="passive"/>
+        <pin num="MP" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Kestrel" part="Quartz_4">
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">Quartz_4</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="XI" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="XO" type="passive"/>
+        <pin num="4" name="GND" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Kestrel" part="R">
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Kestrel" part="SSD_mount">
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">SSD_mount</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CHASSIS" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Kestrel" part="TPS22975">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS22975</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIN" type="power_in"/>
+        <pin num="2" name="VIN" type="power_in"/>
+        <pin num="3" name="ON" type="input"/>
+        <pin num="4" name="VBIAS" type="power_in"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="CT" type="output"/>
+        <pin num="7" name="VOUT" type="power_out"/>
+        <pin num="8" name="VOUT" type="passive"/>
+        <pin num="9" name="EP" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Kestrel" part="TPS563201">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">TPS563201</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="SW" type="power_out"/>
+        <pin num="3" name="VIN" type="power_in"/>
+        <pin num="4" name="VFB" type="input"/>
+        <pin num="5" name="EN" type="input"/>
+        <pin num="6" name="VBST" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Kestrel" part="USB_C_24">
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">USB_C_24</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="A1" name="GND" type="passive"/>
+        <pin num="A2" name="TX1_P" type="passive"/>
+        <pin num="A3" name="TX1_N" type="passive"/>
+        <pin num="A4" name="VBUS" type="passive"/>
+        <pin num="A5" name="CC1" type="passive"/>
+        <pin num="A6" name="D+" type="passive"/>
+        <pin num="A7" name="D-" type="passive"/>
+        <pin num="A8" name="SBU1" type="passive"/>
+        <pin num="A9" name="VBUS" type="passive"/>
+        <pin num="A10" name="RX2_N" type="passive"/>
+        <pin num="A11" name="RX2_P" type="passive"/>
+        <pin num="A12" name="GND" type="passive"/>
+        <pin num="B1" name="GND" type="passive"/>
+        <pin num="B2" name="TX2_P" type="passive"/>
+        <pin num="B3" name="TX2_N" type="passive"/>
+        <pin num="B4" name="VBUS" type="passive"/>
+        <pin num="B5" name="CC2" type="passive"/>
+        <pin num="B6" name="D+" type="passive"/>
+        <pin num="B7" name="D-" type="passive"/>
+        <pin num="B8" name="SBU2" type="passive"/>
+        <pin num="B9" name="VBUS" type="passive"/>
+        <pin num="B10" name="RX1_N" type="passive"/>
+        <pin num="B11" name="RX1_P" type="passive"/>
+        <pin num="B12" name="GND" type="passive"/>
+        <pin num="SH" name="SHIELD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Kestrel" part="W25Q16JV">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">W25Q16JV</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="CS#" type="input"/>
+        <pin num="2" name="DO" type="tri_state"/>
+        <pin num="3" name="WP#" type="input"/>
+        <pin num="4" name="GND" type="power_in"/>
+        <pin num="5" name="DI" type="input"/>
+        <pin num="6" name="CLK" type="input"/>
+        <pin num="7" name="HOLD#" type="input"/>
+        <pin num="8" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Kestrel">
+      <uri>${KIPRJMOD}/Kestrel.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+1V0" class="Supply">
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="C27" pin="1" pintype="passive"/>
+      <node ref="C28" pin="1" pintype="passive"/>
+      <node ref="C29" pin="1" pintype="passive"/>
+      <node ref="C36" pin="1" pintype="passive"/>
+      <node ref="L2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="VCCK_2" pintype="power_in"/>
+      <node ref="U1" pin="20" pinfunction="AVDDL_20" pintype="power_in"/>
+      <node ref="U1" pin="25" pinfunction="AVDDL_25" pintype="power_in"/>
+      <node ref="U1" pin="30" pinfunction="AVDDL_30" pintype="power_in"/>
+      <node ref="U1" pin="31" pinfunction="VCCK_31" pintype="power_in"/>
+      <node ref="U1" pin="33" pinfunction="AVDDL_33" pintype="power_in"/>
+      <node ref="U1" pin="36" pinfunction="AVDDL_36" pintype="power_in"/>
+      <node ref="U1" pin="40" pinfunction="AVDDL_40" pintype="power_in"/>
+      <node ref="U1" pin="43" pinfunction="AVDDL_43" pintype="power_in"/>
+      <node ref="U1" pin="46" pinfunction="AVDDL_46" pintype="power_in"/>
+      <node ref="U1" pin="49" pinfunction="AVDDL_49" pintype="power_in"/>
+      <node ref="U1" pin="53" pinfunction="VCCK_53" pintype="power_in"/>
+    </net>
+    <net code="2" name="+3V3" class="Supply">
+      <node ref="C18" pin="1" pintype="passive"/>
+      <node ref="C19" pin="1" pintype="passive"/>
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="C31" pin="1" pintype="passive"/>
+      <node ref="C35" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="J2" pin="12" pinfunction="3.3V_12" pintype="passive"/>
+      <node ref="J2" pin="14" pinfunction="3.3V_14" pintype="passive"/>
+      <node ref="J2" pin="16" pinfunction="3.3V_16" pintype="passive"/>
+      <node ref="J2" pin="18" pinfunction="3.3V_18" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="3.3V_2" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="3.3V_4" pintype="passive"/>
+      <node ref="J2" pin="70" pinfunction="3.3V_70" pintype="passive"/>
+      <node ref="J2" pin="72" pinfunction="3.3V_72" pintype="passive"/>
+      <node ref="J2" pin="74" pinfunction="3.3V_74" pintype="passive"/>
+      <node ref="L1" pin="2" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="VCCO_11" pintype="power_in"/>
+      <node ref="U1" pin="32" pinfunction="VCCO_32" pintype="power_in"/>
+      <node ref="U1" pin="52" pinfunction="XAVDDH_52" pintype="power_in"/>
+      <node ref="U1" pin="56" pinfunction="VCCO_56" pintype="power_in"/>
+      <node ref="U1" pin="6" pinfunction="VCCO_6" pintype="power_in"/>
+      <node ref="U3" pin="3" pinfunction="WP#_3" pintype="input"/>
+      <node ref="U3" pin="7" pinfunction="HOLD#_7" pintype="input"/>
+      <node ref="U3" pin="8" pinfunction="VCC_8" pintype="power_in"/>
+    </net>
+    <net code="3" name="+5V_SW" class="Supply">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C17" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VDDREG_1" pintype="power_in"/>
+      <node ref="U1" pin="16" pinfunction="VBUS_16" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="VIN_3" pintype="power_in"/>
+      <node ref="U2" pin="5" pinfunction="EN_5" pintype="input"/>
+      <node ref="U4" pin="7" pinfunction="VOUT_7" pintype="power_out"/>
+      <node ref="U4" pin="8" pinfunction="VOUT_8" pintype="passive"/>
+    </net>
+    <net code="4" name="BST" class="Default">
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="U2" pin="6" pinfunction="VBST_6" pintype="passive"/>
+    </net>
+    <net code="5" name="CC1" class="Default">
+      <node ref="J1" pin="A5" pinfunction="CC1_A5" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="62" pinfunction="CC1_62" pintype="input"/>
+    </net>
+    <net code="6" name="CC2" class="Default">
+      <node ref="J1" pin="B5" pinfunction="CC2_B5" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="U1" pin="61" pinfunction="CC2_61" pintype="input"/>
+    </net>
+    <net code="7" name="CLKREQ_N" class="Default">
+      <node ref="J2" pin="52" pinfunction="~{CLKREQ}_52" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="55" pinfunction="P_CLKREQN_55" pintype="bidirectional"/>
+    </net>
+    <net code="8" name="DETECT" class="Default">
+      <node ref="R6" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="GPIO6/DET_10" pintype="input"/>
+    </net>
+    <net code="9" name="FB" class="Default">
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U2" pin="4" pinfunction="VFB_4" pintype="input"/>
+    </net>
+    <net code="10" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C16" pin="2" pintype="passive"/>
+      <node ref="C17" pin="2" pintype="passive"/>
+      <node ref="C18" pin="2" pintype="passive"/>
+      <node ref="C19" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="C27" pin="2" pintype="passive"/>
+      <node ref="C28" pin="2" pintype="passive"/>
+      <node ref="C29" pin="2" pintype="passive"/>
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="C31" pin="2" pintype="passive"/>
+      <node ref="C32" pin="2" pintype="passive"/>
+      <node ref="C33" pin="2" pintype="passive"/>
+      <node ref="C34" pin="2" pintype="passive"/>
+      <node ref="C35" pin="2" pintype="passive"/>
+      <node ref="C36" pin="2" pintype="passive"/>
+      <node ref="C37" pin="2" pintype="passive"/>
+      <node ref="C38" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="H1" pin="1" pinfunction="CHASSIS_1" pintype="passive"/>
+      <node ref="J1" pin="A1" pinfunction="GND_A1" pintype="passive"/>
+      <node ref="J1" pin="A12" pinfunction="GND_A12" pintype="passive"/>
+      <node ref="J1" pin="B1" pinfunction="GND_B1" pintype="passive"/>
+      <node ref="J1" pin="B12" pinfunction="GND_B12" pintype="passive"/>
+      <node ref="J1" pin="SH" pinfunction="SHIELD_SH" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="GND_1" pintype="passive"/>
+      <node ref="J2" pin="15" pinfunction="GND_15" pintype="passive"/>
+      <node ref="J2" pin="21" pinfunction="GND_21" pintype="passive"/>
+      <node ref="J2" pin="27" pinfunction="GND_27" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="GND_3" pintype="passive"/>
+      <node ref="J2" pin="33" pinfunction="GND_33" pintype="passive"/>
+      <node ref="J2" pin="39" pinfunction="GND_39" pintype="passive"/>
+      <node ref="J2" pin="45" pinfunction="GND_45" pintype="passive"/>
+      <node ref="J2" pin="51" pinfunction="GND_51" pintype="passive"/>
+      <node ref="J2" pin="57" pinfunction="GND_57" pintype="passive"/>
+      <node ref="J2" pin="71" pinfunction="GND_71" pintype="passive"/>
+      <node ref="J2" pin="73" pinfunction="GND_73" pintype="passive"/>
+      <node ref="J2" pin="75" pinfunction="GND_75" pintype="passive"/>
+      <node ref="J2" pin="9" pinfunction="GND_9" pintype="passive"/>
+      <node ref="J2" pin="MP" pinfunction="SHIELD_MP" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="60" pinfunction="TME_60" pintype="input"/>
+      <node ref="U1" pin="63" pinfunction="GND_63" pintype="power_in"/>
+      <node ref="U1" pin="65" pinfunction="EP_65" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="GND_1" pintype="power_in"/>
+      <node ref="U3" pin="4" pinfunction="GND_4" pintype="power_in"/>
+      <node ref="U4" pin="5" pinfunction="GND_5" pintype="power_in"/>
+      <node ref="U4" pin="9" pinfunction="EP_9" pintype="power_in"/>
+      <node ref="Y1" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="Y1" pin="4" pinfunction="GND_4" pintype="passive"/>
+    </net>
+    <net code="11" name="LDO33" class="Default">
+      <node ref="C16" pin="1" pintype="passive"/>
+      <node ref="U1" pin="19" pinfunction="AVDD33_19" pintype="power_out"/>
+    </net>
+    <net code="12" name="LX1" class="Default">
+      <node ref="L2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="64" pinfunction="LXO_64" pintype="power_out"/>
+    </net>
+    <net code="13" name="PERST_N" class="Default">
+      <node ref="J2" pin="50" pinfunction="~{PERST}_50" pintype="passive"/>
+      <node ref="U1" pin="54" pinfunction="P_RSTN_54" pintype="output"/>
+    </net>
+    <net code="14" name="PRX0_N" class="PCIe Gen3">
+      <node ref="J2" pin="41" pinfunction="PERn0_41" pintype="passive"/>
+      <node ref="U1" pin="41" pinfunction="P_RXN0_41" pintype="input"/>
+    </net>
+    <net code="15" name="PRX0_P" class="PCIe Gen3">
+      <node ref="J2" pin="43" pinfunction="PERp0_43" pintype="passive"/>
+      <node ref="U1" pin="42" pinfunction="P_RXP0_42" pintype="input"/>
+    </net>
+    <net code="16" name="PRX1_N" class="PCIe Gen3">
+      <node ref="J2" pin="29" pinfunction="PERn1_29" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="P_RXN1_34" pintype="input"/>
+    </net>
+    <net code="17" name="PRX1_P" class="PCIe Gen3">
+      <node ref="J2" pin="31" pinfunction="PERp1_31" pintype="passive"/>
+      <node ref="U1" pin="35" pinfunction="P_RXP1_35" pintype="input"/>
+    </net>
+    <net code="18" name="PTX0C_N" class="PCIe Gen3">
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="U1" pin="44" pinfunction="P_TXN0_44" pintype="output"/>
+    </net>
+    <net code="19" name="PTX0C_P" class="PCIe Gen3">
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="U1" pin="45" pinfunction="P_TXP0_45" pintype="output"/>
+    </net>
+    <net code="20" name="PTX0_N" class="PCIe Gen3">
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="J2" pin="47" pinfunction="PETn0_47" pintype="passive"/>
+    </net>
+    <net code="21" name="PTX0_P" class="PCIe Gen3">
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="J2" pin="49" pinfunction="PETp0_49" pintype="passive"/>
+    </net>
+    <net code="22" name="PTX1C_N" class="PCIe Gen3">
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="U1" pin="37" pinfunction="P_TXN1_37" pintype="output"/>
+    </net>
+    <net code="23" name="PTX1C_P" class="PCIe Gen3">
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="U1" pin="38" pinfunction="P_TXP1_38" pintype="output"/>
+    </net>
+    <net code="24" name="PTX1_N" class="PCIe Gen3">
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="J2" pin="35" pinfunction="PETn1_35" pintype="passive"/>
+    </net>
+    <net code="25" name="PTX1_P" class="PCIe Gen3">
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="J2" pin="37" pinfunction="PETp1_37" pintype="passive"/>
+    </net>
+    <net code="26" name="REF_N" class="Clock">
+      <node ref="J2" pin="53" pinfunction="REFCLKn_53" pintype="passive"/>
+      <node ref="U1" pin="47" pinfunction="CLKN_47" pintype="output"/>
+    </net>
+    <net code="27" name="REF_P" class="Clock">
+      <node ref="J2" pin="55" pinfunction="REFCLKp_55" pintype="passive"/>
+      <node ref="U1" pin="48" pinfunction="CLKP_48" pintype="output"/>
+    </net>
+    <net code="28" name="RESET_N" class="Default">
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="RST#_15" pintype="input"/>
+    </net>
+    <net code="29" name="REXT" class="Default">
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="U1" pin="39" pinfunction="REXT_39" pintype="input"/>
+    </net>
+    <net code="30" name="RX1_N" class="USB Gen2">
+      <node ref="J1" pin="B10" pinfunction="RX1_N_B10" pintype="passive"/>
+      <node ref="U1" pin="27" pinfunction="U_RXN1_27" pintype="input"/>
+    </net>
+    <net code="31" name="RX1_P" class="USB Gen2">
+      <node ref="J1" pin="B11" pinfunction="RX1_P_B11" pintype="passive"/>
+      <node ref="U1" pin="26" pinfunction="U_RXP1_26" pintype="input"/>
+    </net>
+    <net code="32" name="RX2_N" class="USB Gen2">
+      <node ref="J1" pin="A10" pinfunction="RX2_N_A10" pintype="passive"/>
+      <node ref="U1" pin="28" pinfunction="U_RXN2_28" pintype="input"/>
+    </net>
+    <net code="33" name="RX2_P" class="USB Gen2">
+      <node ref="J1" pin="A11" pinfunction="RX2_P_A11" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="U_RXP2_29" pintype="input"/>
+    </net>
+    <net code="34" name="SLEW" class="Default">
+      <node ref="C38" pin="1" pintype="passive"/>
+      <node ref="U4" pin="6" pinfunction="CT_6" pintype="output"/>
+    </net>
+    <net code="35" name="SPI_CS" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="GPIO3/CS#_7" pintype="output"/>
+      <node ref="U3" pin="1" pinfunction="CS#_1" pintype="input"/>
+    </net>
+    <net code="36" name="SPI_MISO" class="Default">
+      <node ref="U1" pin="3" pinfunction="GPIO0/SO_3" pintype="input"/>
+      <node ref="U3" pin="2" pinfunction="DO_2" pintype="tri_state"/>
+    </net>
+    <net code="37" name="SPI_MOSI" class="Default">
+      <node ref="U1" pin="5" pinfunction="GPIO2/SI_5" pintype="output"/>
+      <node ref="U3" pin="5" pinfunction="DI_5" pintype="input"/>
+    </net>
+    <net code="38" name="SPI_SCK" class="Default">
+      <node ref="U1" pin="4" pinfunction="GPIO1/SCK_4" pintype="output"/>
+      <node ref="U3" pin="6" pinfunction="CLK_6" pintype="input"/>
+    </net>
+    <net code="39" name="SW" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="L1" pin="1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="SW_2" pintype="power_out"/>
+    </net>
+    <net code="40" name="TX1C_N" class="USB Gen2">
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="U_TXN1_22" pintype="output"/>
+    </net>
+    <net code="41" name="TX1C_P" class="USB Gen2">
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="U1" pin="21" pinfunction="U_TXP1_21" pintype="output"/>
+    </net>
+    <net code="42" name="TX1_N" class="USB Gen2">
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A3" pinfunction="TX1_N_A3" pintype="passive"/>
+    </net>
+    <net code="43" name="TX1_P" class="USB Gen2">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A2" pinfunction="TX1_P_A2" pintype="passive"/>
+    </net>
+    <net code="44" name="TX2C_N" class="USB Gen2">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="U1" pin="23" pinfunction="U_TXN2_23" pintype="output"/>
+    </net>
+    <net code="45" name="TX2C_P" class="USB Gen2">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="U_TXP2_24" pintype="output"/>
+    </net>
+    <net code="46" name="TX2_N" class="USB Gen2">
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="J1" pin="B3" pinfunction="TX2_N_B3" pintype="passive"/>
+    </net>
+    <net code="47" name="TX2_P" class="USB Gen2">
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="J1" pin="B2" pinfunction="TX2_P_B2" pintype="passive"/>
+    </net>
+    <net code="48" name="USB_N" class="USB2">
+      <node ref="J1" pin="A7" pinfunction="D-_A7" pintype="passive"/>
+      <node ref="J1" pin="B7" pinfunction="D-_B7" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="DM_17" pintype="bidirectional"/>
+    </net>
+    <net code="49" name="USB_P" class="USB2">
+      <node ref="J1" pin="A6" pinfunction="D+_A6" pintype="passive"/>
+      <node ref="J1" pin="B6" pinfunction="D+_B6" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="DP_18" pintype="bidirectional"/>
+    </net>
+    <net code="50" name="VBUS" class="Supply">
+      <node ref="C37" pin="1" pintype="passive"/>
+      <node ref="J1" pin="A4" pinfunction="VBUS_A4" pintype="passive"/>
+      <node ref="J1" pin="A9" pinfunction="VBUS_A9" pintype="passive"/>
+      <node ref="J1" pin="B4" pinfunction="VBUS_B4" pintype="passive"/>
+      <node ref="J1" pin="B9" pinfunction="VBUS_B9" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="VIN_1" pintype="power_in"/>
+      <node ref="U4" pin="2" pinfunction="VIN_2" pintype="power_in"/>
+      <node ref="U4" pin="3" pinfunction="ON_3" pintype="input"/>
+      <node ref="U4" pin="4" pinfunction="VBIAS_4" pintype="power_in"/>
+    </net>
+    <net code="51" name="XTAL_I" class="Default">
+      <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="U1" pin="50" pinfunction="XIN_50" pintype="input"/>
+      <node ref="Y1" pin="1" pinfunction="XI_1" pintype="passive"/>
+    </net>
+    <net code="52" name="XTAL_O" class="Default">
+      <node ref="C33" pin="1" pintype="passive"/>
+      <node ref="U1" pin="51" pinfunction="XOUT_51" pintype="output"/>
+      <node ref="Y1" pin="3" pinfunction="XO_3" pintype="passive"/>
+    </net>
+    <net code="53" name="unconnected-(J1-SBU1-PadA8)" class="Default">
+      <node ref="J1" pin="A8" pinfunction="SBU1_A8" pintype="passive+no_connect"/>
+    </net>
+    <net code="54" name="unconnected-(J1-SBU2-PadB8)" class="Default">
+      <node ref="J1" pin="B8" pinfunction="SBU2_B8" pintype="passive+no_connect"/>
+    </net>
+    <net code="55" name="unconnected-(J2-DAS-Pad10)" class="Default">
+      <node ref="J2" pin="10" pinfunction="DAS_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="56" name="unconnected-(J2-DEVSLP-Pad38)" class="Default">
+      <node ref="J2" pin="38" pinfunction="DEVSLP_38" pintype="passive+no_connect"/>
+    </net>
+    <net code="57" name="unconnected-(J2-NC-Pad6)" class="Default">
+      <node ref="J2" pin="6" pinfunction="NC_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(J2-NC-Pad8)" class="Default">
+      <node ref="J2" pin="8" pinfunction="NC_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(J2-NC-Pad20)" class="Default">
+      <node ref="J2" pin="20" pinfunction="NC_20" pintype="passive+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(J2-NC-Pad22)" class="Default">
+      <node ref="J2" pin="22" pinfunction="NC_22" pintype="passive+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(J2-NC-Pad24)" class="Default">
+      <node ref="J2" pin="24" pinfunction="NC_24" pintype="passive+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(J2-NC-Pad26)" class="Default">
+      <node ref="J2" pin="26" pinfunction="NC_26" pintype="passive+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(J2-NC-Pad28)" class="Default">
+      <node ref="J2" pin="28" pinfunction="NC_28" pintype="passive+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(J2-NC-Pad30)" class="Default">
+      <node ref="J2" pin="30" pinfunction="NC_30" pintype="passive+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(J2-NC-Pad32)" class="Default">
+      <node ref="J2" pin="32" pinfunction="NC_32" pintype="passive+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(J2-NC-Pad34)" class="Default">
+      <node ref="J2" pin="34" pinfunction="NC_34" pintype="passive+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(J2-NC-Pad36)" class="Default">
+      <node ref="J2" pin="36" pinfunction="NC_36" pintype="passive+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(J2-NC-Pad40)" class="Default">
+      <node ref="J2" pin="40" pinfunction="NC_40" pintype="passive+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(J2-NC-Pad42)" class="Default">
+      <node ref="J2" pin="42" pinfunction="NC_42" pintype="passive+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(J2-NC-Pad44)" class="Default">
+      <node ref="J2" pin="44" pinfunction="NC_44" pintype="passive+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(J2-NC-Pad46)" class="Default">
+      <node ref="J2" pin="46" pinfunction="NC_46" pintype="passive+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(J2-NC-Pad48)" class="Default">
+      <node ref="J2" pin="48" pinfunction="NC_48" pintype="passive+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(J2-NC-Pad56)" class="Default">
+      <node ref="J2" pin="56" pinfunction="NC_56" pintype="passive+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(J2-NC-Pad58)" class="Default">
+      <node ref="J2" pin="58" pinfunction="NC_58" pintype="passive+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(J2-NC-Pad67)" class="Default">
+      <node ref="J2" pin="67" pinfunction="NC_67" pintype="passive+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(J2-PEDET-Pad69)" class="Default">
+      <node ref="J2" pin="69" pinfunction="PEDET_69" pintype="passive+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(J2-PERn2-Pad17)" class="Default">
+      <node ref="J2" pin="17" pinfunction="PERn2_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(J2-PERn3-Pad5)" class="Default">
+      <node ref="J2" pin="5" pinfunction="PERn3_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(J2-PERp2-Pad19)" class="Default">
+      <node ref="J2" pin="19" pinfunction="PERp2_19" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(J2-PERp3-Pad7)" class="Default">
+      <node ref="J2" pin="7" pinfunction="PERp3_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(J2-PETn2-Pad23)" class="Default">
+      <node ref="J2" pin="23" pinfunction="PETn2_23" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(J2-PETn3-Pad11)" class="Default">
+      <node ref="J2" pin="11" pinfunction="PETn3_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(J2-PETp2-Pad25)" class="Default">
+      <node ref="J2" pin="25" pinfunction="PETp2_25" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(J2-PETp3-Pad13)" class="Default">
+      <node ref="J2" pin="13" pinfunction="PETp3_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(J2-SUSCLK-Pad68)" class="Default">
+      <node ref="J2" pin="68" pinfunction="SUSCLK_68" pintype="passive+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(J2-~{PEWAKE}-Pad54)" class="Default">
+      <node ref="J2" pin="54" pinfunction="~{PEWAKE}_54" pintype="passive+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U1-GPIO4/LED-Pad8)" class="Default">
+      <node ref="U1" pin="8" pinfunction="GPIO4/LED_8" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U1-GPIO5-Pad9)" class="Default">
+      <node ref="U1" pin="9" pinfunction="GPIO5_9" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(U1-GPIO7-Pad12)" class="Default">
+      <node ref="U1" pin="12" pinfunction="GPIO7_12" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U1-GPIO8/TX-Pad13)" class="Default">
+      <node ref="U1" pin="13" pinfunction="GPIO8/TX_13" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(U1-GPIO9/RX-Pad14)" class="Default">
+      <node ref="U1" pin="14" pinfunction="GPIO9/RX_14" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(U1-GPIO10-Pad59)" class="Default">
+      <node ref="U1" pin="59" pinfunction="GPIO10_59" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(U1-GPIO11-Pad58)" class="Default">
+      <node ref="U1" pin="58" pinfunction="GPIO11_58" pintype="bidirectional+no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(U1-GPIO12-Pad57)" class="Default">
+      <node ref="U1" pin="57" pinfunction="GPIO12_57" pintype="bidirectional+no_connect"/>
+    </net>
+  </nets>
+</export>
