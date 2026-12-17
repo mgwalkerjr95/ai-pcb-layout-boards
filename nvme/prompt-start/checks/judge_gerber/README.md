@@ -1,8 +1,10 @@
 # judge_gerber
 
-One checker for both boards of this test. It reads what a fabricator gets (Gerber copper, mask, paste and profile
+One checker for the three boards of this test. It reads what a fabricator gets (Gerber copper, mask, paste and profile
 layers, Excellon drills) and the pad-to-net list from each design's own file. Neither tool's rule checker is used.
-Results: `../gerber_check.md`, `../gerber_check_tscircuit.json`, `../gerber_check_kicad.json`.
+Results: `../gerber_check.md`, `../gerber_check_tscircuit.json`, `../gerber_check_kicad.json`,
+`../gerber_check_tscircuit_autorouter.json`. `gerber_check.md`, the seeded faults and the second reader cover the first
+two boards only.
 
 ## Files
 
@@ -11,12 +13,12 @@ Results: `../gerber_check.md`, `../gerber_check_tscircuit.json`, `../gerber_chec
 | `gerber.py` | Gerber (RS-274X) and Excellon reader, to shapely polygons. Stops with an error on anything it does not implement. Ignores Gerber X2 net attributes. |
 | `judge.py` | The checker: connectivity, geometry against the limits, plain facts. Same code path for every board. |
 | `limits_jlcpcb.json` | JLCPCB limits for 4-layer boards with the page's wording, URL and date read (2026-12-16). |
-| `manifest_A_tscircuit.json`, `manifest_B_kicad.json` | Which file is which layer for each board, and what needed handling. |
+| `manifest_A_tscircuit.json`, `manifest_B_kicad.json`, `manifest_C_tscircuit_autorouter.json` | Which file is which layer for each board, and what needed handling. |
 | `netlist_tscircuit.py`, `netlist_kicad.py` | Turn each design file into the common netlist (`netlists/*.json`): pad, layer, position, net. |
 | `seed_faults.py` | Seeds five known faults into scratch copies and checks that each is reported. |
 | `crosscheck_gerbonara.py` | Renders each copper layer with a second parser (gerbonara) and compares. |
 | `hand_checks.json` | Hand re-derivation of every failure found on the unaltered files. |
-| `make_report.py` | Runs the checker on both boards and writes the three result files. |
+| `make_report.py` | Runs the checker on boards A and B and writes their three result files. |
 
 ## How it decides
 
@@ -47,6 +49,10 @@ cp ../../boards/astra-6.3_kicad/Kestrel.kicad_pcb "$SCRATCH/kicad_copy/"
 
 # one board
 .venv/bin/python judge.py manifest_A_tscircuit.json --out "$SCRATCH/A.json"
+
+# the autorouted board (its Gerbers have their origin at the board centre)
+.venv/bin/python netlist_tscircuit.py ../../boards/astra-6.3_tscircuit_autorouter/release/board.circuit.json netlists/C_tscircuit_autorouter.json --centred
+.venv/bin/python judge.py manifest_C_tscircuit_autorouter.json --out "$SCRATCH/C.json"
 
 # seeded faults, second reader, then the result files
 .venv/bin/python seed_faults.py manifest_A_tscircuit.json "$SCRATCH/faults" "$SCRATCH/faults_A.json"

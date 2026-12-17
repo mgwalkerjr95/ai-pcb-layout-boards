@@ -1,0 +1,10 @@
+Pair,P planar mm,N planar mm,Abs delta mm,P vias,N vias,P layers,N layers
+USB TX1,5.356,6.138,0.782,0,0,top,top
+USB TX2,12.752,11.208,1.544,2,2,bottom/top,bottom/top
+USB RX1,11.173,13.462,2.289,2,2,bottom/top,bottom/top
+USB RX2,11.878,11.334,0.545,0,0,top,top
+PCIe TX0,3.235,3.49,0.254,0,0,top,top
+PCIe TX1,3.06,3.203,0.142,0,0,top,top
+PCIe RX0,3.962,3.95,0.013,0,0,top,top
+PCIe RX1,4.001,4.259,0.258,0,0,top,top
+Reference,4.351,4.293,0.058,0,0,top,top

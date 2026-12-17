@@ -1,0 +1,57 @@
+placement summary: no placement issues
+
+board top-layer utilization:
+- occupied: 16.271% (501.156mm^2 of 3080mm^2)
+- empty spaces over 5% of board area:
+  - 71.409% (2199.4mm^2); bounds=(minX=-23.55mm, maxX=55mm, minY=-14mm, maxY=14mm)
+
+board-edge status:
+- U1: 9.45mm inside top edge
+- J1: 0.61mm inside left edge
+- J2: 3.05mm inside bottom edge
+- C1: 7.87mm inside bottom edge
+- C2: 7.87mm inside bottom edge
+- C3: 7.87mm inside bottom edge
+- C4: 7.87mm inside bottom edge
+- C5: 12.46mm inside bottom edge
+- C6: 13.5mm inside bottom edge
+- C7: 11.88mm inside top edge
+- C8: 10.83mm inside top edge
+- R1: 3.22mm inside left edge
+- R2: 6.22mm inside left edge
+- R3: 13.43mm inside bottom edge
+- R4: 9.02mm inside left edge
+- R5: 9.02mm inside left edge
+- R6: 9.58mm inside left edge
+- C9: 7.375mm inside bottom edge
+- R7: 7.78mm inside top edge
+- U3: 1.65mm inside left edge
+- C10: 1.22mm inside left edge
+- R8: 8.97mm inside left edge
+- Y1: 4.15mm inside top edge
+- C11: 7.93mm inside top edge
+- C12: 2.58mm inside top edge
+- U2: 4.05mm inside top edge
+- L1: 3.6mm inside top edge
+- C13: 2.43mm inside top edge
+- C14: 7.9mm inside top edge
+- C15: 3.925mm inside top edge
+- C16: 3.925mm inside top edge
+- R9: 7.58mm inside top edge
+- R10: 6.82mm inside left edge
+- L2: 3.55mm inside top edge
+- C17: 1.35mm inside top edge
+- C18: 8.13mm inside top edge
+- C19: 9.525mm inside left edge
+- C20: 9.32mm inside left edge
+- C21: 9.18mm inside bottom edge
+- C22: 9.13mm inside top edge
+- C23: 7.93mm inside top edge
+- C24: 9.27mm inside left edge
+- C25: 8.28mm inside bottom edge
+- C26: 9.03mm inside top edge
+- C27: 5.575mm inside bottom edge
+
+placement drc:
+Errors: 0
+Warnings: 0

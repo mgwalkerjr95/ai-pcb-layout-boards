@@ -595,6 +595,13 @@ def read_excellon(path, plated):
             y = float(ca["Y"]) * scale if "Y" in ca else y
             x2 = float(cb["X"]) * scale if "X" in cb else x
             y2 = float(cb["Y"]) * scale if "Y" in cb else y
+            # A slot whose start is written on the line before ("X..Y.." then "G85X..Y..", as tscircuit's export
+            # does): that line was read as a round hit at the slot's start. It is the same hole, not a second one.
+            if not ca and holes and not holes[-1].is_slot and holes[-1].tool == cur and \
+                    (holes[-1].x, holes[-1].y) == (x, y):
+                holes.pop()
+                if "slot start on its own line before G85: read as one slot" not in notes:
+                    notes.append("slot start on its own line before G85: read as one slot")
             holes.append(Hole(x, y, tools[cur], ln, plated, cur, x2, y2))
             x, y = x2, y2
             continue

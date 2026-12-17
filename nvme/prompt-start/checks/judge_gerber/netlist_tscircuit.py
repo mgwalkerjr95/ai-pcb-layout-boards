@@ -10,7 +10,10 @@ Coordinates: Circuit JSON is board-centred, Y up. The Gerbers of this board use
 the lower-left board corner as origin, Y up, so x' = x - (cx - w/2),
 y' = y - (cy - h/2) with cx, cy, w, h from pcb_board.
 
-usage: netlist_tscircuit.py adapter.circuit.json out.json
+usage: netlist_tscircuit.py adapter.circuit.json out.json [--centred]
+
+--centred: the Gerbers keep Circuit JSON's own origin (the board centre), as tscircuit's own Gerber export
+(`tsci export -f gerbers`) writes them, so nothing is shifted.
 """
 import json
 import sys
@@ -19,7 +22,7 @@ from collections import defaultdict, Counter
 LAYER = {"top": "L1", "inner1": "L2", "inner2": "L3", "bottom": "L4"}
 
 
-def main(src, dst):
+def main(src, dst, centred=False):
     data = json.load(open(src))
     by = defaultdict(list)
     for e in data:
@@ -27,6 +30,8 @@ def main(src, dst):
     board = by["pcb_board"][0]
     ox = board["center"]["x"] - board["width"] / 2
     oy = board["center"]["y"] - board["height"] / 2
+    if centred:
+        ox = oy = 0.0
 
     parent = {}
 
@@ -95,7 +100,8 @@ def main(src, dst):
     out = dict(
         format="judge-netlist-1",
         source=src,
-        coordinate_note="circuit json x,y shifted by (%g, %g) to the Gerber origin (lower-left corner), Y up" % (-ox, -oy),
+        coordinate_note=("circuit json x,y unchanged: the Gerbers use the same origin (board centre), Y up" if centred else
+                         "circuit json x,y shifted by (%g, %g) to the Gerber origin (lower-left corner), Y up" % (-ox, -oy)),
         pads=pads,
         components=comps,
         design_counts=dict(vias=len(by["pcb_via"]), via_sizes=dict(Counter(
@@ -114,4 +120,4 @@ def main(src, dst):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2])
+    main(sys.argv[1], sys.argv[2], "--centred" in sys.argv[3:])

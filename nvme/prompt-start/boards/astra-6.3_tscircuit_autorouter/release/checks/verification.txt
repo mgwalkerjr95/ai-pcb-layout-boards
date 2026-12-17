@@ -1,0 +1,5 @@
+BOM and pin checks passed. 45 placements, 50 nets, 166 routed branches
+Minimum via drill edge spacing (mm) 0.2
+Via count 98 dimensions {(0.42, 0.2)}
+Card seating plane to retention axis 80 mm
+Archive verified. 11 Gerber and 2 drill files, 110 x 28 mm profile, 4 plated slots and 5 NPTH.

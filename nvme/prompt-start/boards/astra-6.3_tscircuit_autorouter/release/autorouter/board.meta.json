@@ -1,0 +1,813 @@
+{
+  "type": "autorouter_debug_summary",
+  "generatedAt": "2026-12-16T22:34:37.340Z",
+  "phaseCount": 2,
+  "phases": [
+    {
+      "subcircuit_id": "subcircuit_source_group_0",
+      "componentDisplayName": "<board#729 />",
+      "routingPhaseIndex": 0,
+      "phaseOrdinal": 1,
+      "_actualRoutingPhaseOrderIndex": 0,
+      "computeCostSummary": {
+        "metric": "hypergraph_route_search_iterations",
+        "measuredPairCount": 26,
+        "topPairs": [
+          {
+            "connectionName": "source_net_12",
+            "rootConnectionNames": [
+              "source_net_12"
+            ],
+            "pcbPortIds": [
+              "pcb_port_26",
+              "pcb_port_86"
+            ],
+            "iterations": 70,
+            "labels": [
+              "U1.URX1N",
+              "J1.B10"
+            ]
+          },
+          {
+            "connectionName": "source_net_6",
+            "rootConnectionNames": [
+              "source_net_6"
+            ],
+            "pcbPortIds": [
+              "pcb_port_66",
+              "pcb_port_163"
+            ],
+            "iterations": 56,
+            "labels": [
+              "J1.A2",
+              "C1.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_10",
+            "rootConnectionNames": [
+              "source_net_10"
+            ],
+            "pcbPortIds": [
+              "pcb_port_78",
+              "pcb_port_169"
+            ],
+            "iterations": 49,
+            "labels": [
+              "J1.B2",
+              "C4.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_13",
+            "rootConnectionNames": [
+              "source_net_13"
+            ],
+            "pcbPortIds": [
+              "pcb_port_25",
+              "pcb_port_87"
+            ],
+            "iterations": 48,
+            "labels": [
+              "U1.URX1P",
+              "J1.B11"
+            ]
+          },
+          {
+            "connectionName": "source_net_11",
+            "rootConnectionNames": [
+              "source_net_11"
+            ],
+            "pcbPortIds": [
+              "pcb_port_79",
+              "pcb_port_167"
+            ],
+            "iterations": 45,
+            "labels": [
+              "J1.B3",
+              "C3.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_14",
+            "rootConnectionNames": [
+              "source_net_14"
+            ],
+            "pcbPortIds": [
+              "pcb_port_20",
+              "pcb_port_162"
+            ],
+            "iterations": 7,
+            "labels": [
+              "U1.UTX1P",
+              "C1.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_9",
+            "rootConnectionNames": [
+              "source_net_9"
+            ],
+            "pcbPortIds": [
+              "pcb_port_28",
+              "pcb_port_75"
+            ],
+            "iterations": 6,
+            "labels": [
+              "U1.URX2P",
+              "J1.A11"
+            ]
+          },
+          {
+            "connectionName": "source_net_8",
+            "rootConnectionNames": [
+              "source_net_8"
+            ],
+            "pcbPortIds": [
+              "pcb_port_27",
+              "pcb_port_74"
+            ],
+            "iterations": 6,
+            "labels": [
+              "U1.URX2N",
+              "J1.A10"
+            ]
+          },
+          {
+            "connectionName": "source_net_7",
+            "rootConnectionNames": [
+              "source_net_7"
+            ],
+            "pcbPortIds": [
+              "pcb_port_67",
+              "pcb_port_165"
+            ],
+            "iterations": 6,
+            "labels": [
+              "J1.A3",
+              "C2.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_26",
+            "rootConnectionNames": [
+              "source_net_26"
+            ],
+            "pcbPortIds": [
+              "pcb_port_46",
+              "pcb_port_145"
+            ],
+            "iterations": 5,
+            "labels": [
+              "U1.CLKN",
+              "J2.M53"
+            ]
+          },
+          {
+            "connectionName": "source_net_23",
+            "rootConnectionNames": [
+              "source_net_23"
+            ],
+            "pcbPortIds": [
+              "pcb_port_41",
+              "pcb_port_135"
+            ],
+            "iterations": 5,
+            "labels": [
+              "U1.PRX0P",
+              "J2.M43"
+            ]
+          },
+          {
+            "connectionName": "source_net_22",
+            "rootConnectionNames": [
+              "source_net_22"
+            ],
+            "pcbPortIds": [
+              "pcb_port_40",
+              "pcb_port_133"
+            ],
+            "iterations": 5,
+            "labels": [
+              "U1.PRX0N",
+              "J2.M41"
+            ]
+          },
+          {
+            "connectionName": "source_net_21",
+            "rootConnectionNames": [
+              "source_net_21"
+            ],
+            "pcbPortIds": [
+              "pcb_port_37",
+              "pcb_port_172"
+            ],
+            "iterations": 5,
+            "labels": [
+              "U1.PTX1P",
+              "C6.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_31",
+            "rootConnectionNames": [
+              "source_net_31"
+            ],
+            "pcbPortIds": [
+              "pcb_port_141",
+              "pcb_port_177"
+            ],
+            "iterations": 4,
+            "labels": [
+              "J2.M49",
+              "C8.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_30",
+            "rootConnectionNames": [
+              "source_net_30"
+            ],
+            "pcbPortIds": [
+              "pcb_port_139",
+              "pcb_port_175"
+            ],
+            "iterations": 4,
+            "labels": [
+              "J2.M47",
+              "C7.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_29",
+            "rootConnectionNames": [
+              "source_net_29"
+            ],
+            "pcbPortIds": [
+              "pcb_port_129",
+              "pcb_port_173"
+            ],
+            "iterations": 4,
+            "labels": [
+              "J2.M37",
+              "C6.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_28",
+            "rootConnectionNames": [
+              "source_net_28"
+            ],
+            "pcbPortIds": [
+              "pcb_port_127",
+              "pcb_port_171"
+            ],
+            "iterations": 4,
+            "labels": [
+              "J2.M35",
+              "C5.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_27",
+            "rootConnectionNames": [
+              "source_net_27"
+            ],
+            "pcbPortIds": [
+              "pcb_port_47",
+              "pcb_port_147"
+            ],
+            "iterations": 4,
+            "labels": [
+              "U1.CLKP",
+              "J2.M55"
+            ]
+          },
+          {
+            "connectionName": "source_net_25",
+            "rootConnectionNames": [
+              "source_net_25"
+            ],
+            "pcbPortIds": [
+              "pcb_port_44",
+              "pcb_port_176"
+            ],
+            "iterations": 4,
+            "labels": [
+              "U1.PTX0P",
+              "C8.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_24",
+            "rootConnectionNames": [
+              "source_net_24"
+            ],
+            "pcbPortIds": [
+              "pcb_port_43",
+              "pcb_port_174"
+            ],
+            "iterations": 4,
+            "labels": [
+              "U1.PTX0N",
+              "C7.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_20",
+            "rootConnectionNames": [
+              "source_net_20"
+            ],
+            "pcbPortIds": [
+              "pcb_port_36",
+              "pcb_port_170"
+            ],
+            "iterations": 4,
+            "labels": [
+              "U1.PTX1N",
+              "C5.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_19",
+            "rootConnectionNames": [
+              "source_net_19"
+            ],
+            "pcbPortIds": [
+              "pcb_port_34",
+              "pcb_port_123"
+            ],
+            "iterations": 4,
+            "labels": [
+              "U1.PRX1P",
+              "J2.M31"
+            ]
+          },
+          {
+            "connectionName": "source_net_18",
+            "rootConnectionNames": [
+              "source_net_18"
+            ],
+            "pcbPortIds": [
+              "pcb_port_33",
+              "pcb_port_121"
+            ],
+            "iterations": 4,
+            "labels": [
+              "U1.PRX1N",
+              "J2.M29"
+            ]
+          },
+          {
+            "connectionName": "source_net_17",
+            "rootConnectionNames": [
+              "source_net_17"
+            ],
+            "pcbPortIds": [
+              "pcb_port_23",
+              "pcb_port_168"
+            ],
+            "iterations": 4,
+            "labels": [
+              "U1.UTX2P",
+              "C4.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_16",
+            "rootConnectionNames": [
+              "source_net_16"
+            ],
+            "pcbPortIds": [
+              "pcb_port_22",
+              "pcb_port_166"
+            ],
+            "iterations": 4,
+            "labels": [
+              "U1.UTX2N",
+              "C3.pin1"
+            ]
+          }
+        ]
+      },
+      "phaseCount": 2,
+      "connectionCount": 26,
+      "obstacleCount": 263,
+      "previousTraceCount": 0,
+      "autorouterName": "tscircuit",
+      "solverName": "AutoroutingPipelineSolver9_PreloadedTraceGraph",
+      "cacheStatus": "miss",
+      "cacheKey": "routes:core@0.0.2535:solver:12cad7cdd6049d62:srj:2a1b9f4b9369144c",
+      "outputTraceCount": 26,
+      "outputJumperCount": 0,
+      "errorCount": 0,
+      "elapsedMs": 744,
+      "startedAt": "2026-12-16T22:34:14.948Z",
+      "completedAt": "2026-12-16T22:34:15.693Z"
+    },
+    {
+      "subcircuit_id": "subcircuit_source_group_0",
+      "componentDisplayName": "<board#729 />",
+      "routingPhaseIndex": 1,
+      "phaseOrdinal": 2,
+      "_actualRoutingPhaseOrderIndex": 1,
+      "computeCostSummary": {
+        "metric": "hypergraph_route_search_iterations",
+        "measuredPairCount": 140,
+        "topPairs": [
+          {
+            "connectionName": "source_net_0_mst24",
+            "rootConnectionNames": [
+              "source_net_0"
+            ],
+            "pcbPortIds": [
+              "pcb_port_213",
+              "pcb_port_227"
+            ],
+            "iterations": 411,
+            "labels": [
+              "C12.pin2",
+              "C15.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_0_mst27",
+            "rootConnectionNames": [
+              "source_net_0"
+            ],
+            "pcbPortIds": [
+              "pcb_port_209",
+              "pcb_port_227"
+            ],
+            "iterations": 411,
+            "labels": [
+              "Y1.CASE2",
+              "C15.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_0_mst5",
+            "rootConnectionNames": [
+              "source_net_0"
+            ],
+            "pcbPortIds": [
+              "pcb_port_59",
+              "pcb_port_225"
+            ],
+            "iterations": 390,
+            "labels": [
+              "U1.TME",
+              "C14.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_0_mst8",
+            "rootConnectionNames": [
+              "source_net_0"
+            ],
+            "pcbPortIds": [
+              "pcb_port_255",
+              "pcb_port_249"
+            ],
+            "iterations": 373,
+            "labels": [
+              "C26.pin2",
+              "C23.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_0_mst28",
+            "rootConnectionNames": [
+              "source_net_0"
+            ],
+            "pcbPortIds": [
+              "pcb_port_227",
+              "pcb_port_207"
+            ],
+            "iterations": 348,
+            "labels": [
+              "C15.pin2",
+              "Y1.CASE1"
+            ]
+          },
+          {
+            "connectionName": "source_net_1_mst9",
+            "rootConnectionNames": [
+              "source_net_1"
+            ],
+            "pcbPortIds": [
+              "pcb_port_199",
+              "pcb_port_230"
+            ],
+            "iterations": 315,
+            "labels": [
+              "U3.WP",
+              "R9.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_3_mst2",
+            "rootConnectionNames": [
+              "source_net_3"
+            ],
+            "pcbPortIds": [
+              "pcb_port_238",
+              "pcb_port_224"
+            ],
+            "iterations": 275,
+            "labels": [
+              "C18.pin1",
+              "C14.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_3_mst3",
+            "rootConnectionNames": [
+              "source_net_3"
+            ],
+            "pcbPortIds": [
+              "pcb_port_0",
+              "pcb_port_224"
+            ],
+            "iterations": 275,
+            "labels": [
+              "U1.VDDREG",
+              "C14.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_0_mst30",
+            "rootConnectionNames": [
+              "source_net_0"
+            ],
+            "pcbPortIds": [
+              "pcb_port_233",
+              "pcb_port_239"
+            ],
+            "iterations": 266,
+            "labels": [
+              "R10.pin2",
+              "C18.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_1_mst18",
+            "rootConnectionNames": [
+              "source_net_1"
+            ],
+            "pcbPortIds": [
+              "pcb_port_230",
+              "pcb_port_204"
+            ],
+            "iterations": 258,
+            "labels": [
+              "R9.pin1",
+              "R8.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_0_mst31",
+            "rootConnectionNames": [
+              "source_net_0"
+            ],
+            "pcbPortIds": [
+              "pcb_port_243",
+              "pcb_port_62"
+            ],
+            "iterations": 254,
+            "labels": [
+              "C20.pin2",
+              "U1.GND"
+            ]
+          },
+          {
+            "connectionName": "source_net_0_mst37",
+            "rootConnectionNames": [
+              "source_net_0"
+            ],
+            "pcbPortIds": [
+              "pcb_port_239",
+              "pcb_port_243"
+            ],
+            "iterations": 237,
+            "labels": [
+              "C18.pin2",
+              "C20.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_0_mst9",
+            "rootConnectionNames": [
+              "source_net_0"
+            ],
+            "pcbPortIds": [
+              "pcb_port_187",
+              "pcb_port_243"
+            ],
+            "iterations": 236,
+            "labels": [
+              "R5.pin2",
+              "C20.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_1_mst12",
+            "rootConnectionNames": [
+              "source_net_1"
+            ],
+            "pcbPortIds": [
+              "pcb_port_228",
+              "pcb_port_192"
+            ],
+            "iterations": 183,
+            "labels": [
+              "C16.pin1",
+              "R7.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_37_mst1",
+            "rootConnectionNames": [
+              "source_net_37"
+            ],
+            "pcbPortIds": [
+              "pcb_port_189",
+              "pcb_port_14"
+            ],
+            "iterations": 162,
+            "labels": [
+              "R6.pin2",
+              "U1.RSTn"
+            ]
+          },
+          {
+            "connectionName": "source_net_1_mst7",
+            "rootConnectionNames": [
+              "source_net_1"
+            ],
+            "pcbPortIds": [
+              "pcb_port_55",
+              "pcb_port_254"
+            ],
+            "iterations": 148,
+            "labels": [
+              "U1.VCCO4",
+              "C26.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_1_mst27",
+            "rootConnectionNames": [
+              "source_net_1"
+            ],
+            "pcbPortIds": [
+              "pcb_port_110",
+              "pcb_port_31"
+            ],
+            "iterations": 119,
+            "labels": [
+              "J2.M18",
+              "U1.VCCO3"
+            ]
+          },
+          {
+            "connectionName": "source_net_2_mst7",
+            "rootConnectionNames": [
+              "source_net_2"
+            ],
+            "pcbPortIds": [
+              "pcb_port_242",
+              "pcb_port_1"
+            ],
+            "iterations": 109,
+            "labels": [
+              "C20.pin1",
+              "U1.VCCK1"
+            ]
+          },
+          {
+            "connectionName": "source_net_0_mst48",
+            "rootConnectionNames": [
+              "source_net_0"
+            ],
+            "pcbPortIds": [
+              "pcb_port_214",
+              "pcb_port_237"
+            ],
+            "iterations": 108,
+            "labels": [
+              "U2.GND",
+              "C17.pin2"
+            ]
+          },
+          {
+            "connectionName": "source_net_1_mst6",
+            "rootConnectionNames": [
+              "source_net_1"
+            ],
+            "pcbPortIds": [
+              "pcb_port_254",
+              "pcb_port_51"
+            ],
+            "iterations": 101,
+            "labels": [
+              "C26.pin1",
+              "U1.XAVDDH"
+            ]
+          },
+          {
+            "connectionName": "source_net_1_mst15",
+            "rootConnectionNames": [
+              "source_net_1"
+            ],
+            "pcbPortIds": [
+              "pcb_port_188",
+              "pcb_port_10"
+            ],
+            "iterations": 74,
+            "labels": [
+              "R6.pin1",
+              "U1.VCCO2"
+            ]
+          },
+          {
+            "connectionName": "source_net_2_mst9",
+            "rootConnectionNames": [
+              "source_net_2"
+            ],
+            "pcbPortIds": [
+              "pcb_port_19",
+              "pcb_port_24"
+            ],
+            "iterations": 66,
+            "labels": [
+              "U1.AVDDL1",
+              "U1.AVDDL2"
+            ]
+          },
+          {
+            "connectionName": "source_net_1_mst10",
+            "rootConnectionNames": [
+              "source_net_1"
+            ],
+            "pcbPortIds": [
+              "pcb_port_250",
+              "pcb_port_5"
+            ],
+            "iterations": 62,
+            "labels": [
+              "C24.pin1",
+              "U1.VCCO1"
+            ]
+          },
+          {
+            "connectionName": "source_net_41",
+            "rootConnectionNames": [
+              "source_net_41"
+            ],
+            "pcbPortIds": [
+              "pcb_port_38",
+              "pcb_port_182"
+            ],
+            "iterations": 51,
+            "labels": [
+              "U1.REXT",
+              "R3.pin1"
+            ]
+          },
+          {
+            "connectionName": "source_net_0_mst46",
+            "rootConnectionNames": [
+              "source_net_0"
+            ],
+            "pcbPortIds": [
+              "pcb_port_76",
+              "pcb_port_191"
+            ],
+            "iterations": 49,
+            "labels": [
+              "J1.A12",
+              "C9.pin2"
+            ]
+          }
+        ]
+      },
+      "phaseCount": 2,
+      "connectionCount": 24,
+      "obstacleCount": 263,
+      "previousTraceCount": 26,
+      "autorouterName": "tscircuit",
+      "solverName": "AutoroutingPipelineSolver9_PreloadedTraceGraph",
+      "cacheStatus": "miss",
+      "cacheKey": "routes:core@0.0.2535:solver:12cad7cdd6049d62:srj:e343d524e2c1e45d",
+      "outputTraceCount": 165,
+      "outputJumperCount": 0,
+      "errorCount": 0,
+      "elapsedMs": 20705,
+      "startedAt": "2026-12-16T22:34:15.695Z",
+      "completedAt": "2026-12-16T22:34:36.400Z"
+    }
+  ],
+  "circuitJsonElementCount": 2494,
+  "targetPhaseReached": false
+}

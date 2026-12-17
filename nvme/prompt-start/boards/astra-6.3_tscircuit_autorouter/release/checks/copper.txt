@@ -1,0 +1,10 @@
+Pour inner1 GND 2908.0 mm2
+Pour inner2 V3V3 2509.7 mm2
+Pour inner2 VBUS 308.2 mm2
+Pour bottom V3V3 62.4 mm2
+Pour bottom VBUS 210.7 mm2
+top closest different nets [(0.11, ('CLKN', 'GND')), (0.11, ('CLKN', 'PET0P')), (0.11, ('CLKP', 'CLKREQn'))] below 0.100 mm 0
+bottom closest different nets [(0.11, ('GND', 'UR1P')), (0.11001, ('CC1', 'TX2N')), (0.11001, ('TX2N', 'TX2P'))] below 0.100 mm 0
+inner1 closest different nets [(0.11022, ('CSn', 'V3V3')), (0.11046, ('CSn', 'GND')), (0.11249, ('GND', 'V3V3'))] below 0.100 mm 0
+inner2 closest different nets [(0.11022, ('CSn', 'V3V3')), (0.11039, ('DM', 'VBUS')), (0.11046, ('CSn', 'GND'))] below 0.100 mm 0
+Opens {} out of 50 nets

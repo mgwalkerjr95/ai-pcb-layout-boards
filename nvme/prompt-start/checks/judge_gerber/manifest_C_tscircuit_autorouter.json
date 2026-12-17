@@ -1,0 +1,30 @@
+{
+ "name": "C tscircuit, autorouter (NVMe 2280 A0)",
+ "root": "../gerbers_tscircuit_autorouter",
+ "copper": {
+  "L1": "F_Cu.gbr",
+  "L2": "In1_Cu.gbr",
+  "L3": "In2_Cu.gbr",
+  "L4": "B_Cu.gbr"
+ },
+ "plated_drills": [
+  "drill-L1-L4.drl"
+ ],
+ "nonplated_drills": [
+  "drill_npth.drl"
+ ],
+ "profile": "Edge_Cuts.gbr",
+ "mask": {
+  "top": "F_Mask.gbr",
+  "bottom": "B_Mask.gbr"
+ },
+ "paste": {
+  "top": "F_Paste.gbr",
+  "bottom": "B_Paste.gbr"
+ },
+ "netlist": "netlists/C_tscircuit_autorouter.json",
+ "special_handling": [
+  "Gerbers written by tscircuit's own export (tsci export -f gerbers), unzipped from release/Gerbers-A0-review.zip.",
+  "Origin is the board centre in both the Gerbers and Circuit JSON, so the netlist is not shifted; positions in the results are from the board centre."
+ ]
+}

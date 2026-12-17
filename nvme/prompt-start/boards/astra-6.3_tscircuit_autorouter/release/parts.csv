@@ -1,0 +1,24 @@
+References,Quantity,Value or function,Footprint,Manufacturer,Part number or selection criteria,Notes
+U1,1,USB 3.2 Gen 2 to PCIe Gen3 x2,QFN64 8x8 P0.4 EP4.46,JMicron,JMS583,Confirm silicon revision and firmware pairing
+U2,1,3 A synchronous buck,SOT-23-6 DDC,Texas Instruments,TPS563201DDCR,3.3 V total
+U3,1,16 Mbit 3.3 V SPI NOR,SOIC-8 150 mil,Winbond,W25Q16JVSNIQ,Program compatible image before assembly
+J1,1,USB-C receptacle 24 contacts,2-row SMT + 4 shield slots,Amphenol,12401610E4#2A,Check right-angle plug engagement and locator fit
+J2,1,M.2 Key M socket,67 contacts 4.2 mm height,TE Connectivity,1-2199230-6,Check anchors and alignment pegs against production drawing
+Y1,1,25 MHz,3225 4-pad,Epson,TSX-3225 25.0000MF10Z-K3,10 pF load and 40 ohm ESR
+L1,1,2.2 uH,XAL4020,Coilcraft,XAL4020-222MEC,Shielded power inductor
+L2,1,4.7 uH,XAL4030,Coilcraft,XAL4030-472MEC,Same recommended pad pattern as L1
+R1 R2,2,5.1 kohm,0402,Generic,1% 1/16 W,CC sink pull-downs
+R3,1,12 kohm,0402,Generic,1% 1/16 W,Bridge reference
+R4 R7 R8 R10,4,10 kohm,0402,Generic,1% 1/16 W,Use 0.1% for R10 if tighter setpoint required
+R5,1,15 kohm,0402,Generic,1% 1/16 W,VBUS detection
+R6,1,100 kohm,0402,Generic,1% 1/16 W,Reset
+R9,1,33.2 kohm,0402,Generic,1% 1/16 W,Use 0.1% with upgraded R10
+C1 C2 C3 C4 C10 C13 C21 C22 C23 C24 C25 C26,12,100 nF,0402,Generic,10 V X7R 10%,C1 through C4 are USB TX coupling
+C5 C6 C7 C8,4,220 nF,0402,Generic,10 V X5R 10%,PCIe TX coupling
+C9,1,3.3 uF,0603,Generic,10 V X5R 10%,Verify reset delay under bias
+C11 C12,2,15 pF,0402,Generic,50 V C0G 2%,Tune for 10 pF including parasitics
+C14 C17 C27,3,10 uF,0805,Generic,10 V X5R 10%,Check effective capacitance under bias
+C15 C16,2,22 uF,0805,Generic,10 V X5R 20%,Confirm total effective Cout including installed SSD
+C18 C20,2,1 uF,0402,Generic,10 V X5R 10%,Bridge bypass
+C19,1,4.7 uF,0603,Generic,10 V X5R 10%,Local AVDD33
+Mechanical,1,SSD retention kit,M2 through 2.2 mm hole,Generic,M2 screw + spacer + nut,Match spacer to H4.2 socket card underside and verify fit

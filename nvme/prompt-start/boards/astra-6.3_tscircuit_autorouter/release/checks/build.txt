@@ -1,0 +1,41 @@
+Building 1 file(s)...
+Building index.circuit.tsx...
+Generating circuit JSON...
+Wrote debug artifact: dist/autorouter-debug/phase-0.input.simple-route.json
+Wrote debug artifact: dist/autorouter-debug/phase-0.output.traces.json
+Saved autorouting paths to .tscircuit/autorouting-artifacts/index-circuit-tsx-2e2764dae4/subcircuit_source_group_0-phase-0-order-0.pcb-trace-paths.json (import this JSON into <autoroutingphase pcbTracePaths={...} />).
+Wrote debug artifact: dist/autorouter-debug/phase-1.input.simple-route.json
+Autorouting phase 2/2 has been running for 10.5s; enabling phase diagnostics. Re-run with --autorouter-debug for full autorouter logs from the start.
+Autorouting <board#729 /> phase 2/2 long-running start: connections=24, obstacles=263, previous_traces=26, router=tscircuit, solver=AutoroutingPipelineSolver9_PreloadedTraceGraph, cache=miss, cache_id=12cad7cd/e343d524
+  connections: net.GND, net.V3V3, net.V1V0, net.VBUS, net.SW, net.LX, net.MISO, net.SCK, net.MOSI, net.CSn, net.SENSE, net.RSTn, net.DM, net.DP, net.LDO33, net.REXT, net.XI, net.XO, net.PERSTn, net.CLKREQn, net.CC2, net.CC1, net.FB, net.BST
+  phase 2/2 progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=portPointPathingSolver steps=2 progress=46% iterations_per_second=31398 elapsed=10.5s
+  hardest connections: C12.pin2 -> C15.pin2 (411 iters), Y1.CASE2 -> C15.pin2 (411 iters), U1.TME -> C14.pin2 (390 iters), C26.pin2 -> C23.pin2 (373 iters), C15.pin2 -> Y1.CASE1 (348 iters)
+  phase 2/2 progress: solver=AutoroutingPipelineSolver9_PreloadedTraceGraph solver_phase=highDensityForceImproveSolver steps=3 progress=57% iterations_per_second=299814 elapsed=10.5s
+  phase 2/2 done: routed_traces=165, jumpers=0, errors=0, elapsed=20.7s
+Wrote debug artifact: dist/autorouter-debug/phase-1.output.traces.json
+Could not save autorouting paths for subcircuit_source_group_0: Saved routes must connect to a PCB port in this phase
+Wrote debug artifact: dist/autorouter-debug/board.meta.json
+Circuit JSON written to dist/index/circuit.json
+Schematic sheet "Adapter" uses a non-default size (431.8 × 279.4 mm). Prefer the default A4 sheet size (297 × 210 mm) for consistent schematic styling.
+The "J" prefix is being used with a <chip />, try using it with a <connector /> or <jumper />
+The "J" prefix is being used with a <chip />, try using it with a <connector /> or <jumper />
+The "Y" prefix is being used with a <chip />, try using it with a <crystal />
+Y1 has no pin with requires_power=true
+Generating preview images...
+[index] Generating PCB SVG...
+[index] Written pcb.svg
+[index] Generating PCB PNG...
+[index] Written pcb.png
+[index] Generating schematic SVG...
+[index] Written schematic.svg
+[index] Generating schematic PNG...
+[index] Written schematic.png
+[index] Written assembly.svg
+
+Build complete
+  Circuits  1 passed
+  Options   pcb-png, schematic-png, svgs, autorouter-timeout, autorouter-dump-srj
+  Output    dist
+
+✓ Done
+Build exiting with code 0: build finished successfully
