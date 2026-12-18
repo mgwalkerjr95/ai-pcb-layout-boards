@@ -1,0 +1,113 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "rules": {
+        "min_clearance": 0.1,
+        "min_track_width": 0.1,
+        "min_via_diameter": 0.35,
+        "min_through_hole_diameter": 0.15,
+        "min_via_annular_width": 0.099,
+        "min_hole_clearance": 0.15,
+        "min_hole_to_hole": 0.2,
+        "min_copper_edge_clearance": 0.3,
+        "min_silk_clearance": 0.1,
+        "min_text_height": 0.7,
+        "min_text_thickness": 0.1
+      },
+      "track_widths": [],
+      "via_dimensions": []
+    }
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "Strait.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "meta": {
+      "version": 3
+    },
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.1,
+        "track_width": 0.15,
+        "via_diameter": 0.35,
+        "via_drill": 0.15,
+        "diff_pair_width": 0.245,
+        "diff_pair_gap": 0.155,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "USB90",
+        "clearance": 0.1,
+        "track_width": 0.245,
+        "via_diameter": 0.35,
+        "via_drill": 0.15,
+        "diff_pair_width": 0.245,
+        "diff_pair_gap": 0.155,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "Supply",
+        "clearance": 0.1,
+        "track_width": 0.75,
+        "via_diameter": 0.35,
+        "via_drill": 0.15,
+        "diff_pair_width": 0.245,
+        "diff_pair_gap": 0.155,
+        "diff_pair_via_gap": 0.25
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "USB90",
+        "pattern": "*_P"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "*_N"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "V12"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "V5"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "V33"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "VIN24"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "VBUS1"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "VBUS2"
+      }
+    ]
+  },
+  "pcbnew": {
+    "page_layout_descr_file": ""
+  },
+  "sheets": [],
+  "text_variables": {}
+}

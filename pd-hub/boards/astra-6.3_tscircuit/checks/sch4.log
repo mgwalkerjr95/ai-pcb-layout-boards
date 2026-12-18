@@ -1,0 +1,72 @@
+<SchematicSheet name="S7" id="schematic_sheet_6">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="C101" positionAnchor="center" schX="1.55" schY="6" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C104" positionAnchor="center" schX="1" schY="6" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ComponentOverlap component1Name="C101" component2Name="C104" component1SchX="1.55" component1SchY="6" component2SchX="1" component2SchY="6" overlapWidth="0.35" overlapHeight="0.6">
+<OverlapCorrectionSuggestion target="C101" newSchX="1.9" deltaSchX="+0.35" />
+<OverlapCorrectionSuggestion target="C101" newSchY="5.4" deltaSchY="-0.6" />
+</ComponentOverlap>
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S9" id="schematic_sheet_8">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="C124" positionAnchor="center" schX="1.55" schY="6" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C127" positionAnchor="center" schX="1" schY="6" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ComponentOverlap component1Name="C124" component2Name="C127" component1SchX="1.55" component1SchY="6" component2SchX="1" component2SchY="6" overlapWidth="0.35" overlapHeight="0.6">
+<OverlapCorrectionSuggestion target="C124" newSchX="1.9" deltaSchX="+0.35" />
+<OverlapCorrectionSuggestion target="C124" newSchY="5.4" deltaSchY="-0.6" />
+</ComponentOverlap>
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S10" id="schematic_sheet_9">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U26" positionAnchor="center" schX="1" schY="1" width="2.2" height="2" />
+<SchematicBoxPlacement componentName="R66" positionAnchor="center" schX="3.6" schY="0.3" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C143" positionAnchor="center" schX="0.3" schY="4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="U28" positionAnchor="center" schX="6" schY="1" width="1.6" height="0.8" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ComponentNetLabelCollision pair1="R66/U26">
+  <SuggestedFix note="Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.">
+    <Move componentName="U26" newSchX="0.93" newSchY="1" />
+    <Move componentName="R66" newSchX="3.68" newSchY="0.3" />
+  </SuggestedFix>
+</ComponentNetLabelCollision>
+<RailPathTooSpreadOut hostName="U28" pinName="INN_5" railType="ground" pathSpan="9.131" pathLength="15.694" message="Visible path from U28.INN_5 to ground spans 9.13 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S11" id="schematic_sheet_10">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U27" positionAnchor="center" schX="1" schY="1" width="2.2" height="2" />
+<SchematicBoxPlacement componentName="R70" positionAnchor="center" schX="3.6" schY="0.3" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C147" positionAnchor="center" schX="0.3" schY="4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="U29" positionAnchor="center" schX="6" schY="1" width="1.6" height="0.8" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ComponentNetLabelCollision pair1="R70/U27">
+  <SuggestedFix note="Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.">
+    <Move componentName="U27" newSchX="0.93" newSchY="1" />
+    <Move componentName="R70" newSchX="3.68" newSchY="0.3" />
+  </SuggestedFix>
+</ComponentNetLabelCollision>
+<RailPathTooSpreadOut hostName="U29" pinName="INN_5" railType="ground" pathSpan="9.131" pathLength="15.694" message="Visible path from U29.INN_5 to ground spans 9.13 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S12" id="schematic_sheet_11">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U4" positionAnchor="center" schX="0" schY="0" width="3.1" height="5" />
+<SchematicBoxPlacement componentName="J8" positionAnchor="center" schX="-4" schY="1" width="1.8" height="0.8" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ComponentNetLabelCollision pair1="J8/U4">
+  <SuggestedFix note="Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.">
+    <Move componentName="J8" newSchX="-4.49" newSchY="1" />
+    <Move componentName="U4" newSchX="0.5" newSchY="0" />
+  </SuggestedFix>
+</ComponentNetLabelCollision>
+</SchematicPlacementIssues>
+</SchematicSheet>

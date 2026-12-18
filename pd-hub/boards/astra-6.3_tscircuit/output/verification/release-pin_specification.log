@@ -1,0 +1,129 @@
+Errors: 0
+Warnings: 127
+- source_component_pins_underspecified_warning: All pins on J1 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on Q1 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U7 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on Y1 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on Y2 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U8 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U9 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on J7 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on Y3 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on J2 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on J5 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U17 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U18 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on Q2 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on J6 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U19 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U20 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on Q3 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on J3 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U26 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U28 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on J4 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U27 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on U29 are underspecified (no pinAttributes set)
+- source_component_pins_underspecified_warning: All pins on J8 are underspecified (no pinAttributes set)
+- source_no_power_pin_defined_warning: J1 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Q1 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U5 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U6 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U7 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U1 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Y1 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U2 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Y2 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U8 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U9 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U3 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: J7 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Y3 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: J2 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Z1 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Z2 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U10 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U13 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: J5 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Z3 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Z4 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U11 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U14 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U17 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U18 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U21 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U24 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Q2 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: J6 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Z5 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Z6 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U12 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U15 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U19 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U20 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U22 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U25 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Q3 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: J3 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Z7 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Z8 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U26 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U28 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: J4 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Z9 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: Z10 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U27 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U29 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: U4 has no pin with requires_power=true
+- source_no_power_pin_defined_warning: J8 has no pin with requires_power=true
+- source_no_ground_pin_defined_warning: J1 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Q1 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U5 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U6 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U7 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U1 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Y1 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U2 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Y2 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U8 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U9 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U3 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: J7 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Y3 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: J2 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Z1 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Z2 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U10 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U13 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: J5 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Z3 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Z4 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U11 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U14 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U17 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U18 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U21 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U24 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Q2 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: J6 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Z5 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Z6 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U12 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U15 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U19 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U20 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U22 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U25 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Q3 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: J3 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Z7 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Z8 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U26 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U28 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: J4 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Z9 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: Z10 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U27 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U29 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: U4 has no pin with requires_ground=true
+- source_no_ground_pin_defined_warning: J8 has no pin with requires_ground=true

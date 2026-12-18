@@ -1,0 +1,30 @@
+{
+ "name": "KiCad, USB-C PD hub (KiCad run)",
+ "root": "../../boards/astra-6.3_kicad/Fab",
+ "copper": {
+  "L1": "Strait-F_Cu.gtl",
+  "L2": "Strait-GND.g1",
+  "L3": "Strait-Rails.g2",
+  "L4": "Strait-B_Cu.gbl"
+ },
+ "plated_drills": [
+  "Strait-PTH.drl"
+ ],
+ "nonplated_drills": [
+  "Strait-NPTH.drl"
+ ],
+ "profile": "Strait-Edge_Cuts.gm1",
+ "mask": {
+  "top": "Strait-F_Mask.gts",
+  "bottom": "Strait-B_Mask.gbs"
+ },
+ "paste": {
+  "top": "Strait-F_Paste.gtp",
+  "bottom": "Strait-B_Paste.gbp"
+ },
+ "netlist": "netlists/kicad.json",
+ "special_handling": [
+  "Gerbers unzipped from the delivered Strait-Fab.zip (identical to Fab/).",
+  "KiCad Y negated to match its Gerber export."
+ ]
+}

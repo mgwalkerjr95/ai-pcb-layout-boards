@@ -1,0 +1,2269 @@
+(pcb ./converted_dsn.dsn
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer In1.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (layer In2.Cu
+      (type signal)
+      (property
+        (index 2)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 3)
+      )
+    )
+    (boundary
+      (path pcb 0  -50000 -40000 50000 -40000 50000 40000 -50000 40000 -50000 -40000)
+    )
+    (via "Via[0-3]_600:300_um")
+    (rule
+      (width 200)
+      (clearance 150)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component "simple_chip:7.5000x3.0000_mm"
+      (place F1_source_component_1 24000 35000 front 0)
+    )
+    (component "simple_chip:6.5000x9.6000_mm"
+      (place Q1_source_component_2 14000 32850 front 0)
+    )
+    (component "simple_resistor:2.5000x0.9000_mm"
+      (place R1_source_component_3 8650 29000 front 0 (PN "15k"))
+    )
+    (component "simple_diode:4.4500x1.2500_mm"
+      (place D1_source_component_4 15350 27000 front 0)
+    )
+    (component "simple_diode:6.6000x2.5000_mm"
+      (place D2_source_component_5 23000 30000 front 0)
+      (place D3_source_component_146 5900 32000 front 0)
+      (place D4_source_component_200 18000 -28200 front 0)
+      (place D5_source_component_254 41000 -28200 front 0)
+    )
+    (component "simple_capacitor:8.2000x1.7000_mm"
+      (place C1_source_component_6 44250 24000 front 0 (PN "47uF"))
+      (place C143_source_component_265 -45050 -20000 front 0 (PN "150uF"))
+      (place C147_source_component_278 -24050 -20000 front 0 (PN "150uF"))
+    )
+    (component "simple_chip:3.4440x2.7500_mm"
+      (place U5_source_component_7 7000 20000 front 0)
+      (place U6_source_component_18 30000 20000 front 0)
+    )
+    (component "simple_inductor:8.2500x3.5000_mm"
+      (place L1_source_component_8 299.99999999999983 20000 front 0)
+      (place L2_source_component_19 23300 20000 front 0)
+      (place L4_source_component_165 15000 -3000 front 0)
+      (place L5_source_component_219 38000 -3000 front 0)
+    )
+    (component "simple_capacitor:1.5500x0.5500_mm"
+      (place C2_source_component_9 5750 17650 front 0 (PN "0.100uF"))
+      (place C9_source_component_20 28750 17650 front 0 (PN "0.100uF"))
+      (place C18_source_component_36 -1549.9999999999998 -80.00000000000001 front 0 (PN "0.100uF"))
+      (place C19_source_component_37 -710 -1430 front 0 (PN "0.100uF"))
+      (place C20_source_component_38 770 -80.00000000000001 front 0 (PN "0.100uF"))
+      (place C21_source_component_39 1610 -1430 front 0 (PN "0.100uF"))
+      (place C22_source_component_40 4530 1230 front 0 (PN "0.100uF"))
+      (place C23_source_component_41 4080 10.000000000000009 front 0 (PN "0.100uF"))
+      (place C24_source_component_42 4530 5160 front 0 (PN "0.100uF"))
+      (place C25_source_component_43 6780 8320 front 0 (PN "0.100uF"))
+      (place C26_source_component_44 260.00000000000006 11420 front 0 (PN "0.100uF"))
+      (place C27_source_component_45 -1799.9999999999998 11420 front 0 (PN "0.100uF"))
+      (place C28_source_component_46 -6530 8770 front 0 (PN "0.100uF"))
+      (place C29_source_component_47 -6530 7740 front 0 (PN "0.100uF"))
+      (place C30_source_component_48 -6530 4390 front 0 (PN "0.100uF"))
+      (place C31_source_component_49 -6530 3160 front 0 (PN "0.100uF"))
+      (place C36_source_component_54 4600 2880 front 0 (PN "0.100uF"))
+      (place C37_source_component_55 4600 3920 front 0 (PN "0.100uF"))
+      (place C38_source_component_56 4600 7360 front 0 (PN "0.100uF"))
+      (place C39_source_component_57 4600 8410 front 0 (PN "0.100uF"))
+      (place C40_source_component_58 -7000 5470 front 0 (PN "0.100uF"))
+      (place C41_source_component_59 -7000 6530 front 0 (PN "0.100uF"))
+      (place C42_source_component_67 -10000 -1750 front 0 (PN "0.000uF"))
+      (place C43_source_component_68 -6000 -1750 front 0 (PN "0.000uF"))
+      (place C44_source_component_70 -20820 -11150 front 0 (PN "0.100uF"))
+      (place C45_source_component_71 -20820 -12440 front 0 (PN "0.100uF"))
+      (place C46_source_component_72 -20820 -13470 front 0 (PN "0.100uF"))
+      (place C47_source_component_73 -23070 -9810 front 0 (PN "0.100uF"))
+      (place C48_source_component_74 -15920 -18120 front 0 (PN "0.100uF"))
+      (place C49_source_component_75 -13090 -15430 front 0 (PN "0.100uF"))
+      (place C50_source_component_76 -11990 -20820 front 0 (PN "0.100uF"))
+      (place C51_source_component_77 -10180 -13180 front 0 (PN "0.100uF"))
+      (place C52_source_component_78 -9780 -12060 front 0 (PN "0.100uF"))
+      (place C53_source_component_79 -9780 -10900 front 0 (PN "0.100uF"))
+      (place C54_source_component_80 -11530 -5730 front 0 (PN "0.100uF"))
+      (place C55_source_component_81 -12110 -4380 front 0 (PN "0.100uF"))
+      (place C56_source_component_82 -15910 -3030 front 0 (PN "0.100uF"))
+      (place C57_source_component_83 -18490 -3030 front 0 (PN "0.100uF"))
+      (place C60_source_component_86 -20900 -9790 front 0 (PN "0.100uF"))
+      (place C61_source_component_87 -18650 -6040 front 0 (PN "0.100uF"))
+      (place C68_source_component_101 -11650 2100 front 0 (PN "0.000uF"))
+      (place C69_source_component_102 -9450 -6000 front 0 (PN "0.000uF"))
+      (place C70_source_component_105 -5850 -2900 front 0 (PN "0.001uF"))
+      (place C71_source_component_106 -9400 2950 front 0 (PN "1uF"))
+      (place C72_source_component_107 -8000 -1550 front 0 (PN "1uF"))
+      (place C73_source_component_108 -25700 -14250 front 0 (PN "0.001uF"))
+      (place C74_source_component_109 -28350 -12000 front 0 (PN "1uF"))
+      (place C75_source_component_110 -26050 -15600 front 0 (PN "1uF"))
+      (place C78_source_component_116 -18800 4300 front 0 (PN "0.000uF"))
+      (place C79_source_component_117 -11650 3400 front 0 (PN "0.000uF"))
+      (place C80_source_component_118 -12010 11940 front 0 (PN "0.100uF"))
+      (place C81_source_component_119 -18340 10590 front 0 (PN "0.100uF"))
+      (place C82_source_component_120 -18390 5460 front 0 (PN "0.100uF"))
+      (place C83_source_component_121 -16540 4059.9999999999995 front 0 (PN "0.100uF"))
+      (place C84_source_component_122 -9610 5460 front 0 (PN "0.100uF"))
+      (place C85_source_component_123 -9610 9090 front 0 (PN "0.100uF"))
+      (place C92_source_component_140 -14250 29000 front 0 (PN "1uF"))
+      (place C93_source_component_144 -7050 24450 front 0 (PN "0.100uF"))
+      (place C94_source_component_145 -6900 25450 front 0 (PN "1uF"))
+      (place C96_source_component_152 -249.99999999999994 -29000 front 0 (PN "1uF"))
+      (place C97_source_component_154 11000 -23550 front 0 (PN "0.100uF"))
+      (place C98_source_component_159 5000 -23800 front 0 (PN "1uF"))
+      (place C99_source_component_163 10950 -22000 front 0 (PN "1uF"))
+      (place C100_source_component_166 13400 5500 front 0 (PN "0.100uF"))
+      (place C101_source_component_167 16600 5500 front 0 (PN "0.100uF"))
+      (place C103_source_component_173 23500 -1950 front 0 (PN "0.005uF"))
+      (place C104_source_component_174 23400 -2950 front 0 (PN "0.000uF"))
+      (place C114_source_component_190 22450 -11000 front 0 (PN "0.001uF"))
+      (place C117_source_component_195 14650 -15700 front 0 (PN "0.001uF"))
+      (place C119_source_component_206 22750 -29000 front 0 (PN "1uF"))
+      (place C120_source_component_208 34000 -23550 front 0 (PN "0.100uF"))
+      (place C121_source_component_213 28000 -23800 front 0 (PN "1uF"))
+      (place C122_source_component_217 33950 -22000 front 0 (PN "1uF"))
+      (place C123_source_component_220 36400 5500 front 0 (PN "0.100uF"))
+      (place C124_source_component_221 39600 5500 front 0 (PN "0.100uF"))
+      (place C126_source_component_227 43350 -1950 front 0 (PN "0.005uF"))
+      (place C127_source_component_228 42350 9200 front 0 (PN "0.000uF"))
+      (place C137_source_component_244 45450 -11000 front 0 (PN "0.001uF"))
+      (place C140_source_component_249 37650 -15700 front 0 (PN "0.001uF"))
+      (place C141_source_component_262 -33200 -20800 front 0 (PN "1uF"))
+      (place C144_source_component_267 -39000 -12000 front 0 (PN "0.100uF"))
+      (place C145_source_component_275 -14450 -22600 front 0 (PN "1uF"))
+      (place C148_source_component_280 -9900 -9750 front 0 (PN "0.100uF"))
+      (place C149_source_component_282 -810 -16160 front 0 (PN "0.100uF"))
+      (place C150_source_component_283 -89.99999999999997 -17510 front 0 (PN "0.100uF"))
+      (place C151_source_component_284 1540 -16160 front 0 (PN "0.100uF"))
+      (place C153_source_component_287 -5350 -12000 front 0 (PN "0.100uF"))
+    )
+    (component "simple_resistor:1.5500x0.5500_mm"
+      (place R2_source_component_10 9900 16650 front 0 (PN "100k"))
+      (place R3_source_component_11 10000 15650 front 0 (PN "18.7k"))
+      (place R4_source_component_21 32450.000000000004 15300 front 0 (PN "100k"))
+      (place R5_source_component_22 31200 17900 front 0 (PN "32k"))
+      (place R6_source_component_31 -12000 20000 front 0 (PN "100k"))
+      (place R7_source_component_32 -13000 18650 front 0 (PN "100k"))
+      (place R8_source_component_60 -6450 9800 front 0 (PN "12k"))
+      (place R9_source_component_61 -3900.0000000000005 11350 front 0 (PN "200k"))
+      (place R10_source_component_62 -3800 12700 front 0 (PN "200k"))
+      (place R11_source_component_63 2250 15050 front 0 (PN "49.9k"))
+      (place R12_source_component_64 4600 15050 front 0 (PN "100k"))
+      (place R13_source_component_65 6950 7300 front 0 (PN "10k"))
+      (place R14_source_component_94 -25250 -10050 front 0 (PN "12k"))
+      (place R15_source_component_95 -17300 -1750 front 0 (PN "200k"))
+      (place R16_source_component_96 -16750 -400 front 0 (PN "200k"))
+      (place R17_source_component_97 -18800 -750 front 0 (PN "49.9k"))
+      (place R18_source_component_98 -10150 -7050 front 0 (PN "100k"))
+      (place R19_source_component_99 -10050 -8050.000000000001 front 0 (PN "10k"))
+      (place R20_source_component_124 -18000 6450 front 0 (PN "680"))
+      (place R21_source_component_130 -15200 14350 front 0 (PN "47k"))
+      (place R22_source_component_131 -17000 15700 front 0 (PN "47k"))
+      (place R23_source_component_132 -14750 15700 front 0 (PN "47k"))
+      (place R24_source_component_133 -18350 9400 front 0 (PN "47k"))
+      (place R25_source_component_134 -17000 17050 front 0 (PN "47k"))
+      (place R26_source_component_142 -6900 28000 front 0 (PN "900k"))
+      (place R27_source_component_143 899.9999999999999 24450 front 0 (PN "200k"))
+      (place R28_source_component_155 7100 -25000 front 0 (PN "100k"))
+      (place R29_source_component_157 3000 -19650 front 0 (PN "82k"))
+      (place R30_source_component_158 5350 -19650 front 0 (PN "47k"))
+      (place R31_source_component_161 7600 -19650 front 0 (PN "82k"))
+      (place R32_source_component_162 9950 -19650 front 0 (PN "47k"))
+      (place R33_source_component_168 11000 3650 front 0 (PN "150k"))
+      (place R34_source_component_169 11000 2650 front 0 (PN "10k"))
+      (place R35_source_component_170 10750 1450 front 0 (PN "49.9k"))
+      (place R36_source_component_172 13950 8400 front 0 (PN "10k"))
+      (place R38_source_component_186 17550 -10450 front 0 (PN "47k"))
+      (place R39_source_component_187 19350 -8100 front 0 (PN "174k"))
+      (place R40_source_component_188 19350 -11900 front 0 (PN "10k"))
+      (place R41_source_component_189 22450 -10000 front 0 (PN "909"))
+      (place R42_source_component_193 12400 -11000 front 0 (PN "100k"))
+      (place R43_source_component_194 14650 -14700 front 0 (PN "15k"))
+      (place R45_source_component_198 16300 -25550 front 0 (PN "47k"))
+      (place R46_source_component_199 21900 -25550 front 0 (PN "100k"))
+      (place R47_source_component_209 30100 -25000 front 0 (PN "100k"))
+      (place R48_source_component_211 26000 -19650 front 0 (PN "82k"))
+      (place R49_source_component_212 28350 -19650 front 0 (PN "47k"))
+      (place R50_source_component_215 30600 -19650 front 0 (PN "82k"))
+      (place R51_source_component_216 32950 -19650 front 0 (PN "47k"))
+      (place R52_source_component_222 34000 3650 front 0 (PN "150k"))
+      (place R53_source_component_223 34000 2650 front 0 (PN "10k"))
+      (place R54_source_component_224 33750 1450 front 0 (PN "49.9k"))
+      (place R55_source_component_226 36950 8400 front 0 (PN "10k"))
+      (place R57_source_component_240 40550 -10450 front 0 (PN "47k"))
+      (place R58_source_component_241 42350 -8100 front 0 (PN "174k"))
+      (place R59_source_component_242 42350 -11900 front 0 (PN "10k"))
+      (place R60_source_component_243 45450 -10000 front 0 (PN "909"))
+      (place R61_source_component_247 35400 -11000 front 0 (PN "100k"))
+      (place R62_source_component_248 37650 -14700 front 0 (PN "15k"))
+      (place R64_source_component_252 39300 -25550 front 0 (PN "47k"))
+      (place R65_source_component_253 44900 -25550 front 0 (PN "100k"))
+      (place R66_source_component_259 -36000 -17550 front 0 (PN "27.4k"))
+      (place R67_source_component_260 -36000 -16550 front 0 (PN "80.6k"))
+      (place R68_source_component_261 -31000 -15000 front 0 (PN "10k"))
+      (place R70_source_component_272 -15000 -19350 front 0 (PN "27.4k"))
+      (place R71_source_component_273 -17250 -21950 front 0 (PN "80.6k"))
+      (place R72_source_component_274 -8650 -15000 front 0 (PN "10k"))
+      (place R74_source_component_286 -5350 -11000 front 0 (PN "10k"))
+      (place R75_source_component_288 3000 -4000 front 0 (PN "2.2k"))
+      (place R76_source_component_289 3000 -2650 front 0 (PN "2.2k"))
+      (place R77_source_component_290 750 -4000 front 0 (PN "2.2k"))
+      (place R78_source_component_292 40850 32750 front 0 (PN "470"))
+      (place R79_source_component_294 40850 33950 front 0 (PN "470"))
+      (place R80_source_component_296 -10000 38300 front 0 (PN "470"))
+      (place R81_source_component_298 -43500 -28700 front 0 (PN "470"))
+      (place R82_source_component_300 -22600 -32700.000000000004 front 0 (PN "470"))
+      (place R83_source_component_302 4000 -35700 front 0 (PN "470"))
+      (place R84_source_component_304 1750 -35400 front 0 (PN "470"))
+      (place R85_source_component_306 27000 -35700 front 0 (PN "470"))
+      (place R86_source_component_308 24750 -35400 front 0 (PN "470"))
+    )
+    (component "simple_capacitor:2.7500x4.4400_mm"
+      (place C3_source_component_12 11000 20000 front 0 (PN "10uF"))
+      (place C4_source_component_13 11000 25150 front 0 (PN "10uF"))
+      (place C10_source_component_23 34000 20000 front 0 (PN "10uF"))
+      (place C11_source_component_24 37600 19750 front 0 (PN "10uF"))
+      (place C105_source_component_175 10000 7000 front 0 (PN "10uF"))
+      (place C106_source_component_176 6450 11500 front 0 (PN "10uF"))
+      (place C107_source_component_177 2900.0000000000005 11950 front 0 (PN "10uF"))
+      (place C110_source_component_180 20000 6000 front 0 (PN "22uF"))
+      (place C111_source_component_181 23550 6000 front 0 (PN "22uF"))
+      (place C112_source_component_182 21350 1050.0000000000002 front 0 (PN "22uF"))
+      (place C113_source_component_183 24900 1050.0000000000002 front 0 (PN "22uF"))
+      (place C128_source_component_229 33000 7000 front 0 (PN "10uF"))
+      (place C129_source_component_230 29450 7000 front 0 (PN "10uF"))
+      (place C130_source_component_231 25900 11050 front 0 (PN "10uF"))
+      (place C133_source_component_234 43000 6000 front 0 (PN "22uF"))
+      (place C134_source_component_235 46550 6000 front 0 (PN "22uF"))
+      (place C135_source_component_236 44350 1050.0000000000002 front 0 (PN "22uF"))
+      (place C136_source_component_237 46100 -3900 front 0 (PN "22uF"))
+    )
+    (component "simple_capacitor:2.5000x0.9000_mm"
+      (place C5_source_component_14 7900 22350 front 0 (PN "0.100uF"))
+      (place C12_source_component_25 32700.000000000004 16500 front 0 (PN "0.100uF"))
+      (place C16_source_component_33 -15899.999999999998 23000 front 0 (PN "10uF"))
+      (place C32_source_component_50 -350 10000 front 0 (PN "4.7uF"))
+      (place C33_source_component_51 -4000 10000 front 0 (PN "4.7uF"))
+      (place C58_source_component_84 -13300 -3100 front 0 (PN "4.7uF"))
+      (place C59_source_component_85 -18300 -4450 front 0 (PN "4.7uF"))
+      (place C86_source_component_125 -18000 11800 front 0 (PN "4.7uF"))
+      (place C87_source_component_126 -18000 13150 front 0 (PN "4.7uF"))
+      (place C88_source_component_127 -14850.000000000002 11800 front 0 (PN "4.7uF"))
+      (place C89_source_component_128 -14850.000000000002 13150 front 0 (PN "4.7uF"))
+      (place C90_source_component_129 -18000 14500 front 0 (PN "4.7uF"))
+      (place C91_source_component_139 -10000 31900 front 0 (PN "0.100uF"))
+      (place C95_source_component_151 4000 -31900 front 0 (PN "0.100uF"))
+      (place C108_source_component_178 13100 6900 front 0 (PN "0.100uF"))
+      (place C109_source_component_179 16550 8700 front 0 (PN "0.100uF"))
+      (place C118_source_component_205 27000 -31900 front 0 (PN "0.100uF"))
+      (place C131_source_component_232 36100 6900 front 0 (PN "0.100uF"))
+      (place C132_source_component_233 39550 8700 front 0 (PN "0.100uF"))
+      (place C152_source_component_285 -5800 -9000 front 0 (PN "4.7uF"))
+    )
+    (component "simple_capacitor:1.3200x3.0500_mm"
+      (place C6_source_component_15 0 14100 front 0 (PN "22uF"))
+      (place C7_source_component_16 -1750 14100 front 0 (PN "22uF"))
+      (place C8_source_component_17 7750 15899.999999999998 front 0 (PN "22uF"))
+      (place C13_source_component_26 23000 14100 front 0 (PN "22uF"))
+      (place C14_source_component_27 28450 14100 front 0 (PN "22uF"))
+      (place C15_source_component_28 30300 15000 front 0 (PN "22uF"))
+    )
+    (component "simple_chip:3.7000x2.5000_mm"
+      (place U7_source_component_29 -12000 22000 front 0)
+    )
+    (component "simple_inductor:3.6900x2.7000_mm"
+      (place L3_source_component_30 -7700 22000 front 0)
+    )
+    (component "simple_capacitor:3.0500x1.3200_mm"
+      (place C17_source_component_34 -7000 19000 front 0 (PN "22uF"))
+      (place C102_source_component_171 16550 6900 front 0 (PN "10uF"))
+      (place C125_source_component_225 39550 6900 front 0 (PN "10uF"))
+      (place C142_source_component_263 -37000 -19000 front 0 (PN "10uF"))
+      (place C146_source_component_276 -17800 -20350 front 0 (PN "10uF"))
+    )
+    (component "simple_chip:7.8500x7.8500_mm"
+      (place U1_source_component_35 -1000 5000 front 0)
+      (place U2_source_component_69 -15300 -10800 front 0)
+    )
+    (component "simple_capacitor:0.5500x1.5500_mm"
+      (place C34_source_component_52 -4410 -600 front 0 (PN "0.100uF"))
+      (place C35_source_component_53 -3360 -600 front 0 (PN "0.100uF"))
+      (place C62_source_component_88 -17430 -18200 front 0 (PN "0.100uF"))
+      (place C63_source_component_89 -15930 -16400 front 0 (PN "0.100uF"))
+      (place C64_source_component_90 -14750 -16400 front 0 (PN "0.100uF"))
+      (place C65_source_component_91 -10540 -15050 front 0 (PN "0.100uF"))
+      (place C66_source_component_92 -15830 -4800 front 0 (PN "0.100uF"))
+      (place C67_source_component_93 -14780 -4800 front 0 (PN "0.100uF"))
+      (place C76_source_component_113 -14530 3500 front 0 (PN "0.100uF"))
+      (place C77_source_component_114 -13470 3500 front 0 (PN "0.100uF"))
+    )
+    (component "simple_chip:3.5500x2.8500_mm"
+      (place Y1_source_component_66 -8000 700.0000000000002 front 0)
+      (place Y2_source_component_100 -13700.000000000002 -400.00000000000045 front 0)
+      (place Y3_source_component_115 -17700 1799.9999999999998 front 0)
+    )
+    (component "simple_chip:3.8000x2.5000_mm"
+      (place U8_source_component_103 -9000 -3700 front 0)
+      (place U9_source_component_104 -25000 -12000 front 0)
+      (place U17_source_component_156 2999.9999999999995 -21600 front 0)
+      (place U18_source_component_160 7600 -21600 front 0)
+      (place U19_source_component_210 26000 -21600 front 0)
+      (place U20_source_component_214 30600 -21600 front 0)
+    )
+    (component "simple_chip:5.5990x5.5990_mm"
+      (place U3_source_component_111 -14000 8000 front 0)
+    )
+    (component "simple_chip:28.0500x32.1000_mm"
+      (place J7_source_component_112 -35000 7000.000000000001 front 0)
+    )
+    (component "simple_chip:9.6400x7.7100_mm"
+      (place J2_source_component_135 -3000 35355 front 0)
+      (place J5_source_component_147 11000 -35355 front 0)
+      (place J6_source_component_201 34000 -35355 front 0)
+    )
+    (component "simple_chip:2.2000x1.3990_mm"
+      (place Z1_source_component_136 -5000 29650 front 0)
+      (place Z2_source_component_137 -1000 29650 front 0)
+      (place Z3_source_component_148 9000 -29650 front 0)
+      (place Z4_source_component_149 13000 -29650 front 0)
+      (place Z5_source_component_202 32000 -29650 front 0)
+      (place Z6_source_component_203 36000 -29650 front 0)
+      (place Z7_source_component_256 -33000 -22650 front 0)
+      (place Z8_source_component_257 -35700 -21000 front 0)
+      (place Z9_source_component_269 -12000 -22650 front 0)
+      (place Z10_source_component_270 -14700 -21000 front 0)
+    )
+    (component "simple_chip:3.8000x3.8000_mm"
+      (place U10_source_component_138 -10800 29000 front 0)
+      (place U11_source_component_150 3200 -29000 front 0)
+      (place U12_source_component_204 26200 -29000 front 0)
+    )
+    (component "simple_chip:4.9050x2.9050_mm"
+      (place U13_source_component_141 -3000 26000 front 0)
+    )
+    (component "simple_chip:4.9790x2.9790_mm"
+      (place U14_source_component_153 11000 -26000 front 0)
+      (place U15_source_component_207 34000 -26000 front 0)
+    )
+    (component "simple_chip:5.4000x3.4000_mm"
+      (place U21_source_component_164 15000 3000 front 0)
+      (place U22_source_component_218 38000 3000 front 0)
+    )
+    (component "simple_resistor:1.8000x4.3500_mm"
+      (place R37_source_component_184 21000 -3800 front 0 (PN "0.01"))
+      (place R56_source_component_238 47150 1150 front 0 (PN "0.01"))
+    )
+    (component "simple_chip:2.4300x2.4000_mm"
+      (place U24_source_component_185 20000 -10000 front 0)
+      (place U25_source_component_239 43000 -10000 front 0)
+    )
+    (component "simple_capacitor:4.4400x2.7500_mm"
+      (place C115_source_component_191 15850.000000000002 -8350 front 0 (PN "10uF"))
+      (place C116_source_component_192 15850.000000000002 -12550 front 0 (PN "10uF"))
+      (place C138_source_component_245 38850 -8350 front 0 (PN "10uF"))
+      (place C139_source_component_246 38850 -12550 front 0 (PN "10uF"))
+    )
+    (component "simple_resistor:3.5000x7.2000_mm"
+      (place R44_source_component_196 18000 -18000 front 0 (PN "330"))
+      (place R63_source_component_250 41000 -18000 front 0 (PN "330"))
+    )
+    (component "simple_chip:2.9000x2.9500_mm"
+      (place Q2_source_component_197 19000 -24000 front 0)
+      (place Q3_source_component_251 42000 -24000 front 0)
+    )
+    (component "simple_chip:3.4790x3.4790_mm"
+      (place U26_source_component_258 -33000 -18000 front 0)
+      (place U27_source_component_271 -12000 -18000 front 0)
+    )
+    (component "simple_resistor:4.3500x1.8000_mm"
+      (place R69_source_component_264 -37000 -13750 front 0 (PN "0.03"))
+      (place R73_source_component_277 -22300 -15100 front 0 (PN "0.03"))
+    )
+    (component "simple_chip:2.7500x1.7000_mm"
+      (place U28_source_component_266 -39000 -16000 front 0)
+      (place U29_source_component_279 -18000 -16000 front 0)
+    )
+    (component "simple_chip:10.0000x10.0000_mm"
+      (place U4_source_component_281 1000 -10000 front 0)
+    )
+    (component "simple_led:2.5000x0.9000_mm"
+      (place D6_source_component_293 42000 31400 front 0)
+      (place D7_source_component_295 42000 29000 front 0)
+      (place D8_source_component_297 -10000 37000 front 0)
+      (place D9_source_component_299 -43500 -30000 front 0)
+      (place D10_source_component_301 -22600 -34000 front 0)
+      (place D11_source_component_303 4000 -37000 front 0)
+      (place D12_source_component_305 4000 -34000 front 0)
+      (place D13_source_component_307 27000 -37000 front 0)
+      (place D14_source_component_309 27000 -34000 front 0)
+    )
+    (component "simple_chip:10.7000x10.6500_mm"
+      (place J1_source_component_0 34000 32174.999999999996 front 0)
+    )
+    (component "simple_chip:16.3400x5.8500_mm"
+      (place J3_source_component_255 -33000 -27875 front 0)
+      (place J4_source_component_268 -12000 -27875 front 0)
+    )
+    (component "simple_chip:11.9600x1.8000_mm"
+      (place J8_source_component_291 -30000 35000 front 0)
+    )
+  )
+  (library
+    (image "simple_chip:7.5000x3.0000_mm"
+      (pin RoundRect[T]Pad_2000x3000_um 1 -2750 0)
+      (pin RoundRect[T]Pad_2000x3000_um 2 2750 0)
+    )
+    (image "simple_chip:6.5000x9.6000_mm"
+      (pin RoundRect[T]Pad_1500x2500_um 1 -2279.9999999999995 -3550.000000000001)
+      (pin RoundRect[T]Pad_6500x5700_um 2 0 1949.9999999999957)
+      (pin RoundRect[T]Pad_1500x2500_um 3 2280.000000000001 -3550.000000000001)
+    )
+    (image "simple_resistor:2.5000x0.9000_mm"
+      (pin RoundRect[T]Pad_860x900_um 1 -820.0000000000002 0)
+      (pin RoundRect[T]Pad_860x900_um 2 820.0000000000002 0)
+    )
+    (image "simple_diode:4.4500x1.2500_mm"
+      (pin RoundRect[T]Pad_1150x1250_um 1 1650.0000000000005 0)
+      (pin RoundRect[T]Pad_1150x1250_um 2 -1650.0000000000005 0)
+    )
+    (image "simple_diode:6.6000x2.5000_mm"
+      (pin RoundRect[T]Pad_2100x2500_um 1 2250 0)
+      (pin RoundRect[T]Pad_2100x2500_um 2 -2250 0)
+    )
+    (image "simple_capacitor:8.2000x1.7000_mm"
+      (pin RoundRect[T]Pad_3500x1700_um 1 -2350.0000000000014 0)
+      (pin RoundRect[T]Pad_3500x1700_um 2 2350.0000000000014 0)
+    )
+    (image "simple_chip:3.4440x2.7500_mm"
+      (pin RoundRect[T]Pad_622x250_um 1 -1410.9999999999995 1250)
+      (pin RoundRect[T]Pad_622x250_um 2 -1410.9999999999995 750)
+      (pin RoundRect[T]Pad_622x250_um 3 -1410.9999999999995 250)
+      (pin RoundRect[T]Pad_622x250_um 4 -1410.9999999999995 -250)
+      (pin RoundRect[T]Pad_622x250_um 5 -1410.9999999999995 -750)
+      (pin RoundRect[T]Pad_622x250_um 6 -1410.9999999999995 -1250)
+      (pin RoundRect[T]Pad_622x250_um 7 1410.9999999999995 -1250)
+      (pin RoundRect[T]Pad_622x250_um 8 1410.9999999999995 -750)
+      (pin RoundRect[T]Pad_622x250_um 9 1410.9999999999995 -250)
+      (pin RoundRect[T]Pad_622x250_um 10 1410.9999999999995 250)
+      (pin RoundRect[T]Pad_622x250_um 11 1410.9999999999995 750)
+      (pin RoundRect[T]Pad_622x250_um 12 1410.9999999999995 1250)
+      (pin RoundRect[T]Pad_1300x2500_um 13 0 0)
+    )
+    (image "simple_inductor:8.2500x3.5000_mm"
+      (pin RoundRect[T]Pad_2350x3500_um 1 -2950 0)
+      (pin RoundRect[T]Pad_2350x3500_um 2 2950 0)
+    )
+    (image "simple_capacitor:1.5500x0.5500_mm"
+      (pin RoundRect[T]Pad_550x550_um 1 -500 0)
+      (pin RoundRect[T]Pad_550x550_um 2 500 0)
+    )
+    (image "simple_resistor:1.5500x0.5500_mm"
+      (pin RoundRect[T]Pad_550x550_um 1 -500 0)
+      (pin RoundRect[T]Pad_550x550_um 2 500 0)
+    )
+    (image "simple_capacitor:2.7500x4.4400_mm"
+      (pin RoundRect[T]Pad_2750x1400_um 1 0 -1519.9999999999995)
+      (pin RoundRect[T]Pad_2750x1400_um 2 0 1519.9999999999995)
+    )
+    (image "simple_capacitor:2.5000x0.9000_mm"
+      (pin RoundRect[T]Pad_860x900_um 1 -820.0000000000002 0)
+      (pin RoundRect[T]Pad_860x900_um 2 820.0000000000002 0)
+    )
+    (image "simple_capacitor:1.3200x3.0500_mm"
+      (pin RoundRect[T]Pad_1320x1050_um 1 0 -1000)
+      (pin RoundRect[T]Pad_1320x1050_um 2 0 1000)
+    )
+    (image "simple_chip:3.7000x2.5000_mm"
+      (pin RoundRect[T]Pad_1100x600_um 1 1300.0000000000007 -949.9999999999993)
+      (pin RoundRect[T]Pad_1100x600_um 2 1300.0000000000007 0)
+      (pin RoundRect[T]Pad_1100x600_um 3 1300.0000000000007 949.9999999999993)
+      (pin RoundRect[T]Pad_1100x600_um 4 -1300.0000000000007 949.9999999999993)
+      (pin RoundRect[T]Pad_1100x600_um 5 -1300.0000000000007 -949.9999999999993)
+    )
+    (image "simple_inductor:3.6900x2.7000_mm"
+      (pin RoundRect[T]Pad_1250x2700_um 1 -1219.9999999999998 0)
+      (pin RoundRect[T]Pad_1250x2700_um 2 1219.9999999999998 0)
+    )
+    (image "simple_capacitor:3.0500x1.3200_mm"
+      (pin RoundRect[T]Pad_1050x1320_um 1 -1000 0)
+      (pin RoundRect[T]Pad_1050x1320_um 2 1000 0)
+    )
+    (image "simple_chip:7.8500x7.8500_mm"
+      (pin RoundRect[T]Pad_200x850_um 1 -2600 -3500)
+      (pin RoundRect[T]Pad_200x850_um 2 -2200 -3500)
+      (pin RoundRect[T]Pad_200x850_um 3 -1799.9999999999998 -3500)
+      (pin RoundRect[T]Pad_200x850_um 4 -1400 -3500)
+      (pin RoundRect[T]Pad_200x850_um 5 -1000 -3500)
+      (pin RoundRect[T]Pad_200x850_um 6 -600.0000000000001 -3500)
+      (pin RoundRect[T]Pad_200x850_um 7 -199.99999999999994 -3500)
+      (pin RoundRect[T]Pad_200x850_um 8 199.99999999999994 -3500)
+      (pin RoundRect[T]Pad_200x850_um 9 600 -3500)
+      (pin RoundRect[T]Pad_200x850_um 10 1000 -3500)
+      (pin RoundRect[T]Pad_200x850_um 11 1400 -3500)
+      (pin RoundRect[T]Pad_200x850_um 12 1800 -3500)
+      (pin RoundRect[T]Pad_200x850_um 13 2200 -3500)
+      (pin RoundRect[T]Pad_200x850_um 14 2600 -3500)
+      (pin RoundRect[T]Pad_850x200_um 15 3500 -2600)
+      (pin RoundRect[T]Pad_850x200_um 16 3500 -2200)
+      (pin RoundRect[T]Pad_850x200_um 17 3500 -1799.9999999999998)
+      (pin RoundRect[T]Pad_850x200_um 18 3500 -1400)
+      (pin RoundRect[T]Pad_850x200_um 19 3500 -1000)
+      (pin RoundRect[T]Pad_850x200_um 20 3500 -599.9999999999997)
+      (pin RoundRect[T]Pad_850x200_um 21 3500 -200.00000000000017)
+      (pin RoundRect[T]Pad_850x200_um 22 3500 200.00000000000017)
+      (pin RoundRect[T]Pad_850x200_um 23 3500 599.9999999999997)
+      (pin RoundRect[T]Pad_850x200_um 24 3500 1000)
+      (pin RoundRect[T]Pad_850x200_um 25 3500 1400.0000000000005)
+      (pin RoundRect[T]Pad_850x200_um 26 3500 1799.9999999999998)
+      (pin RoundRect[T]Pad_850x200_um 27 3500 2200)
+      (pin RoundRect[T]Pad_850x200_um 28 3500 2599.9999999999995)
+      (pin RoundRect[T]Pad_200x850_um 29 2600 3500)
+      (pin RoundRect[T]Pad_200x850_um 30 2200 3500)
+      (pin RoundRect[T]Pad_200x850_um 31 1800 3500)
+      (pin RoundRect[T]Pad_200x850_um 32 1400 3500)
+      (pin RoundRect[T]Pad_200x850_um 33 1000 3500)
+      (pin RoundRect[T]Pad_200x850_um 34 600 3500)
+      (pin RoundRect[T]Pad_200x850_um 35 199.99999999999994 3500)
+      (pin RoundRect[T]Pad_200x850_um 36 -199.99999999999994 3500)
+      (pin RoundRect[T]Pad_200x850_um 37 -600.0000000000001 3500)
+      (pin RoundRect[T]Pad_200x850_um 38 -1000 3500)
+      (pin RoundRect[T]Pad_200x850_um 39 -1400 3500)
+      (pin RoundRect[T]Pad_200x850_um 40 -1799.9999999999998 3500)
+      (pin RoundRect[T]Pad_200x850_um 41 -2200 3500)
+      (pin RoundRect[T]Pad_200x850_um 42 -2600 3500)
+      (pin RoundRect[T]Pad_850x200_um 43 -3500 2599.9999999999995)
+      (pin RoundRect[T]Pad_850x200_um 44 -3500 2200)
+      (pin RoundRect[T]Pad_850x200_um 45 -3500 1799.9999999999998)
+      (pin RoundRect[T]Pad_850x200_um 46 -3500 1400.0000000000005)
+      (pin RoundRect[T]Pad_850x200_um 47 -3500 1000)
+      (pin RoundRect[T]Pad_850x200_um 48 -3500 599.9999999999997)
+      (pin RoundRect[T]Pad_850x200_um 49 -3500 200.00000000000017)
+      (pin RoundRect[T]Pad_850x200_um 50 -3500 -200.00000000000017)
+      (pin RoundRect[T]Pad_850x200_um 51 -3500 -599.9999999999997)
+      (pin RoundRect[T]Pad_850x200_um 52 -3500 -1000)
+      (pin RoundRect[T]Pad_850x200_um 53 -3500 -1400)
+      (pin RoundRect[T]Pad_850x200_um 54 -3500 -1799.9999999999998)
+      (pin RoundRect[T]Pad_850x200_um 55 -3500 -2200)
+      (pin RoundRect[T]Pad_850x200_um 56 -3500 -2600)
+      (pin RoundRect[T]Pad_4600x4600_um 57 0 0)
+    )
+    (image "simple_capacitor:0.5500x1.5500_mm"
+      (pin RoundRect[T]Pad_550x550_um 1 0 -500.0000000000001)
+      (pin RoundRect[T]Pad_550x550_um 2 0 500)
+    )
+    (image "simple_chip:3.5500x2.8500_mm"
+      (pin RoundRect[T]Pad_1350x1150_um 1 -1099.9999999999995 -850)
+      (pin RoundRect[T]Pad_1350x1150_um 2 1099.9999999999995 -850)
+      (pin RoundRect[T]Pad_1350x1150_um 3 1099.9999999999995 850.0000000000001)
+      (pin RoundRect[T]Pad_1350x1150_um 4 -1099.9999999999995 850.0000000000001)
+    )
+    (image "simple_chip:3.8000x2.5000_mm"
+      (pin RoundRect[T]Pad_1100x600_um 1 1349.9999999999995 -950.0000000000002)
+      (pin RoundRect[T]Pad_1100x600_um 2 1349.9999999999995 0)
+      (pin RoundRect[T]Pad_1100x600_um 3 1349.9999999999995 950.0000000000002)
+      (pin RoundRect[T]Pad_1100x600_um 4 -1349.9999999999995 950.0000000000002)
+      (pin RoundRect[T]Pad_1100x600_um 5 -1349.9999999999995 0)
+      (pin RoundRect[T]Pad_1100x600_um 6 -1349.9999999999995 -950.0000000000002)
+    )
+    (image "simple_chip:5.5990x5.5990_mm"
+      (pin RoundRect[T]Pad_280x785_um 1 1750 2407)
+      (pin RoundRect[T]Pad_280x785_um 2 1250 2407)
+      (pin RoundRect[T]Pad_280x785_um 3 750 2407)
+      (pin RoundRect[T]Pad_280x785_um 4 250 2407)
+      (pin RoundRect[T]Pad_280x785_um 5 -250 2407)
+      (pin RoundRect[T]Pad_280x785_um 6 -750 2407)
+      (pin RoundRect[T]Pad_280x785_um 7 -1250 2407)
+      (pin RoundRect[T]Pad_280x785_um 8 -1750 2407)
+      (pin RoundRect[T]Pad_785x280_um 9 -2407 1750)
+      (pin RoundRect[T]Pad_785x280_um 10 -2407 1250)
+      (pin RoundRect[T]Pad_785x280_um 11 -2407 750)
+      (pin RoundRect[T]Pad_785x280_um 12 -2407 250)
+      (pin RoundRect[T]Pad_785x280_um 13 -2407 -250)
+      (pin RoundRect[T]Pad_785x280_um 14 -2407 -750)
+      (pin RoundRect[T]Pad_785x280_um 15 -2407 -1250)
+      (pin RoundRect[T]Pad_785x280_um 16 -2407 -1750)
+      (pin RoundRect[T]Pad_280x785_um 17 -1750 -2407)
+      (pin RoundRect[T]Pad_280x785_um 18 -1250 -2407)
+      (pin RoundRect[T]Pad_280x785_um 19 -750 -2407)
+      (pin RoundRect[T]Pad_280x785_um 20 -250 -2407)
+      (pin RoundRect[T]Pad_280x785_um 21 250 -2407)
+      (pin RoundRect[T]Pad_280x785_um 22 750 -2407)
+      (pin RoundRect[T]Pad_280x785_um 23 1250 -2407)
+      (pin RoundRect[T]Pad_280x785_um 24 1750 -2407)
+      (pin RoundRect[T]Pad_785x280_um 25 2407 -1750)
+      (pin RoundRect[T]Pad_785x280_um 26 2407 -1250)
+      (pin RoundRect[T]Pad_785x280_um 27 2407 -750)
+      (pin RoundRect[T]Pad_785x280_um 28 2407 -250)
+      (pin RoundRect[T]Pad_785x280_um 29 2407 250)
+      (pin RoundRect[T]Pad_785x280_um 30 2407 750)
+      (pin RoundRect[T]Pad_785x280_um 31 2407 1250)
+      (pin RoundRect[T]Pad_785x280_um 32 2407 1750)
+      (pin RoundRect[T]Pad_3000x3000_um 33 0 0)
+    )
+    (image "simple_chip:28.0500x32.1000_mm"
+      (pin RoundRect[T]Pad_2300x1250_um 1 12875 -6075.000000000001)
+      (pin RoundRect[T]Pad_2300x1250_um 2 12875 -3575.000000000001)
+      (pin RoundRect[T]Pad_2300x1250_um 3 12875 -1075.0000000000011)
+      (pin RoundRect[T]Pad_2300x1250_um 4 12875 1424.9999999999998)
+      (pin RoundRect[T]Pad_2300x1250_um 5 12875 3925)
+      (pin RoundRect[T]Pad_2300x1250_um 6 12875 6425)
+      (pin RoundRect[T]Pad_2300x1250_um 7 12875 8849.999999999998)
+      (pin RoundRect[T]Pad_2300x1250_um 8 12875 10550)
+      (pin RoundRect[T]Pad_2300x1250_um 9 12875 -8575)
+      (pin RoundRect[T]Pad_1250x2300_um 10 1125 14450)
+      (pin RoundRect[T]Pad_1250x2300_um 11 -7825.000000000003 14450)
+      (pin RoundRect[T]Pad_1250x2300_um 12 -10424.999999999996 14450)
+      (pin RoundRect[T]Pad_2300x2700_um 13 5774.999999999998 14700)
+      (pin RoundRect[T]Pad_2300x2700_um 14 -12875 14700)
+      (pin RoundRect[T]Pad_2300x2700_um 15 -12875 -14700)
+      (pin RoundRect[T]Pad_2300x2700_um 16 5774.999999999998 -14700)
+    )
+    (image "simple_chip:9.6400x7.7100_mm"
+      (pin RoundRect[T]Pad_300x800_um 5 3000 -3264.9999999999936)
+      (pin RoundRect[T]Pad_300x800_um 6 2500 -3264.9999999999936)
+      (pin RoundRect[T]Pad_300x800_um 7 2000 -3264.9999999999936)
+      (pin RoundRect[T]Pad_300x800_um 8 1500 -3264.9999999999936)
+      (pin RoundRect[T]Pad_300x800_um 9 1000 -3264.9999999999936)
+      (pin RoundRect[T]Pad_300x800_um 10 500 -3264.9999999999936)
+      (pin RoundRect[T]Pad_300x800_um 11 -500 -3264.9999999999936)
+      (pin RoundRect[T]Pad_300x800_um 12 -1000 -3264.9999999999936)
+      (pin RoundRect[T]Pad_300x800_um 13 -1500 -3264.9999999999936)
+      (pin RoundRect[T]Pad_300x800_um 14 -2000 -3264.9999999999936)
+      (pin RoundRect[T]Pad_300x800_um 15 -2500 -3264.9999999999936)
+      (pin RoundRect[T]Pad_300x800_um 16 -3000 -3264.9999999999936)
+      (pin RoundRect[T]Pad_1000x700_um 17 3100 -1914.999999999999)
+      (pin RoundRect[T]Pad_300x700_um 18 2250 -1914.999999999999)
+      (pin RoundRect[T]Pad_300x700_um 19 1750 -1914.999999999999)
+      (pin RoundRect[T]Pad_300x700_um 20 1250 -1914.999999999999)
+      (pin RoundRect[T]Pad_300x700_um 21 750 -1914.999999999999)
+      (pin RoundRect[T]Pad_300x700_um 22 250 -1914.999999999999)
+      (pin RoundRect[T]Pad_300x700_um 23 -250 -1914.999999999999)
+      (pin RoundRect[T]Pad_300x700_um 24 -750 -1914.999999999999)
+      (pin RoundRect[T]Pad_300x700_um 25 -1250 -1914.999999999999)
+      (pin RoundRect[T]Pad_300x700_um 26 -1750 -1914.999999999999)
+      (pin RoundRect[T]Pad_300x700_um 27 -2250 -1914.999999999999)
+      (pin RoundRect[T]Pad_1000x700_um 28 -3099.9999999999995 -1914.999999999999)
+      (pin Oval[A]Pad_600x1600_um 1 -4320 -2804.9999999999995)
+      (pin Oval[A]Pad_600x1600_um 2 4320 -2804.9999999999995)
+      (pin Oval[A]Pad_600x2100_um 3 4320 2554.9999999999995)
+      (pin Oval[A]Pad_600x2100_um 4 -4320 2554.9999999999995)
+      (pin Oval[A]Pad_600x1600_um 1 4320 2804.9999999999995)
+      (pin Oval[A]Pad_600x1600_um 2 -4320 2804.9999999999995)
+      (pin Oval[A]Pad_600x2100_um 3 -4320 -2554.9999999999995)
+      (pin Oval[A]Pad_600x2100_um 4 4320 -2554.9999999999995)
+    )
+    (image "simple_chip:2.2000x1.3990_mm"
+      (pin RoundRect[T]Pad_200x565_um 1 -1000 -417.0000000000016)
+      (pin RoundRect[T]Pad_200x565_um 2 -500 -417.0000000000016)
+      (pin RoundRect[T]Pad_400x565_um 3 0 -417.0000000000016)
+      (pin RoundRect[T]Pad_200x565_um 4 500 -417.0000000000016)
+      (pin RoundRect[T]Pad_200x565_um 5 1000 -417.0000000000016)
+      (pin RoundRect[T]Pad_200x565_um 6 1000 417.0000000000016)
+      (pin RoundRect[T]Pad_200x565_um 7 500 417.0000000000016)
+      (pin RoundRect[T]Pad_400x565_um 8 0 417.0000000000016)
+      (pin RoundRect[T]Pad_200x565_um 9 -500 417.0000000000016)
+      (pin RoundRect[T]Pad_200x565_um 10 -1000 417.0000000000016)
+    )
+    (image "simple_chip:3.8000x3.8000_mm"
+      (pin RoundRect[T]Pad_200x800_um 1 800.0000000000007 1500)
+      (pin RoundRect[T]Pad_200x800_um 2 400.00000000000034 1500)
+      (pin RoundRect[T]Pad_200x800_um 3 0 1500)
+      (pin RoundRect[T]Pad_200x800_um 4 -400.00000000000034 1500)
+      (pin RoundRect[T]Pad_200x800_um 5 -800.0000000000007 1500)
+      (pin RoundRect[T]Pad_800x200_um 6 -1500 800.0000000000007)
+      (pin RoundRect[T]Pad_800x200_um 7 -1500 399.9999999999986)
+      (pin RoundRect[T]Pad_800x200_um 8 -1500 0)
+      (pin RoundRect[T]Pad_800x200_um 9 -1500 -399.9999999999986)
+      (pin RoundRect[T]Pad_800x200_um 10 -1500 -800.0000000000007)
+      (pin RoundRect[T]Pad_200x800_um 11 -800.0000000000007 -1500)
+      (pin RoundRect[T]Pad_200x800_um 12 -400.00000000000034 -1500)
+      (pin RoundRect[T]Pad_200x800_um 13 0 -1500)
+      (pin RoundRect[T]Pad_200x800_um 14 400.00000000000034 -1500)
+      (pin RoundRect[T]Pad_200x800_um 15 800.0000000000007 -1500)
+      (pin RoundRect[T]Pad_800x200_um 16 1500 -800.0000000000007)
+      (pin RoundRect[T]Pad_800x200_um 17 1500 -399.9999999999986)
+      (pin RoundRect[T]Pad_800x200_um 18 1500 0)
+      (pin RoundRect[T]Pad_800x200_um 19 1500 399.9999999999986)
+      (pin RoundRect[T]Pad_800x200_um 20 1500 800.0000000000007)
+      (pin RoundRect[T]Pad_1700x1700_um 21 0 0)
+    )
+    (image "simple_chip:4.9050x2.9050_mm"
+      (pin RoundRect[T]Pad_200x440_um 1 -1799.9999999999998 -1230.0000000000005)
+      (pin RoundRect[T]Pad_200x505_um 2 -1400.0000000000005 -1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 3 -1000 -1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 4 -600.0000000000001 -1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 5 -200.00000000000017 -1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 6 200.00000000000017 -1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 7 600.0000000000001 -1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 8 1000 -1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 9 1400 -1199.9999999999993)
+      (pin RoundRect[T]Pad_200x440_um 10 1800 -1230.0000000000005)
+      (pin RoundRect[T]Pad_440x200_um 11 2230 -800.0000000000007)
+      (pin RoundRect[T]Pad_505x200_um 12 2200 -399.9999999999986)
+      (pin RoundRect[T]Pad_505x200_um 13 2200 0)
+      (pin RoundRect[T]Pad_505x200_um 14 2200 399.9999999999986)
+      (pin RoundRect[T]Pad_440x200_um 15 2230 800.0000000000007)
+      (pin RoundRect[T]Pad_200x440_um 16 1800 1230.0000000000005)
+      (pin RoundRect[T]Pad_200x505_um 17 1400 1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 18 1000 1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 19 600.0000000000001 1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 20 200.00000000000017 1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 21 -200.00000000000017 1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 22 -600.0000000000001 1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 23 -1000 1199.9999999999993)
+      (pin RoundRect[T]Pad_200x505_um 24 -1400.0000000000005 1199.9999999999993)
+      (pin RoundRect[T]Pad_200x440_um 25 -1799.9999999999998 1230.0000000000005)
+      (pin RoundRect[T]Pad_440x200_um 26 -2230.0000000000005 800.0000000000007)
+      (pin RoundRect[T]Pad_505x200_um 27 -2200 399.9999999999986)
+      (pin RoundRect[T]Pad_505x200_um 28 -2200 0)
+      (pin RoundRect[T]Pad_505x200_um 29 -2200 -399.9999999999986)
+      (pin RoundRect[T]Pad_440x200_um 30 -2230.0000000000005 -800.0000000000007)
+      (pin RoundRect[T]Pad_3200x1200_um 31 0 0)
+    )
+    (image "simple_chip:4.9790x2.9790_mm"
+      (pin RoundRect[T]Pad_665x280_um 1 2157 250)
+      (pin RoundRect[T]Pad_280x665_um 2 1750 1157)
+      (pin RoundRect[T]Pad_280x665_um 3 1250 1157)
+      (pin RoundRect[T]Pad_280x665_um 4 750 1157)
+      (pin RoundRect[T]Pad_280x665_um 5 250 1157)
+      (pin RoundRect[T]Pad_280x665_um 6 -250 1157)
+      (pin RoundRect[T]Pad_280x665_um 7 -750 1157)
+      (pin RoundRect[T]Pad_280x665_um 8 -1250 1157)
+      (pin RoundRect[T]Pad_280x665_um 9 -1750 1157)
+      (pin RoundRect[T]Pad_665x280_um 10 -2157 250)
+      (pin RoundRect[T]Pad_665x280_um 11 -2157 -250)
+      (pin RoundRect[T]Pad_280x665_um 12 -1750 -1157)
+      (pin RoundRect[T]Pad_280x665_um 13 -1250 -1157)
+      (pin RoundRect[T]Pad_280x665_um 14 -750 -1157)
+      (pin RoundRect[T]Pad_280x665_um 15 -250 -1157)
+      (pin RoundRect[T]Pad_280x665_um 16 250 -1157)
+      (pin RoundRect[T]Pad_280x665_um 17 750 -1157)
+      (pin RoundRect[T]Pad_280x665_um 18 1250 -1157)
+      (pin RoundRect[T]Pad_280x665_um 19 1750 -1157)
+      (pin RoundRect[T]Pad_665x280_um 20 2157 -250)
+      (pin RoundRect[T]Pad_3000x1000_um 21 0 0)
+    )
+    (image "simple_chip:5.4000x3.4000_mm"
+      (pin RoundRect[T]Pad_600x250_um 1 -2400.0000000000005 750)
+      (pin RoundRect[T]Pad_600x250_um 2 -2400.0000000000005 250)
+      (pin RoundRect[T]Pad_600x250_um 3 -2400.0000000000005 -250)
+      (pin RoundRect[T]Pad_600x250_um 4 -2400.0000000000005 -750)
+      (pin RoundRect[T]Pad_250x650_um 5 -2039.999999999999 -1375)
+      (pin RoundRect[T]Pad_250x600_um 6 -1539.999999999999 -1400)
+      (pin RoundRect[T]Pad_250x3400_um 7 -1039.999999999999 0)
+      (pin RoundRect[T]Pad_250x3400_um 8 -539.9999999999991 0)
+      (pin RoundRect[T]Pad_330x3400_um 9 0 0)
+      (pin RoundRect[T]Pad_250x3400_um 10 539.9999999999991 0)
+      (pin RoundRect[T]Pad_250x3400_um 11 1039.999999999999 0)
+      (pin RoundRect[T]Pad_250x600_um 12 1539.999999999999 -1400)
+      (pin RoundRect[T]Pad_250x650_um 13 2039.999999999999 -1375)
+      (pin RoundRect[T]Pad_600x250_um 14 2399.9999999999986 -750)
+      (pin RoundRect[T]Pad_600x250_um 15 2399.9999999999986 -250)
+      (pin RoundRect[T]Pad_600x250_um 16 2399.9999999999986 250)
+      (pin RoundRect[T]Pad_600x250_um 17 2399.9999999999986 750)
+      (pin RoundRect[T]Pad_250x650_um 18 2039.999999999999 1375)
+      (pin RoundRect[T]Pad_250x600_um 19 1539.999999999999 1400.0000000000005)
+      (pin RoundRect[T]Pad_250x600_um 20 -1539.999999999999 1400.0000000000005)
+      (pin RoundRect[T]Pad_250x650_um 21 -2039.999999999999 1375)
+    )
+    (image "simple_resistor:1.8000x4.3500_mm"
+      (pin RoundRect[T]Pad_1800x1350_um 1 0 -1500)
+      (pin RoundRect[T]Pad_1800x1350_um 2 0 1500)
+    )
+    (image "simple_chip:2.4300x2.4000_mm"
+      (pin RoundRect[T]Pad_600x600_um 1 -914.9999999999991 900.0000000000003)
+      (pin RoundRect[T]Pad_600x250_um 2 -905.0000000000011 224.99999999999966)
+      (pin RoundRect[T]Pad_600x250_um 3 -905.0000000000011 -224.99999999999966)
+      (pin RoundRect[T]Pad_600x600_um 4 -905.0000000000011 -900.0000000000003)
+      (pin RoundRect[T]Pad_300x2400_um 5 -234.99999999999943 0)
+      (pin RoundRect[T]Pad_300x2400_um 6 265.00000000000057 0)
+      (pin RoundRect[T]Pad_600x600_um 7 914.9999999999991 -900.0000000000003)
+      (pin RoundRect[T]Pad_600x250_um 8 905.0000000000011 -224.99999999999966)
+      (pin RoundRect[T]Pad_600x250_um 9 905.0000000000011 224.99999999999966)
+      (pin RoundRect[T]Pad_600x600_um 10 914.9999999999991 900.0000000000003)
+    )
+    (image "simple_capacitor:4.4400x2.7500_mm"
+      (pin RoundRect[T]Pad_1400x2750_um 1 -1520.0000000000014 0)
+      (pin RoundRect[T]Pad_1400x2750_um 2 1519.9999999999995 0)
+    )
+    (image "simple_resistor:3.5000x7.2000_mm"
+      (pin RoundRect[T]Pad_3500x1500_um 1 0 -2850.0000000000014)
+      (pin RoundRect[T]Pad_3500x1500_um 2 0 2849.9999999999995)
+    )
+    (image "simple_chip:2.9000x2.9500_mm"
+      (pin RoundRect[T]Pad_1000x950_um 1 -949.9999999999993 -1000)
+      (pin RoundRect[T]Pad_1000x950_um 2 949.9999999999993 -1000)
+      (pin RoundRect[T]Pad_1000x950_um 3 0 1000)
+    )
+    (image "simple_chip:3.4790x3.4790_mm"
+      (pin RoundRect[T]Pad_280x665_um 1 -750 -1407)
+      (pin RoundRect[T]Pad_280x665_um 2 -250 -1407)
+      (pin RoundRect[T]Pad_280x665_um 3 250 -1407)
+      (pin RoundRect[T]Pad_280x665_um 4 750 -1407)
+      (pin RoundRect[T]Pad_665x280_um 5 1407 -750)
+      (pin RoundRect[T]Pad_665x280_um 6 1407 -250)
+      (pin RoundRect[T]Pad_665x280_um 7 1407 250)
+      (pin RoundRect[T]Pad_665x280_um 8 1407 750)
+      (pin RoundRect[T]Pad_280x665_um 9 750 1407)
+      (pin RoundRect[T]Pad_280x665_um 10 250 1407)
+      (pin RoundRect[T]Pad_280x665_um 11 -250 1407)
+      (pin RoundRect[T]Pad_280x665_um 12 -750 1407)
+      (pin RoundRect[T]Pad_665x280_um 13 -1406.9999999999964 750)
+      (pin RoundRect[T]Pad_665x280_um 14 -1406.9999999999964 250)
+      (pin RoundRect[T]Pad_665x280_um 15 -1406.9999999999964 -250)
+      (pin RoundRect[T]Pad_665x280_um 16 -1406.9999999999964 -750)
+      (pin RoundRect[T]Pad_1600x1600_um 17 0 0)
+    )
+    (image "simple_resistor:4.3500x1.8000_mm"
+      (pin RoundRect[T]Pad_1350x1800_um 1 -1500 0)
+      (pin RoundRect[T]Pad_1350x1800_um 2 1500 0)
+    )
+    (image "simple_chip:2.7500x1.7000_mm"
+      (pin RoundRect[T]Pad_850x400_um 1 -950.0000000000028 650.0000000000003)
+      (pin RoundRect[T]Pad_850x400_um 2 -950.0000000000028 0)
+      (pin RoundRect[T]Pad_850x400_um 3 -950.0000000000028 -649.9999999999986)
+      (pin RoundRect[T]Pad_850x400_um 4 950.0000000000028 -649.9999999999986)
+      (pin RoundRect[T]Pad_850x400_um 5 950.0000000000028 0)
+      (pin RoundRect[T]Pad_850x400_um 6 950.0000000000028 650.0000000000003)
+    )
+    (image "simple_chip:10.0000x10.0000_mm"
+      (pin RoundRect[T]Pad_270x1500_um 1 -2750 -4250)
+      (pin RoundRect[T]Pad_270x1500_um 2 -2250 -4250)
+      (pin RoundRect[T]Pad_270x1500_um 3 -1750 -4250)
+      (pin RoundRect[T]Pad_270x1500_um 4 -1250 -4250)
+      (pin RoundRect[T]Pad_270x1500_um 5 -750 -4250)
+      (pin RoundRect[T]Pad_270x1500_um 6 -250 -4250)
+      (pin RoundRect[T]Pad_270x1500_um 7 250 -4250)
+      (pin RoundRect[T]Pad_270x1500_um 8 750 -4250)
+      (pin RoundRect[T]Pad_270x1500_um 9 1250 -4250)
+      (pin RoundRect[T]Pad_270x1500_um 10 1750 -4250)
+      (pin RoundRect[T]Pad_270x1500_um 11 2250 -4250)
+      (pin RoundRect[T]Pad_270x1500_um 12 2750 -4250)
+      (pin RoundRect[T]Pad_1500x270_um 13 4250 -2750)
+      (pin RoundRect[T]Pad_1500x270_um 14 4250 -2250)
+      (pin RoundRect[T]Pad_1500x270_um 15 4250 -1750)
+      (pin RoundRect[T]Pad_1500x270_um 16 4250 -1250)
+      (pin RoundRect[T]Pad_1500x270_um 17 4250 -750)
+      (pin RoundRect[T]Pad_1500x270_um 18 4250 -250)
+      (pin RoundRect[T]Pad_1500x270_um 19 4250 250)
+      (pin RoundRect[T]Pad_1500x270_um 20 4250 750)
+      (pin RoundRect[T]Pad_1500x270_um 21 4250 1250)
+      (pin RoundRect[T]Pad_1500x270_um 22 4250 1750)
+      (pin RoundRect[T]Pad_1500x270_um 23 4250 2250)
+      (pin RoundRect[T]Pad_1500x270_um 24 4250 2750)
+      (pin RoundRect[T]Pad_270x1500_um 25 2750 4250)
+      (pin RoundRect[T]Pad_270x1500_um 26 2250 4250)
+      (pin RoundRect[T]Pad_270x1500_um 27 1750 4250)
+      (pin RoundRect[T]Pad_270x1500_um 28 1250 4250)
+      (pin RoundRect[T]Pad_270x1500_um 29 750 4250)
+      (pin RoundRect[T]Pad_270x1500_um 30 250 4250)
+      (pin RoundRect[T]Pad_270x1500_um 31 -250 4250)
+      (pin RoundRect[T]Pad_270x1500_um 32 -750 4250)
+      (pin RoundRect[T]Pad_270x1500_um 33 -1250 4250)
+      (pin RoundRect[T]Pad_270x1500_um 34 -1750 4250)
+      (pin RoundRect[T]Pad_270x1500_um 35 -2250 4250)
+      (pin RoundRect[T]Pad_270x1500_um 36 -2750 4250)
+      (pin RoundRect[T]Pad_1500x270_um 37 -4250 2750)
+      (pin RoundRect[T]Pad_1500x270_um 38 -4250 2250)
+      (pin RoundRect[T]Pad_1500x270_um 39 -4250 1750)
+      (pin RoundRect[T]Pad_1500x270_um 40 -4250 1250)
+      (pin RoundRect[T]Pad_1500x270_um 41 -4250 750)
+      (pin RoundRect[T]Pad_1500x270_um 42 -4250 250)
+      (pin RoundRect[T]Pad_1500x270_um 43 -4250 -250)
+      (pin RoundRect[T]Pad_1500x270_um 44 -4250 -750)
+      (pin RoundRect[T]Pad_1500x270_um 45 -4250 -1250)
+      (pin RoundRect[T]Pad_1500x270_um 46 -4250 -1750)
+      (pin RoundRect[T]Pad_1500x270_um 47 -4250 -2250)
+      (pin RoundRect[T]Pad_1500x270_um 48 -4250 -2750)
+    )
+    (image "simple_led:2.5000x0.9000_mm"
+      (pin RoundRect[T]Pad_860x900_um 1 820.0000000000002 0)
+      (pin RoundRect[T]Pad_860x900_um 2 -820.0000000000002 0)
+    )
+    (image "simple_chip:10.7000x10.6500_mm"
+      (pin Oval[A]Pad_1000x2500_um 1 4500 2525.0000000000055)
+      (pin Oval[A]Pad_1000x2500_um 2 -4500 2525.0000000000055)
+      (pin Oval[A]Pad_3000x1000_um 3 0 -4474.999999999998)
+      (pin Oval[A]Pad_2300x1000_um 4 0 1525.0000000000057)
+    )
+    (image "simple_chip:16.3400x5.8500_mm"
+      (pin Round[A]Pad_700_1300_um 1 -3500 774.9999999999986)
+      (pin Round[A]Pad_700_1300_um 2 -1000 774.9999999999986)
+      (pin Round[A]Pad_700_1300_um 3 1000 774.9999999999986)
+      (pin Round[A]Pad_700_1300_um 4 3500 774.9999999999986)
+      (pin Round[A]Pad_700_1300_um 5 4000 2274.9999999999986)
+      (pin Round[A]Pad_700_1300_um 6 2000 2274.9999999999986)
+      (pin Round[A]Pad_700_1300_um 7 0 2274.9999999999986)
+      (pin Round[A]Pad_700_1300_um 8 -2000 2274.9999999999986)
+      (pin Round[A]Pad_700_1300_um 9 -4000 2274.9999999999986)
+      (pin Round[A]Pad_2300_3200_um 10 6570 -1324.9999999999993)
+      (pin Round[A]Pad_2300_3200_um 11 -6570 -1324.9999999999993)
+    )
+    (image "simple_chip:11.9600x1.8000_mm"
+      (pin Round[A]Pad_1000_1800_um 1 -5079.999999999998 0)
+      (pin Round[A]Pad_1000_1800_um 2 -2539.999999999999 0)
+      (pin Round[A]Pad_1000_1800_um 3 0 0)
+      (pin Round[A]Pad_1000_1800_um 4 2539.999999999999 0)
+      (pin Round[A]Pad_1000_1800_um 5 5079.999999999998 0)
+    )
+    (padstack "Via[0-3]_600:300_um"
+      (shape (circle F.Cu 600))
+      (shape (circle In1.Cu 600))
+      (shape (circle In2.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_2000x3000_um"
+      (shape (polygon F.Cu 0 -1000 1500 1000 1500 1000 -1500 -1000 -1500 -1000 1500))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1500x2500_um"
+      (shape (polygon F.Cu 0 -750 1250 750 1250 750 -1250 -750 -1250 -750 1250))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_6500x5700_um"
+      (shape (polygon F.Cu 0 -3250 2850 3250 2850 3250 -2850 -3250 -2850 -3250 2850))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_860x900_um"
+      (shape (polygon F.Cu 0 -430 450 430 450 430 -450 -430 -450 -430 450))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1150x1250_um"
+      (shape (polygon F.Cu 0 -575 625 575 625 575 -625 -575 -625 -575 625))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_2100x2500_um"
+      (shape (polygon F.Cu 0 -1050 1250 1050 1250 1050 -1250 -1050 -1250 -1050 1250))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_3500x1700_um"
+      (shape (polygon F.Cu 0 -1750 850 1750 850 1750 -850 -1750 -850 -1750 850))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_622x250_um"
+      (shape (polygon F.Cu 0 -311 125 311 125 311 -125 -311 -125 -311 125))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1300x2500_um"
+      (shape (polygon F.Cu 0 -650 1250 650 1250 650 -1250 -650 -1250 -650 1250))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_2350x3500_um"
+      (shape (polygon F.Cu 0 -1175 1750 1175 1750 1175 -1750 -1175 -1750 -1175 1750))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_550x550_um"
+      (shape (polygon F.Cu 0 -275 275 275 275 275 -275 -275 -275 -275 275))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_2750x1400_um"
+      (shape (polygon F.Cu 0 -1375 700 1375 700 1375 -700 -1375 -700 -1375 700))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1320x1050_um"
+      (shape (polygon F.Cu 0 -660 525 660 525 660 -525 -660 -525 -660 525))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1100x600_um"
+      (shape (polygon F.Cu 0 -550 300 550 300 550 -300 -550 -300 -550 300))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1250x2700_um"
+      (shape (polygon F.Cu 0 -625 1350 625 1350 625 -1350 -625 -1350 -625 1350))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1050x1320_um"
+      (shape (polygon F.Cu 0 -525 660 525 660 525 -660 -525 -660 -525 660))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_200x850_um"
+      (shape (polygon F.Cu 0 -100 425 100 425 100 -425 -100 -425 -100 425))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_850x200_um"
+      (shape (polygon F.Cu 0 -425 100 425 100 425 -100 -425 -100 -425 100))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_4600x4600_um"
+      (shape (polygon F.Cu 0 -2300 2300 2300 2300 2300 -2300 -2300 -2300 -2300 2300))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1350x1150_um"
+      (shape (polygon F.Cu 0 -675 575 675 575 675 -575 -675 -575 -675 575))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_280x785_um"
+      (shape (polygon F.Cu 0 -140 392.5 140 392.5 140 -392.5 -140 -392.5 -140 392.5))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_785x280_um"
+      (shape (polygon F.Cu 0 -392.5 140 392.5 140 392.5 -140 -392.5 -140 -392.5 140))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_3000x3000_um"
+      (shape (polygon F.Cu 0 -1500 1500 1500 1500 1500 -1500 -1500 -1500 -1500 1500))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_2300x1250_um"
+      (shape (polygon F.Cu 0 -1150 625 1150 625 1150 -625 -1150 -625 -1150 625))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1250x2300_um"
+      (shape (polygon F.Cu 0 -625 1150 625 1150 625 -1150 -625 -1150 -625 1150))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_2300x2700_um"
+      (shape (polygon F.Cu 0 -1150 1350 1150 1350 1150 -1350 -1150 -1350 -1150 1350))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_300x800_um"
+      (shape (polygon F.Cu 0 -150 400 150 400 150 -400 -150 -400 -150 400))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1000x700_um"
+      (shape (polygon F.Cu 0 -500 350 500 350 500 -350 -500 -350 -500 350))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_300x700_um"
+      (shape (polygon F.Cu 0 -150 350 150 350 150 -350 -150 -350 -150 350))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_200x565_um"
+      (shape (polygon F.Cu 0 -100 282.5 100 282.5 100 -282.5 -100 -282.5 -100 282.5))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_400x565_um"
+      (shape (polygon F.Cu 0 -200 282.5 200 282.5 200 -282.5 -200 -282.5 -200 282.5))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_200x800_um"
+      (shape (polygon F.Cu 0 -100 400 100 400 100 -400 -100 -400 -100 400))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_800x200_um"
+      (shape (polygon F.Cu 0 -400 100 400 100 400 -100 -400 -100 -400 100))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1700x1700_um"
+      (shape (polygon F.Cu 0 -850 850 850 850 850 -850 -850 -850 -850 850))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_200x440_um"
+      (shape (polygon F.Cu 0 -100 220 100 220 100 -220 -100 -220 -100 220))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_200x505_um"
+      (shape (polygon F.Cu 0 -100 252.5 100 252.5 100 -252.5 -100 -252.5 -100 252.5))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_440x200_um"
+      (shape (polygon F.Cu 0 -220 100 220 100 220 -100 -220 -100 -220 100))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_505x200_um"
+      (shape (polygon F.Cu 0 -252.5 100 252.5 100 252.5 -100 -252.5 -100 -252.5 100))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_3200x1200_um"
+      (shape (polygon F.Cu 0 -1600 600 1600 600 1600 -600 -1600 -600 -1600 600))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_665x280_um"
+      (shape (polygon F.Cu 0 -332.5 140 332.5 140 332.5 -140 -332.5 -140 -332.5 140))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_280x665_um"
+      (shape (polygon F.Cu 0 -140 332.5 140 332.5 140 -332.5 -140 -332.5 -140 332.5))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_3000x1000_um"
+      (shape (polygon F.Cu 0 -1500 500 1500 500 1500 -500 -1500 -500 -1500 500))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_600x250_um"
+      (shape (polygon F.Cu 0 -300 125 300 125 300 -125 -300 -125 -300 125))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_250x650_um"
+      (shape (polygon F.Cu 0 -125 325 125 325 125 -325 -125 -325 -125 325))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_250x600_um"
+      (shape (polygon F.Cu 0 -125 300 125 300 125 -300 -125 -300 -125 300))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_250x3400_um"
+      (shape (polygon F.Cu 0 -125 1700 125 1700 125 -1700 -125 -1700 -125 1700))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_330x3400_um"
+      (shape (polygon F.Cu 0 -165 1700 165 1700 165 -1700 -165 -1700 -165 1700))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1800x1350_um"
+      (shape (polygon F.Cu 0 -900 675 900 675 900 -675 -900 -675 -900 675))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_600x600_um"
+      (shape (polygon F.Cu 0 -300 300 300 300 300 -300 -300 -300 -300 300))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_300x2400_um"
+      (shape (polygon F.Cu 0 -150 1200 150 1200 150 -1200 -150 -1200 -150 1200))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1400x2750_um"
+      (shape (polygon F.Cu 0 -700 1375 700 1375 700 -1375 -700 -1375 -700 1375))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_3500x1500_um"
+      (shape (polygon F.Cu 0 -1750 750 1750 750 1750 -750 -1750 -750 -1750 750))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1000x950_um"
+      (shape (polygon F.Cu 0 -500 475 500 475 500 -475 -500 -475 -500 475))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1600x1600_um"
+      (shape (polygon F.Cu 0 -800 800 800 800 800 -800 -800 -800 -800 800))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1350x1800_um"
+      (shape (polygon F.Cu 0 -675 900 675 900 675 -900 -675 -900 -675 900))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_850x400_um"
+      (shape (polygon F.Cu 0 -425 200 425 200 425 -200 -425 -200 -425 200))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_270x1500_um"
+      (shape (polygon F.Cu 0 -135 750 135 750 135 -750 -135 -750 -135 750))
+      (attach off)
+    )
+    (padstack "RoundRect[T]Pad_1500x270_um"
+      (shape (polygon F.Cu 0 -750 135 750 135 750 -135 -750 -135 -750 135))
+      (attach off)
+    )
+    (padstack "Oval[A]Pad_1000x2500_um"
+      (shape (path F.Cu 1700 0 -550 0 550))
+      (shape (path In1.Cu 1700 0 -550 0 550))
+      (shape (path In2.Cu 1700 0 -550 0 550))
+      (shape (path B.Cu 1700 0 -550 0 550))
+      (attach off)
+    )
+    (padstack "Oval[A]Pad_3000x1000_um"
+      (shape (path F.Cu 1700 -850 0 850 0))
+      (shape (path In1.Cu 1700 -850 0 850 0))
+      (shape (path In2.Cu 1700 -850 0 850 0))
+      (shape (path B.Cu 1700 -850 0 850 0))
+      (attach off)
+    )
+    (padstack "Oval[A]Pad_2300x1000_um"
+      (shape (path F.Cu 1700 -550 0 550 0))
+      (shape (path In1.Cu 1700 -550 0 550 0))
+      (shape (path In2.Cu 1700 -550 0 550 0))
+      (shape (path B.Cu 1700 -550 0 550 0))
+      (attach off)
+    )
+    (padstack "Oval[A]Pad_600x1600_um"
+      (shape (path F.Cu 1000 0 -550 0 550))
+      (shape (path In1.Cu 1000 0 -550 0 550))
+      (shape (path In2.Cu 1000 0 -550 0 550))
+      (shape (path B.Cu 1000 0 -550 0 550))
+      (attach off)
+    )
+    (padstack "Oval[A]Pad_600x2100_um"
+      (shape (path F.Cu 1000 0 -800 0 800))
+      (shape (path In1.Cu 1000 0 -800 0 800))
+      (shape (path In2.Cu 1000 0 -800 0 800))
+      (shape (path B.Cu 1000 0 -800 0 800))
+      (attach off)
+    )
+    (padstack "Round[A]Pad_700_1300_um"
+      (shape (circle F.Cu 1300))
+      (shape (circle In1.Cu 1300))
+      (shape (circle In2.Cu 1300))
+      (shape (circle B.Cu 1300))
+      (attach off)
+    )
+    (padstack "Round[A]Pad_2300_3200_um"
+      (shape (circle F.Cu 3200))
+      (shape (circle In1.Cu 3200))
+      (shape (circle In2.Cu 3200))
+      (shape (circle B.Cu 3200))
+      (attach off)
+    )
+    (padstack "Round[A]Pad_1000_1800_um"
+      (shape (circle F.Cu 1800))
+      (shape (circle In1.Cu 1800))
+      (shape (circle In2.Cu 1800))
+      (shape (circle B.Cu 1800))
+      (attach off)
+    )
+  )
+  (network
+    (net "A1BUS_source_net_212"
+      (pins J3_source_component_255-1 R69_source_component_264-2 C143_source_component_265-1 U28_source_component_266-5)
+    )
+    (net "A1CTL_source_net_78"
+      (pins U2_source_component_69-34 U26_source_component_258-5 U26_source_component_258-13)
+    )
+    (net "A1DN_source_net_66"
+      (pins U2_source_component_69-18 U26_source_component_258-11)
+    )
+    (net "A1DP_source_net_65"
+      (pins U2_source_component_69-17 U26_source_component_258-10)
+    )
+    (net "A1HI_source_net_218"
+      (pins U26_source_component_258-16 R66_source_component_259-1)
+    )
+    (net "A1I_source_net_219"
+      (pins U28_source_component_266-6 U4_source_component_281-13)
+    )
+    (net "A1LO_source_net_217"
+      (pins U26_source_component_258-15 R67_source_component_260-1)
+    )
+    (net "A1M_source_net_213"
+      (pins J3_source_component_255-2 Z8_source_component_257-1 U26_source_component_258-2)
+    )
+    (net "A1OUT_source_net_216"
+      (pins U26_source_component_258-12 R69_source_component_264-1 U28_source_component_266-4)
+    )
+    (net "A1P_source_net_214"
+      (pins J3_source_component_255-3 Z8_source_component_257-2 U26_source_component_258-3)
+    )
+    (net "A1RAWN_source_net_68"
+      (pins U2_source_component_69-20 C63_source_component_89-1)
+    )
+    (net "A1RAWP_source_net_67"
+      (pins U2_source_component_69-19 C62_source_component_88-1)
+    )
+    (net "A1RXN_source_net_70"
+      (pins U2_source_component_69-23 J3_source_component_255-5 Z7_source_component_256-5)
+    )
+    (net "A1RXP_source_net_69"
+      (pins U2_source_component_69-22 J3_source_component_255-6 Z7_source_component_256-4)
+    )
+    (net "A1STAT_source_net_215"
+      (pins U26_source_component_258-9 R68_source_component_261-2 U4_source_component_281-15)
+    )
+    (net "A1TXN_source_net_92"
+      (pins C63_source_component_89-2 J3_source_component_255-8 Z7_source_component_256-2)
+    )
+    (net "A1TXP_source_net_91"
+      (pins C62_source_component_88-2 J3_source_component_255-9 Z7_source_component_256-1)
+    )
+    (net "A2BUS_source_net_220"
+      (pins J4_source_component_268-1 R73_source_component_277-2 C147_source_component_278-1 U29_source_component_279-5)
+    )
+    (net "A2CTL_source_net_77"
+      (pins U2_source_component_69-32 U27_source_component_271-5 U27_source_component_271-13)
+    )
+    (net "A2DN_source_net_72"
+      (pins U2_source_component_69-25 U27_source_component_271-11)
+    )
+    (net "A2DP_source_net_71"
+      (pins U2_source_component_69-24 U27_source_component_271-10)
+    )
+    (net "A2HI_source_net_226"
+      (pins U27_source_component_271-16 R70_source_component_272-1)
+    )
+    (net "A2I_source_net_227"
+      (pins U29_source_component_279-6 U4_source_component_281-14)
+    )
+    (net "A2LO_source_net_225"
+      (pins U27_source_component_271-15 R71_source_component_273-1)
+    )
+    (net "A2M_source_net_221"
+      (pins J4_source_component_268-2 Z10_source_component_270-1 U27_source_component_271-2)
+    )
+    (net "A2OUT_source_net_224"
+      (pins U27_source_component_271-12 R73_source_component_277-1 U29_source_component_279-4)
+    )
+    (net "A2P_source_net_222"
+      (pins J4_source_component_268-3 Z10_source_component_270-2 U27_source_component_271-3)
+    )
+    (net "A2RAWN_source_net_74"
+      (pins U2_source_component_69-27 C65_source_component_91-1)
+    )
+    (net "A2RAWP_source_net_73"
+      (pins U2_source_component_69-26 C64_source_component_90-1)
+    )
+    (net "A2RXN_source_net_76"
+      (pins U2_source_component_69-30 J4_source_component_268-5 Z9_source_component_269-5)
+    )
+    (net "A2RXP_source_net_75"
+      (pins U2_source_component_69-29 J4_source_component_268-6 Z9_source_component_269-4)
+    )
+    (net "A2STAT_source_net_223"
+      (pins U27_source_component_271-9 R72_source_component_274-2 U4_source_component_281-16)
+    )
+    (net "A2TXN_source_net_94"
+      (pins C65_source_component_91-2 J4_source_component_268-8 Z9_source_component_269-2)
+    )
+    (net "A2TXP_source_net_93"
+      (pins C64_source_component_90-2 J4_source_component_268-9 Z9_source_component_269-1)
+    )
+    (net "BUCK0_source_net_5"
+      (pins U5_source_component_7-1 U5_source_component_7-2 U5_source_component_7-3 L1_source_component_8-1 C2_source_component_9-2)
+    )
+    (net "BUCK0BST_source_net_6"
+      (pins U5_source_component_7-4 C2_source_component_9-1)
+    )
+    (net "BUCK0FB_source_net_7"
+      (pins U5_source_component_7-7 R2_source_component_10-2 R3_source_component_11-1)
+    )
+    (net "BUCK1_source_net_9"
+      (pins U6_source_component_18-1 U6_source_component_18-2 U6_source_component_18-3 L2_source_component_19-1 C9_source_component_20-2)
+    )
+    (net "BUCK1BST_source_net_10"
+      (pins U6_source_component_18-4 C9_source_component_20-1)
+    )
+    (net "BUCK1FB_source_net_11"
+      (pins U6_source_component_18-7 R4_source_component_21-2 R5_source_component_22-1)
+    )
+    (net "C1A_source_net_151"
+      (pins U11_source_component_150-12 U17_source_component_156-6 U4_source_component_281-28)
+    )
+    (net "C1ADC_source_net_171"
+      (pins R42_source_component_193-2 R43_source_component_194-1 C117_source_component_195-1 U4_source_component_281-11)
+    )
+    (net "C1B_source_net_150"
+      (pins U11_source_component_150-11 U18_source_component_160-6 U4_source_component_281-27)
+    )
+    (net "C1BIAS_source_net_149"
+      (pins U11_source_component_150-3 C95_source_component_151-1)
+    )
+    (net "C1BT1_source_net_165"
+      (pins U21_source_component_164-20 C100_source_component_166-1)
+    )
+    (net "C1BT2_source_net_164"
+      (pins U21_source_component_164-19 C101_source_component_167-1)
+    )
+    (net "C1BUS_source_net_138"
+      (pins J5_source_component_147-8 J5_source_component_147-13 J5_source_component_147-20 J5_source_component_147-25 U24_source_component_185-6 C116_source_component_192-1 R42_source_component_193-1 R44_source_component_196-1 R46_source_component_199-1 D4_source_component_200-2)
+    )
+    (net "C1CC1_source_net_139"
+      (pins J5_source_component_147-9 U11_source_component_150-4)
+    )
+    (net "C1CC2_source_net_146"
+      (pins J5_source_component_147-24 U11_source_component_150-5)
+    )
+    (net "C1COMP_source_net_163"
+      (pins U21_source_component_164-15 R36_source_component_172-1 C104_source_component_174-1)
+    )
+    (net "C1CTL_source_net_35"
+      (pins U1_source_component_35-34 U4_source_component_281-25)
+    )
+    (net "C1CZ_source_net_166"
+      (pins R36_source_component_172-2 C103_source_component_173-1)
+    )
+    (net "C1DIS_source_net_173"
+      (pins Q2_source_component_197-1 R45_source_component_198-1 U4_source_component_281-19)
+    )
+    (net "C1DN_source_net_23"
+      (pins U1_source_component_35-18 J5_source_component_147-11 J5_source_component_147-22 U11_source_component_150-19)
+    )
+    (net "C1DP_source_net_22"
+      (pins U1_source_component_35-17 J5_source_component_147-10 J5_source_component_147-23 U11_source_component_150-20)
+    )
+    (net "C1DRAIN_source_net_172"
+      (pins R44_source_component_196-2 Q2_source_component_197-3)
+    )
+    (net "C1DVDT_source_net_169"
+      (pins U24_source_component_185-7 C114_source_component_190-1)
+    )
+    (net "C1EN_source_net_167"
+      (pins U24_source_component_185-1 R38_source_component_186-1 U4_source_component_281-17)
+    )
+    (net "C1FSW_source_net_158"
+      (pins U21_source_component_164-6 R35_source_component_170-1)
+    )
+    (net "C1ILIM_source_net_170"
+      (pins U24_source_component_185-9 R41_source_component_189-1)
+    )
+    (net "C1OUT_source_net_161"
+      (pins U21_source_component_164-11 U21_source_component_164-12 C109_source_component_179-1 C110_source_component_180-1 C111_source_component_181-1 C112_source_component_182-1 C113_source_component_183-1 R37_source_component_184-1)
+    )
+    (net "C1OV_source_net_168"
+      (pins U24_source_component_185-2 R39_source_component_187-2 R40_source_component_188-1)
+    )
+    (net "C1R1N_source_net_144"
+      (pins J5_source_component_147-19 Z3_source_component_148-5 U14_source_component_153-16)
+    )
+    (net "C1R1P_source_net_143"
+      (pins J5_source_component_147-18 Z3_source_component_148-4 U14_source_component_153-17)
+    )
+    (net "C1R2N_source_net_141"
+      (pins J5_source_component_147-14 Z4_source_component_149-5 U14_source_component_153-12)
+    )
+    (net "C1R2P_source_net_142"
+      (pins J5_source_component_147-15 Z4_source_component_149-4 U14_source_component_153-13)
+    )
+    (net "C1RAWN_source_net_25"
+      (pins U1_source_component_35-20 C37_source_component_55-1)
+    )
+    (net "C1RAWP_source_net_24"
+      (pins U1_source_component_35-19 C36_source_component_54-1)
+    )
+    (net "C1RXN_source_net_27"
+      (pins U1_source_component_35-23 U14_source_component_153-8)
+    )
+    (net "C1RXP_source_net_26"
+      (pins U1_source_component_35-22 U14_source_component_153-7)
+    )
+    (net "C1SB1_source_net_140"
+      (pins J5_source_component_147-12 U11_source_component_150-1)
+    )
+    (net "C1SB2_source_net_145"
+      (pins J5_source_component_147-21 U11_source_component_150-2)
+    )
+    (net "C1SEL_source_net_152"
+      (pins U14_source_component_153-9 R28_source_component_155-1 U4_source_component_281-24)
+    )
+    (net "C1SRC_source_net_162"
+      (pins U21_source_component_164-13 R37_source_component_184-2 U24_source_component_185-5 R39_source_component_187-1 C115_source_component_191-1)
+    )
+    (net "C1SW1_source_net_159"
+      (pins U21_source_component_164-8 L4_source_component_165-1 C100_source_component_166-2)
+    )
+    (net "C1SW2_source_net_160"
+      (pins U21_source_component_164-10 L4_source_component_165-2 C101_source_component_167-2)
+    )
+    (net "C1T1N_source_net_137"
+      (pins J5_source_component_147-7 Z3_source_component_148-2 U14_source_component_153-18)
+    )
+    (net "C1T1P_source_net_136"
+      (pins J5_source_component_147-6 Z3_source_component_148-1 U14_source_component_153-19)
+    )
+    (net "C1T2N_source_net_147"
+      (pins J5_source_component_147-26 Z4_source_component_149-2 U14_source_component_153-14)
+    )
+    (net "C1T2P_source_net_148"
+      (pins J5_source_component_147-27 Z4_source_component_149-1 U14_source_component_153-15)
+    )
+    (net "C1TXN_source_net_53"
+      (pins C37_source_component_55-2 U14_source_component_153-4)
+    )
+    (net "C1TXP_source_net_52"
+      (pins C36_source_component_54-2 U14_source_component_153-3)
+    )
+    (net "C1UV_source_net_157"
+      (pins U21_source_component_164-1 R33_source_component_168-2 R34_source_component_169-1)
+    )
+    (net "C1VA_source_net_153"
+      (pins U17_source_component_156-3 R30_source_component_158-1 U4_source_component_281-22)
+    )
+    (net "C1VAL_source_net_154"
+      (pins U17_source_component_156-5 R29_source_component_157-1)
+    )
+    (net "C1VB_source_net_155"
+      (pins U18_source_component_160-3 R32_source_component_162-1 U4_source_component_281-23)
+    )
+    (net "C1VBL_source_net_156"
+      (pins U18_source_component_160-5 R31_source_component_161-1)
+    )
+    (net "C2A_source_net_189"
+      (pins U12_source_component_204-12 U19_source_component_210-6 U4_source_component_281-38)
+    )
+    (net "C2ADC_source_net_209"
+      (pins R61_source_component_247-2 R62_source_component_248-1 C140_source_component_249-1 U4_source_component_281-12)
+    )
+    (net "C2B_source_net_188"
+      (pins U12_source_component_204-11 U20_source_component_214-6 U4_source_component_281-40)
+    )
+    (net "C2BIAS_source_net_187"
+      (pins U12_source_component_204-3 C118_source_component_205-1)
+    )
+    (net "C2BT1_source_net_203"
+      (pins U22_source_component_218-20 C123_source_component_220-1)
+    )
+    (net "C2BT2_source_net_202"
+      (pins U22_source_component_218-19 C124_source_component_221-1)
+    )
+    (net "C2BUS_source_net_176"
+      (pins J6_source_component_201-8 J6_source_component_201-13 J6_source_component_201-20 J6_source_component_201-25 U25_source_component_239-6 C139_source_component_246-1 R61_source_component_247-1 R63_source_component_250-1 R65_source_component_253-1 D5_source_component_254-2)
+    )
+    (net "C2CC1_source_net_177"
+      (pins J6_source_component_201-9 U12_source_component_204-4)
+    )
+    (net "C2CC2_source_net_184"
+      (pins J6_source_component_201-24 U12_source_component_204-5)
+    )
+    (net "C2COMP_source_net_201"
+      (pins U22_source_component_218-15 R55_source_component_226-1 C127_source_component_228-1)
+    )
+    (net "C2CTL_source_net_34"
+      (pins U1_source_component_35-32 U4_source_component_281-26)
+    )
+    (net "C2CZ_source_net_204"
+      (pins R55_source_component_226-2 C126_source_component_227-1)
+    )
+    (net "C2DIS_source_net_211"
+      (pins Q3_source_component_251-1 R64_source_component_252-1 U4_source_component_281-20)
+    )
+    (net "C2DN_source_net_29"
+      (pins U1_source_component_35-25 J6_source_component_201-11 J6_source_component_201-22 U12_source_component_204-19)
+    )
+    (net "C2DP_source_net_28"
+      (pins U1_source_component_35-24 J6_source_component_201-10 J6_source_component_201-23 U12_source_component_204-20)
+    )
+    (net "C2DRAIN_source_net_210"
+      (pins R63_source_component_250-2 Q3_source_component_251-3)
+    )
+    (net "C2DVDT_source_net_207"
+      (pins U25_source_component_239-7 C137_source_component_244-1)
+    )
+    (net "C2EN_source_net_205"
+      (pins U25_source_component_239-1 R57_source_component_240-1 U4_source_component_281-18)
+    )
+    (net "C2FSW_source_net_196"
+      (pins U22_source_component_218-6 R54_source_component_224-1)
+    )
+    (net "C2ILIM_source_net_208"
+      (pins U25_source_component_239-9 R60_source_component_243-1)
+    )
+    (net "C2OUT_source_net_199"
+      (pins U22_source_component_218-11 U22_source_component_218-12 C132_source_component_233-1 C133_source_component_234-1 C134_source_component_235-1 C135_source_component_236-1 C136_source_component_237-1 R56_source_component_238-1)
+    )
+    (net "C2OV_source_net_206"
+      (pins U25_source_component_239-2 R58_source_component_241-2 R59_source_component_242-1)
+    )
+    (net "C2R1N_source_net_182"
+      (pins J6_source_component_201-19 Z5_source_component_202-5 U15_source_component_207-16)
+    )
+    (net "C2R1P_source_net_181"
+      (pins J6_source_component_201-18 Z5_source_component_202-4 U15_source_component_207-17)
+    )
+    (net "C2R2N_source_net_179"
+      (pins J6_source_component_201-14 Z6_source_component_203-5 U15_source_component_207-12)
+    )
+    (net "C2R2P_source_net_180"
+      (pins J6_source_component_201-15 Z6_source_component_203-4 U15_source_component_207-13)
+    )
+    (net "C2RAWN_source_net_31"
+      (pins U1_source_component_35-27 C39_source_component_57-1)
+    )
+    (net "C2RAWP_source_net_30"
+      (pins U1_source_component_35-26 C38_source_component_56-1)
+    )
+    (net "C2RXN_source_net_33"
+      (pins U1_source_component_35-30 U15_source_component_207-8)
+    )
+    (net "C2RXP_source_net_32"
+      (pins U1_source_component_35-29 U15_source_component_207-7)
+    )
+    (net "C2SB1_source_net_178"
+      (pins J6_source_component_201-12 U12_source_component_204-1)
+    )
+    (net "C2SB2_source_net_183"
+      (pins J6_source_component_201-21 U12_source_component_204-2)
+    )
+    (net "C2SEL_source_net_190"
+      (pins U15_source_component_207-9 R47_source_component_209-1 U4_source_component_281-33)
+    )
+    (net "C2SRC_source_net_200"
+      (pins U22_source_component_218-13 R56_source_component_238-2 U25_source_component_239-5 R58_source_component_241-1 C138_source_component_245-1)
+    )
+    (net "C2SW1_source_net_197"
+      (pins U22_source_component_218-8 L5_source_component_219-1 C123_source_component_220-2)
+    )
+    (net "C2SW2_source_net_198"
+      (pins U22_source_component_218-10 L5_source_component_219-2 C124_source_component_221-2)
+    )
+    (net "C2T1N_source_net_175"
+      (pins J6_source_component_201-7 Z5_source_component_202-2 U15_source_component_207-18)
+    )
+    (net "C2T1P_source_net_174"
+      (pins J6_source_component_201-6 Z5_source_component_202-1 U15_source_component_207-19)
+    )
+    (net "C2T2N_source_net_185"
+      (pins J6_source_component_201-26 Z6_source_component_203-2 U15_source_component_207-14)
+    )
+    (net "C2T2P_source_net_186"
+      (pins J6_source_component_201-27 Z6_source_component_203-1 U15_source_component_207-15)
+    )
+    (net "C2TXN_source_net_55"
+      (pins C39_source_component_57-2 U15_source_component_207-4)
+    )
+    (net "C2TXP_source_net_54"
+      (pins C38_source_component_56-2 U15_source_component_207-3)
+    )
+    (net "C2UV_source_net_195"
+      (pins U22_source_component_218-1 R52_source_component_222-2 R53_source_component_223-1)
+    )
+    (net "C2VA_source_net_191"
+      (pins U19_source_component_210-3 R49_source_component_212-1 U4_source_component_281-30)
+    )
+    (net "C2VAL_source_net_192"
+      (pins U19_source_component_210-5 R48_source_component_211-1)
+    )
+    (net "C2VB_source_net_193"
+      (pins U20_source_component_214-3 R51_source_component_216-1 U4_source_component_281-31)
+    )
+    (net "C2VBL_source_net_194"
+      (pins U20_source_component_214-5 R50_source_component_215-1)
+    )
+    (net "CARD_source_net_113"
+      (pins U3_source_component_111-26 J7_source_component_112-4 C90_source_component_129-1)
+    )
+    (net "CAS_CT_source_net_96"
+      (pins U8_source_component_103-4 C70_source_component_105-1)
+    )
+    (net "CAS5_source_net_95"
+      (pins R17_source_component_97-1 U8_source_component_103-5 U8_source_component_103-6 C72_source_component_107-1)
+    )
+    (net "CASCTL_source_net_36"
+      (pins U1_source_component_35-36 U8_source_component_103-3)
+    )
+    (net "CASDN_source_net_17"
+      (pins U1_source_component_35-2 U2_source_component_69-46)
+    )
+    (net "CASDP_source_net_16"
+      (pins U1_source_component_35-1 U2_source_component_69-45)
+    )
+    (net "CASRAWN_source_net_19"
+      (pins U1_source_component_35-4 C35_source_component_53-1)
+    )
+    (net "CASRAWP_source_net_18"
+      (pins U1_source_component_35-3 C34_source_component_52-1)
+    )
+    (net "CASRETN_source_net_85"
+      (pins U2_source_component_69-48 C67_source_component_93-1)
+    )
+    (net "CASRETP_source_net_84"
+      (pins U2_source_component_69-47 C66_source_component_92-1)
+    )
+    (net "CASRXN_source_net_21"
+      (pins U1_source_component_35-7 C67_source_component_93-2)
+    )
+    (net "CASRXP_source_net_20"
+      (pins U1_source_component_35-6 C66_source_component_92-2)
+    )
+    (net "CASTXN_source_net_51"
+      (pins C35_source_component_53-2 U2_source_component_69-51)
+    )
+    (net "CASTXP_source_net_50"
+      (pins C34_source_component_52-2 U2_source_component_69-50)
+    )
+    (net "CD_source_net_115"
+      (pins U3_source_component_111-29 J7_source_component_112-12)
+    )
+    (net "CORE_FB_source_net_14"
+      (pins U7_source_component_29-5 R6_source_component_31-2 R7_source_component_32-1)
+    )
+    (net "CORE_SW_source_net_13"
+      (pins U7_source_component_29-3 L3_source_component_30-1)
+    )
+    (net "DIR_source_net_133"
+      (pins U13_source_component_141-11 R27_source_component_143-2)
+    )
+    (net "FAULTN_source_net_129"
+      (pins U10_source_component_138-9 U13_source_component_141-24 U11_source_component_150-9 U17_source_component_156-4 U18_source_component_160-4 U21_source_component_164-14 U24_source_component_185-4 U12_source_component_204-9 U19_source_component_210-4 U20_source_component_214-4 U22_source_component_218-14 U25_source_component_239-4 U4_source_component_281-21 R77_source_component_290-2)
+    )
+    (net "FUSED_source_net_2"
+      (pins F1_source_component_1-2 Q1_source_component_2-2)
+    )
+    (net "GL12_source_net_101"
+      (pins U3_source_component_111-3 U3_source_component_111-17 C80_source_component_118-1 C83_source_component_121-1 C87_source_component_126-1)
+    )
+    (net "GL33_source_net_104"
+      (pins U3_source_component_111-8 U3_source_component_111-16 U3_source_component_111-25 U3_source_component_111-30 C81_source_component_119-1 C82_source_component_120-1 C84_source_component_122-1 C85_source_component_123-1 C86_source_component_125-1)
+    )
+    (net "GLRAWN_source_net_99"
+      (pins U3_source_component_111-1 C77_source_component_114-1)
+    )
+    (net "GLRAWP_source_net_100"
+      (pins U3_source_component_111-2 C76_source_component_113-1)
+    )
+    (net "GLTERM_source_net_105"
+      (pins U3_source_component_111-9 R20_source_component_124-1)
+    )
+    (net "GLXI_source_net_102"
+      (pins U3_source_component_111-6 Y3_source_component_115-1 C78_source_component_116-1)
+    )
+    (net "GLXO_source_net_103"
+      (pins U3_source_component_111-7 Y3_source_component_115-3 C79_source_component_117-1)
+    )
+    (net "GND_source_net_0"
+      (pins J1_source_component_0-1 J1_source_component_0-2 J1_source_component_0-4 R1_source_component_3-2 D2_source_component_5-1 C1_source_component_6-2 U5_source_component_7-8 U5_source_component_7-13 R3_source_component_11-2 C3_source_component_12-2 C4_source_component_13-2 C5_source_component_14-2 C6_source_component_15-2 C7_source_component_16-2 C8_source_component_17-2 U6_source_component_18-8 U6_source_component_18-13 R5_source_component_22-2 C10_source_component_23-2 C11_source_component_24-2 C12_source_component_25-2 C13_source_component_26-2 C14_source_component_27-2 C15_source_component_28-2 U7_source_component_29-2 R7_source_component_32-2 C16_source_component_33-2 C17_source_component_34-2 U1_source_component_35-52 U1_source_component_35-57 C18_source_component_36-2 C19_source_component_37-2 C20_source_component_38-2 C21_source_component_39-2 C22_source_component_40-2 C23_source_component_41-2 C24_source_component_42-2 C25_source_component_43-2 C26_source_component_44-2 C27_source_component_45-2 C28_source_component_46-2 C29_source_component_47-2 C30_source_component_48-2 C31_source_component_49-2 C32_source_component_50-2 C33_source_component_51-2 R8_source_component_60-2 R9_source_component_61-2 R12_source_component_64-2 R13_source_component_65-2 Y1_source_component_66-2 Y1_source_component_66-4 C42_source_component_67-2 C43_source_component_68-2 U2_source_component_69-52 U2_source_component_69-57 C44_source_component_70-2 C45_source_component_71-2 C46_source_component_72-2 C47_source_component_73-2 C48_source_component_74-2 C49_source_component_75-2 C50_source_component_76-2 C51_source_component_77-2 C52_source_component_78-2 C53_source_component_79-2 C54_source_component_80-2 C55_source_component_81-2 C56_source_component_82-2 C57_source_component_83-2 C58_source_component_84-2 C59_source_component_85-2 R14_source_component_94-2 R15_source_component_95-2 R18_source_component_98-2 R19_source_component_99-2 Y2_source_component_100-2 Y2_source_component_100-4 C68_source_component_101-2 C69_source_component_102-2 U8_source_component_103-2 U9_source_component_104-2 C70_source_component_105-2 C71_source_component_106-2 C72_source_component_107-2 C73_source_component_108-2 C74_source_component_109-2 C75_source_component_110-2 U3_source_component_111-27 U3_source_component_111-33 J7_source_component_112-3 J7_source_component_112-6 J7_source_component_112-11 J7_source_component_112-13 J7_source_component_112-14 J7_source_component_112-15 J7_source_component_112-16 Y3_source_component_115-2 Y3_source_component_115-4 C78_source_component_116-2 C79_source_component_117-2 C80_source_component_118-2 C81_source_component_119-2 C82_source_component_120-2 C83_source_component_121-2 C84_source_component_122-2 C85_source_component_123-2 R20_source_component_124-2 C86_source_component_125-2 C87_source_component_126-2 C88_source_component_127-2 C89_source_component_128-2 C90_source_component_129-2 J2_source_component_135-1 J2_source_component_135-2 J2_source_component_135-3 J2_source_component_135-4 J2_source_component_135-5 J2_source_component_135-16 J2_source_component_135-17 J2_source_component_135-28 Z1_source_component_136-3 Z1_source_component_136-8 Z2_source_component_137-3 Z2_source_component_137-8 U10_source_component_138-6 U10_source_component_138-7 U10_source_component_138-8 U10_source_component_138-13 U10_source_component_138-18 U10_source_component_138-21 C91_source_component_139-2 C92_source_component_140-2 U13_source_component_141-3 U13_source_component_141-4 U13_source_component_141-12 U13_source_component_141-13 U13_source_component_141-22 U13_source_component_141-28 U13_source_component_141-29 U13_source_component_141-31 C93_source_component_144-2 C94_source_component_145-2 D3_source_component_146-1 J5_source_component_147-1 J5_source_component_147-2 J5_source_component_147-3 J5_source_component_147-4 J5_source_component_147-5 J5_source_component_147-16 J5_source_component_147-17 J5_source_component_147-28 Z3_source_component_148-3 Z3_source_component_148-8 Z4_source_component_149-3 Z4_source_component_149-8 U11_source_component_150-6 U11_source_component_150-7 U11_source_component_150-8 U11_source_component_150-13 U11_source_component_150-18 U11_source_component_150-21 C95_source_component_151-2 C96_source_component_152-2 U14_source_component_153-2 U14_source_component_153-5 U14_source_component_153-11 U14_source_component_153-20 U14_source_component_153-21 C97_source_component_154-2 R28_source_component_155-2 U17_source_component_156-2 R29_source_component_157-2 R30_source_component_158-2 C98_source_component_159-2 U18_source_component_160-2 R31_source_component_161-2 R32_source_component_162-2 C99_source_component_163-2 U21_source_component_164-5 U21_source_component_164-9 U21_source_component_164-17 U21_source_component_164-21 R34_source_component_169-2 R35_source_component_170-2 C102_source_component_171-2 C103_source_component_173-2 C104_source_component_174-2 C105_source_component_175-2 C106_source_component_176-2 C107_source_component_177-2 C108_source_component_178-2 C109_source_component_179-2 C110_source_component_180-2 C111_source_component_181-2 C112_source_component_182-2 C113_source_component_183-2 U24_source_component_185-8 R38_source_component_186-2 R40_source_component_188-2 R41_source_component_189-2 C114_source_component_190-2 C115_source_component_191-2 C116_source_component_192-2 R43_source_component_194-2 C117_source_component_195-2 Q2_source_component_197-2 R45_source_component_198-2 R46_source_component_199-2 D4_source_component_200-1 J6_source_component_201-1 J6_source_component_201-2 J6_source_component_201-3 J6_source_component_201-4 J6_source_component_201-5 J6_source_component_201-16 J6_source_component_201-17 J6_source_component_201-28 Z5_source_component_202-3 Z5_source_component_202-8 Z6_source_component_203-3 Z6_source_component_203-8 U12_source_component_204-6 U12_source_component_204-7 U12_source_component_204-8 U12_source_component_204-13 U12_source_component_204-18 U12_source_component_204-21 C118_source_component_205-2 C119_source_component_206-2 U15_source_component_207-2 U15_source_component_207-5 U15_source_component_207-11 U15_source_component_207-20 U15_source_component_207-21 C120_source_component_208-2 R47_source_component_209-2 U19_source_component_210-2 R48_source_component_211-2 R49_source_component_212-2 C121_source_component_213-2 U20_source_component_214-2 R50_source_component_215-2 R51_source_component_216-2 C122_source_component_217-2 U22_source_component_218-2 U22_source_component_218-5 U22_source_component_218-9 U22_source_component_218-17 U22_source_component_218-21 R53_source_component_223-2 R54_source_component_224-2 C125_source_component_225-2 C126_source_component_227-2 C127_source_component_228-2 C128_source_component_229-2 C129_source_component_230-2 C130_source_component_231-2 C131_source_component_232-2 C132_source_component_233-2 C133_source_component_234-2 C134_source_component_235-2 C135_source_component_236-2 C136_source_component_237-2 U25_source_component_239-8 R57_source_component_240-2 R59_source_component_242-2 R60_source_component_243-2 C137_source_component_244-2 C138_source_component_245-2 C139_source_component_246-2 R62_source_component_248-2 C140_source_component_249-2 Q3_source_component_251-2 R64_source_component_252-2 R65_source_component_253-2 D5_source_component_254-1 J3_source_component_255-4 J3_source_component_255-7 J3_source_component_255-10 J3_source_component_255-11 Z7_source_component_256-3 Z7_source_component_256-8 Z8_source_component_257-3 Z8_source_component_257-4 Z8_source_component_257-5 Z8_source_component_257-8 U26_source_component_258-14 U26_source_component_258-17 R66_source_component_259-2 R67_source_component_260-2 C141_source_component_262-2 C142_source_component_263-2 C143_source_component_265-2 U28_source_component_266-1 U28_source_component_266-2 C144_source_component_267-2 J4_source_component_268-4 J4_source_component_268-7 J4_source_component_268-10 J4_source_component_268-11 Z9_source_component_269-3 Z9_source_component_269-8 Z10_source_component_270-3 Z10_source_component_270-4 Z10_source_component_270-5 Z10_source_component_270-8 U27_source_component_271-14 U27_source_component_271-17 R70_source_component_272-2 R71_source_component_273-2 C145_source_component_275-2 C146_source_component_276-2 C147_source_component_278-2 U29_source_component_279-1 U29_source_component_279-2 C148_source_component_280-2 U4_source_component_281-7 C149_source_component_282-2 C150_source_component_283-2 C151_source_component_284-2 C152_source_component_285-2 C153_source_component_287-2 J8_source_component_291-3 D6_source_component_293-2 D7_source_component_295-2 D8_source_component_297-2 D9_source_component_299-2 D10_source_component_301-2 D11_source_component_303-2 D12_source_component_305-2 D13_source_component_307-2 D14_source_component_309-2)
+    )
+    (net "H1BC_source_net_38"
+      (pins U1_source_component_35-40 R9_source_component_61-1)
+    )
+    (net "H1BIAS_source_net_49"
+      (pins U1_source_component_35-56 R8_source_component_60-1)
+    )
+    (net "H1DET_source_net_37"
+      (pins U1_source_component_35-37 R11_source_component_63-2 R12_source_component_64-1)
+    )
+    (net "H1NR_source_net_39"
+      (pins U1_source_component_35-41 R10_source_component_62-2)
+    )
+    (net "H1RST_source_net_40"
+      (pins U1_source_component_35-42 R13_source_component_65-1 U4_source_component_281-8)
+    )
+    (net "H1XI_source_net_48"
+      (pins U1_source_component_35-54 Y1_source_component_66-1 C42_source_component_67-1)
+    )
+    (net "H1XO_source_net_47"
+      (pins U1_source_component_35-53 Y1_source_component_66-3 C43_source_component_68-1)
+    )
+    (net "H2BC_source_net_81"
+      (pins U2_source_component_69-40 R15_source_component_95-1)
+    )
+    (net "H2BIAS_source_net_88"
+      (pins U2_source_component_69-56 R14_source_component_94-1)
+    )
+    (net "H2DET_source_net_80"
+      (pins U2_source_component_69-37 R17_source_component_97-2 R18_source_component_98-1)
+    )
+    (net "H2NR_source_net_82"
+      (pins U2_source_component_69-41 R16_source_component_96-2)
+    )
+    (net "H2RST_source_net_83"
+      (pins U2_source_component_69-42 R19_source_component_99-1 U4_source_component_281-9)
+    )
+    (net "H2XI_source_net_87"
+      (pins U2_source_component_69-54 Y2_source_component_100-1 C68_source_component_101-1)
+    )
+    (net "H2XO_source_net_86"
+      (pins U2_source_component_69-53 Y2_source_component_100-3 C69_source_component_102-1)
+    )
+    (net "HOST_VBUS_source_net_58"
+      (pins R11_source_component_63-1 J2_source_component_135-8 J2_source_component_135-13 J2_source_component_135-20 J2_source_component_135-25 R26_source_component_142-1 D3_source_component_146-2)
+    )
+    (net "JACK_source_net_1"
+      (pins J1_source_component_0-3 F1_source_component_1-1)
+    )
+    (net "L_A1_source_net_243"
+      (pins R81_source_component_298-2 D9_source_component_299-1)
+    )
+    (net "L_A2_source_net_244"
+      (pins R82_source_component_300-2 D10_source_component_301-1)
+    )
+    (net "L_C1_source_net_245"
+      (pins R83_source_component_302-2 D11_source_component_303-1)
+    )
+    (net "L_C2_source_net_247"
+      (pins R85_source_component_306-2 D13_source_component_307-1)
+    )
+    (net "L_FAULT_source_net_241"
+      (pins R79_source_component_294-2 D7_source_component_295-1)
+    )
+    (net "L_PC_source_net_242"
+      (pins R80_source_component_296-2 D8_source_component_297-1)
+    )
+    (net "L_PD1_source_net_246"
+      (pins R84_source_component_304-2 D12_source_component_305-1)
+    )
+    (net "L_PD2_source_net_248"
+      (pins R86_source_component_308-2 D14_source_component_309-1)
+    )
+    (net "L_PWR_source_net_240"
+      (pins R78_source_component_292-2 D6_source_component_293-1)
+    )
+    (net "LED_A1_source_net_232"
+      (pins U4_source_component_281-34 R81_source_component_298-1)
+    )
+    (net "LED_A2_source_net_235"
+      (pins U4_source_component_281-37 R82_source_component_300-1)
+    )
+    (net "LED_C1_source_net_236"
+      (pins U4_source_component_281-42 R83_source_component_302-1)
+    )
+    (net "LED_C2_source_net_237"
+      (pins U4_source_component_281-43 R85_source_component_306-1)
+    )
+    (net "LED_FAULT_source_net_229"
+      (pins U4_source_component_281-2 R79_source_component_294-1)
+    )
+    (net "LED_PC_source_net_230"
+      (pins U4_source_component_281-3 R80_source_component_296-1)
+    )
+    (net "LED_PD1_source_net_238"
+      (pins U4_source_component_281-44 R84_source_component_304-1)
+    )
+    (net "LED_PD2_source_net_239"
+      (pins U4_source_component_281-47 R86_source_component_308-1)
+    )
+    (net "LED_PWR_source_net_228"
+      (pins U4_source_component_281-1 R78_source_component_292-1)
+    )
+    (net "NRST_source_net_231"
+      (pins U4_source_component_281-10 R74_source_component_286-2 C153_source_component_287-1 J8_source_component_291-5)
+    )
+    (net "PCA_source_net_131"
+      (pins U10_source_component_138-12 U13_source_component_141-2)
+    )
+    (net "PCB_source_net_130"
+      (pins U10_source_component_138-11 U13_source_component_141-1)
+    )
+    (net "PCBIAS_source_net_128"
+      (pins U10_source_component_138-3 C91_source_component_139-1)
+    )
+    (net "PCCC1_source_net_118"
+      (pins J2_source_component_135-9 U10_source_component_138-4)
+    )
+    (net "PCCC2_source_net_125"
+      (pins J2_source_component_135-24 U10_source_component_138-5)
+    )
+    (net "PCDN_source_net_42"
+      (pins U1_source_component_35-46 J2_source_component_135-11 J2_source_component_135-22 U10_source_component_138-19)
+    )
+    (net "PCDP_source_net_41"
+      (pins U1_source_component_35-45 J2_source_component_135-10 J2_source_component_135-23 U10_source_component_138-20)
+    )
+    (net "PCR1N_source_net_123"
+      (pins J2_source_component_135-19 Z1_source_component_136-5 U13_source_component_141-14)
+    )
+    (net "PCR1P_source_net_122"
+      (pins J2_source_component_135-18 Z1_source_component_136-4 U13_source_component_141-15)
+    )
+    (net "PCR2N_source_net_120"
+      (pins J2_source_component_135-14 Z2_source_component_137-5 U13_source_component_141-18)
+    )
+    (net "PCR2P_source_net_121"
+      (pins J2_source_component_135-15 Z2_source_component_137-4 U13_source_component_141-19)
+    )
+    (net "PCRAWN_source_net_44"
+      (pins U1_source_component_35-48 C41_source_component_59-1)
+    )
+    (net "PCRAWP_source_net_43"
+      (pins U1_source_component_35-47 C40_source_component_58-1)
+    )
+    (net "PCRXN_source_net_46"
+      (pins U1_source_component_35-51 U13_source_component_141-10)
+    )
+    (net "PCRXP_source_net_45"
+      (pins U1_source_component_35-50 U13_source_component_141-9)
+    )
+    (net "PCSB1_source_net_119"
+      (pins J2_source_component_135-12 U10_source_component_138-1)
+    )
+    (net "PCSB2_source_net_124"
+      (pins J2_source_component_135-21 U10_source_component_138-2)
+    )
+    (net "PCT1N_source_net_117"
+      (pins J2_source_component_135-7 Z1_source_component_136-2 U13_source_component_141-16)
+    )
+    (net "PCT1P_source_net_116"
+      (pins J2_source_component_135-6 Z1_source_component_136-1 U13_source_component_141-17)
+    )
+    (net "PCT2N_source_net_126"
+      (pins J2_source_component_135-26 Z2_source_component_137-2 U13_source_component_141-20)
+    )
+    (net "PCT2P_source_net_127"
+      (pins J2_source_component_135-27 Z2_source_component_137-1 U13_source_component_141-21)
+    )
+    (net "PCTXN_source_net_57"
+      (pins C41_source_component_59-2 U13_source_component_141-7)
+    )
+    (net "PCTXP_source_net_56"
+      (pins C40_source_component_58-2 U13_source_component_141-6)
+    )
+    (net "REV_GATE_source_net_3"
+      (pins Q1_source_component_2-1 R1_source_component_3-1 D1_source_component_4-1)
+    )
+    (net "SCL_source_net_135"
+      (pins U13_source_component_141-26 U21_source_component_164-3 U22_source_component_218-3 U4_source_component_281-45 R75_source_component_288-2)
+    )
+    (net "SD_CT_source_net_97"
+      (pins U9_source_component_104-4 C73_source_component_108-1)
+    )
+    (net "SD0_source_net_107"
+      (pins U3_source_component_111-19 J7_source_component_112-7 R21_source_component_130-2)
+    )
+    (net "SD1_source_net_106"
+      (pins U3_source_component_111-18 J7_source_component_112-8 R22_source_component_131-2)
+    )
+    (net "SD2_source_net_111"
+      (pins U3_source_component_111-23 J7_source_component_112-9 R23_source_component_132-2)
+    )
+    (net "SD3_source_net_110"
+      (pins U3_source_component_111-22 J7_source_component_112-1 R24_source_component_133-2)
+    )
+    (net "SD5_source_net_98"
+      (pins U9_source_component_104-5 U9_source_component_104-6 C75_source_component_110-1 U3_source_component_111-15 C89_source_component_128-1)
+    )
+    (net "SDA_source_net_134"
+      (pins U13_source_component_141-25 U21_source_component_164-4 U22_source_component_218-4 U4_source_component_281-46 R76_source_component_289-2)
+    )
+    (net "SDCLK_source_net_108"
+      (pins U3_source_component_111-20 J7_source_component_112-5)
+    )
+    (net "SDCMD_source_net_109"
+      (pins U3_source_component_111-21 J7_source_component_112-2 R25_source_component_134-2)
+    )
+    (net "SDCTL_source_net_79"
+      (pins U2_source_component_69-36 U9_source_component_104-3)
+    )
+    (net "SDDN_source_net_60"
+      (pins U2_source_component_69-2 U3_source_component_111-31)
+    )
+    (net "SDDP_source_net_59"
+      (pins U2_source_component_69-1 U3_source_component_111-32)
+    )
+    (net "SDRAWN_source_net_62"
+      (pins U2_source_component_69-4 C61_source_component_87-1)
+    )
+    (net "SDRAWP_source_net_61"
+      (pins U2_source_component_69-3 C60_source_component_86-1)
+    )
+    (net "SDRXN_source_net_64"
+      (pins U2_source_component_69-7 C77_source_component_114-2)
+    )
+    (net "SDRXP_source_net_63"
+      (pins U2_source_component_69-6 C76_source_component_113-2)
+    )
+    (net "SDTXN_source_net_90"
+      (pins C61_source_component_87-2 U3_source_component_111-4)
+    )
+    (net "SDTXP_source_net_89"
+      (pins C60_source_component_86-2 U3_source_component_111-5)
+    )
+    (net "SWCLK_source_net_234"
+      (pins U4_source_component_281-36 J8_source_component_291-4)
+    )
+    (net "SWDIO_source_net_233"
+      (pins U4_source_component_281-35 J8_source_component_291-2)
+    )
+    (net "UHS_source_net_112"
+      (pins U3_source_component_111-24 C88_source_component_127-1 R21_source_component_130-1 R22_source_component_131-1 R23_source_component_132-1 R24_source_component_133-1 R25_source_component_134-1)
+    )
+    (net "unconnected-(U1_source_component_35-Pad10)"
+      (pins U1_source_component_35-10)
+    )
+    (net "unconnected-(U1_source_component_35-Pad11)"
+      (pins U1_source_component_35-11)
+    )
+    (net "unconnected-(U1_source_component_35-Pad13)"
+      (pins U1_source_component_35-13)
+    )
+    (net "unconnected-(U1_source_component_35-Pad14)"
+      (pins U1_source_component_35-14)
+    )
+    (net "unconnected-(U1_source_component_35-Pad35)"
+      (pins U1_source_component_35-35)
+    )
+    (net "unconnected-(U1_source_component_35-Pad38)"
+      (pins U1_source_component_35-38)
+    )
+    (net "unconnected-(U1_source_component_35-Pad39)"
+      (pins U1_source_component_35-39)
+    )
+    (net "unconnected-(U10_source_component_138-Pad14)"
+      (pins U10_source_component_138-14)
+    )
+    (net "unconnected-(U10_source_component_138-Pad15)"
+      (pins U10_source_component_138-15)
+    )
+    (net "unconnected-(U10_source_component_138-Pad16)"
+      (pins U10_source_component_138-16)
+    )
+    (net "unconnected-(U10_source_component_138-Pad17)"
+      (pins U10_source_component_138-17)
+    )
+    (net "unconnected-(U11_source_component_150-Pad14)"
+      (pins U11_source_component_150-14)
+    )
+    (net "unconnected-(U11_source_component_150-Pad15)"
+      (pins U11_source_component_150-15)
+    )
+    (net "unconnected-(U11_source_component_150-Pad16)"
+      (pins U11_source_component_150-16)
+    )
+    (net "unconnected-(U11_source_component_150-Pad17)"
+      (pins U11_source_component_150-17)
+    )
+    (net "unconnected-(U12_source_component_204-Pad14)"
+      (pins U12_source_component_204-14)
+    )
+    (net "unconnected-(U12_source_component_204-Pad15)"
+      (pins U12_source_component_204-15)
+    )
+    (net "unconnected-(U12_source_component_204-Pad16)"
+      (pins U12_source_component_204-16)
+    )
+    (net "unconnected-(U12_source_component_204-Pad17)"
+      (pins U12_source_component_204-17)
+    )
+    (net "unconnected-(U13_source_component_141-Pad23)"
+      (pins U13_source_component_141-23)
+    )
+    (net "unconnected-(U13_source_component_141-Pad27)"
+      (pins U13_source_component_141-27)
+    )
+    (net "unconnected-(U14_source_component_153-Pad1)"
+      (pins U14_source_component_153-1)
+    )
+    (net "unconnected-(U14_source_component_153-Pad10)"
+      (pins U14_source_component_153-10)
+    )
+    (net "unconnected-(U15_source_component_207-Pad1)"
+      (pins U15_source_component_207-1)
+    )
+    (net "unconnected-(U15_source_component_207-Pad10)"
+      (pins U15_source_component_207-10)
+    )
+    (net "unconnected-(U2_source_component_69-Pad10)"
+      (pins U2_source_component_69-10)
+    )
+    (net "unconnected-(U2_source_component_69-Pad11)"
+      (pins U2_source_component_69-11)
+    )
+    (net "unconnected-(U2_source_component_69-Pad13)"
+      (pins U2_source_component_69-13)
+    )
+    (net "unconnected-(U2_source_component_69-Pad14)"
+      (pins U2_source_component_69-14)
+    )
+    (net "unconnected-(U2_source_component_69-Pad35)"
+      (pins U2_source_component_69-35)
+    )
+    (net "unconnected-(U2_source_component_69-Pad38)"
+      (pins U2_source_component_69-38)
+    )
+    (net "unconnected-(U2_source_component_69-Pad39)"
+      (pins U2_source_component_69-39)
+    )
+    (net "unconnected-(U21_source_component_164-Pad16)"
+      (pins U21_source_component_164-16)
+    )
+    (net "unconnected-(U22_source_component_218-Pad16)"
+      (pins U22_source_component_218-16)
+    )
+    (net "unconnected-(U24_source_component_185-Pad10)"
+      (pins U24_source_component_185-10)
+    )
+    (net "unconnected-(U24_source_component_185-Pad3)"
+      (pins U24_source_component_185-3)
+    )
+    (net "unconnected-(U25_source_component_239-Pad10)"
+      (pins U25_source_component_239-10)
+    )
+    (net "unconnected-(U25_source_component_239-Pad3)"
+      (pins U25_source_component_239-3)
+    )
+    (net "unconnected-(U3_source_component_111-Pad10)"
+      (pins U3_source_component_111-10)
+    )
+    (net "unconnected-(U3_source_component_111-Pad11)"
+      (pins U3_source_component_111-11)
+    )
+    (net "unconnected-(U3_source_component_111-Pad12)"
+      (pins U3_source_component_111-12)
+    )
+    (net "unconnected-(U3_source_component_111-Pad13)"
+      (pins U3_source_component_111-13)
+    )
+    (net "unconnected-(U3_source_component_111-Pad14)"
+      (pins U3_source_component_111-14)
+    )
+    (net "unconnected-(U4_source_component_281-Pad29)"
+      (pins U4_source_component_281-29)
+    )
+    (net "unconnected-(U4_source_component_281-Pad32)"
+      (pins U4_source_component_281-32)
+    )
+    (net "unconnected-(U4_source_component_281-Pad39)"
+      (pins U4_source_component_281-39)
+    )
+    (net "unconnected-(U4_source_component_281-Pad41)"
+      (pins U4_source_component_281-41)
+    )
+    (net "unconnected-(U4_source_component_281-Pad48)"
+      (pins U4_source_component_281-48)
+    )
+    (net "unconnected-(U5_source_component_7-Pad5)"
+      (pins U5_source_component_7-5)
+    )
+    (net "unconnected-(U5_source_component_7-Pad6)"
+      (pins U5_source_component_7-6)
+    )
+    (net "unconnected-(U6_source_component_18-Pad5)"
+      (pins U6_source_component_18-5)
+    )
+    (net "unconnected-(U6_source_component_18-Pad6)"
+      (pins U6_source_component_18-6)
+    )
+    (net "unconnected-(Z1_source_component_136-Pad10)"
+      (pins Z1_source_component_136-10)
+    )
+    (net "unconnected-(Z1_source_component_136-Pad6)"
+      (pins Z1_source_component_136-6)
+    )
+    (net "unconnected-(Z1_source_component_136-Pad7)"
+      (pins Z1_source_component_136-7)
+    )
+    (net "unconnected-(Z1_source_component_136-Pad9)"
+      (pins Z1_source_component_136-9)
+    )
+    (net "unconnected-(Z10_source_component_270-Pad10)"
+      (pins Z10_source_component_270-10)
+    )
+    (net "unconnected-(Z10_source_component_270-Pad6)"
+      (pins Z10_source_component_270-6)
+    )
+    (net "unconnected-(Z10_source_component_270-Pad7)"
+      (pins Z10_source_component_270-7)
+    )
+    (net "unconnected-(Z10_source_component_270-Pad9)"
+      (pins Z10_source_component_270-9)
+    )
+    (net "unconnected-(Z2_source_component_137-Pad10)"
+      (pins Z2_source_component_137-10)
+    )
+    (net "unconnected-(Z2_source_component_137-Pad6)"
+      (pins Z2_source_component_137-6)
+    )
+    (net "unconnected-(Z2_source_component_137-Pad7)"
+      (pins Z2_source_component_137-7)
+    )
+    (net "unconnected-(Z2_source_component_137-Pad9)"
+      (pins Z2_source_component_137-9)
+    )
+    (net "unconnected-(Z3_source_component_148-Pad10)"
+      (pins Z3_source_component_148-10)
+    )
+    (net "unconnected-(Z3_source_component_148-Pad6)"
+      (pins Z3_source_component_148-6)
+    )
+    (net "unconnected-(Z3_source_component_148-Pad7)"
+      (pins Z3_source_component_148-7)
+    )
+    (net "unconnected-(Z3_source_component_148-Pad9)"
+      (pins Z3_source_component_148-9)
+    )
+    (net "unconnected-(Z4_source_component_149-Pad10)"
+      (pins Z4_source_component_149-10)
+    )
+    (net "unconnected-(Z4_source_component_149-Pad6)"
+      (pins Z4_source_component_149-6)
+    )
+    (net "unconnected-(Z4_source_component_149-Pad7)"
+      (pins Z4_source_component_149-7)
+    )
+    (net "unconnected-(Z4_source_component_149-Pad9)"
+      (pins Z4_source_component_149-9)
+    )
+    (net "unconnected-(Z5_source_component_202-Pad10)"
+      (pins Z5_source_component_202-10)
+    )
+    (net "unconnected-(Z5_source_component_202-Pad6)"
+      (pins Z5_source_component_202-6)
+    )
+    (net "unconnected-(Z5_source_component_202-Pad7)"
+      (pins Z5_source_component_202-7)
+    )
+    (net "unconnected-(Z5_source_component_202-Pad9)"
+      (pins Z5_source_component_202-9)
+    )
+    (net "unconnected-(Z6_source_component_203-Pad10)"
+      (pins Z6_source_component_203-10)
+    )
+    (net "unconnected-(Z6_source_component_203-Pad6)"
+      (pins Z6_source_component_203-6)
+    )
+    (net "unconnected-(Z6_source_component_203-Pad7)"
+      (pins Z6_source_component_203-7)
+    )
+    (net "unconnected-(Z6_source_component_203-Pad9)"
+      (pins Z6_source_component_203-9)
+    )
+    (net "unconnected-(Z7_source_component_256-Pad10)"
+      (pins Z7_source_component_256-10)
+    )
+    (net "unconnected-(Z7_source_component_256-Pad6)"
+      (pins Z7_source_component_256-6)
+    )
+    (net "unconnected-(Z7_source_component_256-Pad7)"
+      (pins Z7_source_component_256-7)
+    )
+    (net "unconnected-(Z7_source_component_256-Pad9)"
+      (pins Z7_source_component_256-9)
+    )
+    (net "unconnected-(Z8_source_component_257-Pad10)"
+      (pins Z8_source_component_257-10)
+    )
+    (net "unconnected-(Z8_source_component_257-Pad6)"
+      (pins Z8_source_component_257-6)
+    )
+    (net "unconnected-(Z8_source_component_257-Pad7)"
+      (pins Z8_source_component_257-7)
+    )
+    (net "unconnected-(Z8_source_component_257-Pad9)"
+      (pins Z8_source_component_257-9)
+    )
+    (net "unconnected-(Z9_source_component_269-Pad10)"
+      (pins Z9_source_component_269-10)
+    )
+    (net "unconnected-(Z9_source_component_269-Pad6)"
+      (pins Z9_source_component_269-6)
+    )
+    (net "unconnected-(Z9_source_component_269-Pad7)"
+      (pins Z9_source_component_269-7)
+    )
+    (net "unconnected-(Z9_source_component_269-Pad9)"
+      (pins Z9_source_component_269-9)
+    )
+    (net "V12_source_net_15"
+      (pins L3_source_component_30-2 R6_source_component_31-1 C17_source_component_34-1 U1_source_component_35-5 U1_source_component_35-12 U1_source_component_35-15 U1_source_component_35-21 U1_source_component_35-28 U1_source_component_35-33 U1_source_component_35-43 U1_source_component_35-49 C18_source_component_36-1 C21_source_component_39-1 C22_source_component_40-1 C24_source_component_42-1 C25_source_component_43-1 C27_source_component_45-1 C28_source_component_46-1 C30_source_component_48-1 C32_source_component_50-1 U2_source_component_69-5 U2_source_component_69-12 U2_source_component_69-15 U2_source_component_69-21 U2_source_component_69-28 U2_source_component_69-33 U2_source_component_69-43 U2_source_component_69-49 C44_source_component_70-1 C47_source_component_73-1 C48_source_component_74-1 C50_source_component_76-1 C51_source_component_77-1 C53_source_component_79-1 C54_source_component_80-1 C56_source_component_82-1 C58_source_component_84-1)
+    )
+    (net "V33_source_net_12"
+      (pins L2_source_component_19-2 R4_source_component_21-1 C13_source_component_26-1 C14_source_component_27-1 C15_source_component_28-1 U7_source_component_29-1 U7_source_component_29-4 C16_source_component_33-1 U1_source_component_35-8 U1_source_component_35-9 U1_source_component_35-16 U1_source_component_35-31 U1_source_component_35-44 U1_source_component_35-55 C19_source_component_37-1 C20_source_component_38-1 C23_source_component_41-1 C26_source_component_44-1 C29_source_component_47-1 C31_source_component_49-1 C33_source_component_51-1 R10_source_component_62-1 U2_source_component_69-8 U2_source_component_69-9 U2_source_component_69-16 U2_source_component_69-31 U2_source_component_69-44 U2_source_component_69-55 C45_source_component_71-1 C46_source_component_72-1 C49_source_component_75-1 C52_source_component_78-1 C55_source_component_81-1 C57_source_component_83-1 C59_source_component_85-1 R16_source_component_96-1 U10_source_component_138-10 C92_source_component_140-1 U13_source_component_141-8 R27_source_component_143-1 C93_source_component_144-1 U11_source_component_150-10 C96_source_component_152-1 U14_source_component_153-6 C97_source_component_154-1 U21_source_component_164-2 U12_source_component_204-10 C119_source_component_206-1 U15_source_component_207-6 C120_source_component_208-1 U26_source_component_258-4 U26_source_component_258-6 U26_source_component_258-7 U26_source_component_258-8 R68_source_component_261-1 U28_source_component_266-3 C144_source_component_267-1 U27_source_component_271-4 U27_source_component_271-6 U27_source_component_271-7 U27_source_component_271-8 R72_source_component_274-1 U29_source_component_279-3 C148_source_component_280-1 U4_source_component_281-4 U4_source_component_281-5 U4_source_component_281-6 C149_source_component_282-1 C150_source_component_283-1 C151_source_component_284-1 C152_source_component_285-1 R74_source_component_286-1 R75_source_component_288-1 R76_source_component_289-1 R77_source_component_290-1 J8_source_component_291-1)
+    )
+    (net "V5_source_net_8"
+      (pins L1_source_component_8-2 R2_source_component_10-1 C6_source_component_15-1 C7_source_component_16-1 C8_source_component_17-1 U8_source_component_103-1 U9_source_component_104-1 C71_source_component_106-1 C74_source_component_109-1 U13_source_component_141-30 C94_source_component_145-1 U17_source_component_156-1 C98_source_component_159-1 U18_source_component_160-1 C99_source_component_163-1 U21_source_component_164-18 C102_source_component_171-1 U19_source_component_210-1 C121_source_component_213-1 U20_source_component_214-1 C122_source_component_217-1 U22_source_component_218-18 C125_source_component_225-1 U26_source_component_258-1 C141_source_component_262-1 C142_source_component_263-1 U27_source_component_271-1 C145_source_component_275-1 C146_source_component_276-1)
+    )
+    (net "VBDET_source_net_132"
+      (pins U13_source_component_141-5 R26_source_component_142-2)
+    )
+    (net "VIN_source_net_4"
+      (pins Q1_source_component_2-3 D1_source_component_4-2 D2_source_component_5-2 C1_source_component_6-1 U5_source_component_7-9 U5_source_component_7-10 U5_source_component_7-11 U5_source_component_7-12 C3_source_component_12-1 C4_source_component_13-1 C5_source_component_14-1 U6_source_component_18-9 U6_source_component_18-10 U6_source_component_18-11 U6_source_component_18-12 C10_source_component_23-1 C11_source_component_24-1 C12_source_component_25-1 U21_source_component_164-7 R33_source_component_168-1 C105_source_component_175-1 C106_source_component_176-1 C107_source_component_177-1 C108_source_component_178-1 U22_source_component_218-7 R52_source_component_222-1 C128_source_component_229-1 C129_source_component_230-1 C130_source_component_231-1 C131_source_component_232-1)
+    )
+    (net "WP_source_net_114"
+      (pins U3_source_component_111-28 J7_source_component_112-10)
+    )
+    (class "kicad_default" "" "A1BUS_source_net_212" "A1CTL_source_net_78" "A1DN_source_net_66" "A1DP_source_net_65" "A1HI_source_net_218" "A1I_source_net_219" "A1LO_source_net_217" "A1M_source_net_213" "A1OUT_source_net_216" "A1P_source_net_214" "A1RAWN_source_net_68" "A1RAWP_source_net_67" "A1RXN_source_net_70" "A1RXP_source_net_69" "A1STAT_source_net_215" "A1TXN_source_net_92" "A1TXP_source_net_91" "A2BUS_source_net_220" "A2CTL_source_net_77" "A2DN_source_net_72" "A2DP_source_net_71" "A2HI_source_net_226" "A2I_source_net_227" "A2LO_source_net_225" "A2M_source_net_221" "A2OUT_source_net_224" "A2P_source_net_222" "A2RAWN_source_net_74" "A2RAWP_source_net_73" "A2RXN_source_net_76" "A2RXP_source_net_75" "A2STAT_source_net_223" "A2TXN_source_net_94" "A2TXP_source_net_93" "BUCK0_source_net_5" "BUCK0BST_source_net_6" "BUCK0FB_source_net_7" "BUCK1_source_net_9" "BUCK1BST_source_net_10" "BUCK1FB_source_net_11" "C1A_source_net_151" "C1ADC_source_net_171" "C1B_source_net_150" "C1BIAS_source_net_149" "C1BT1_source_net_165" "C1BT2_source_net_164" "C1BUS_source_net_138" "C1CC1_source_net_139" "C1CC2_source_net_146" "C1COMP_source_net_163" "C1CTL_source_net_35" "C1CZ_source_net_166" "C1DIS_source_net_173" "C1DN_source_net_23" "C1DP_source_net_22" "C1DRAIN_source_net_172" "C1DVDT_source_net_169" "C1EN_source_net_167" "C1FSW_source_net_158" "C1ILIM_source_net_170" "C1OUT_source_net_161" "C1OV_source_net_168" "C1R1N_source_net_144" "C1R1P_source_net_143" "C1R2N_source_net_141" "C1R2P_source_net_142" "C1RAWN_source_net_25" "C1RAWP_source_net_24" "C1RXN_source_net_27" "C1RXP_source_net_26" "C1SB1_source_net_140" "C1SB2_source_net_145" "C1SEL_source_net_152" "C1SRC_source_net_162" "C1SW1_source_net_159" "C1SW2_source_net_160" "C1T1N_source_net_137" "C1T1P_source_net_136" "C1T2N_source_net_147" "C1T2P_source_net_148" "C1TXN_source_net_53" "C1TXP_source_net_52" "C1UV_source_net_157" "C1VA_source_net_153" "C1VAL_source_net_154" "C1VB_source_net_155" "C1VBL_source_net_156" "C2A_source_net_189" "C2ADC_source_net_209" "C2B_source_net_188" "C2BIAS_source_net_187" "C2BT1_source_net_203" "C2BT2_source_net_202" "C2BUS_source_net_176" "C2CC1_source_net_177" "C2CC2_source_net_184" "C2COMP_source_net_201" "C2CTL_source_net_34" "C2CZ_source_net_204" "C2DIS_source_net_211" "C2DN_source_net_29" "C2DP_source_net_28" "C2DRAIN_source_net_210" "C2DVDT_source_net_207" "C2EN_source_net_205" "C2FSW_source_net_196" "C2ILIM_source_net_208" "C2OUT_source_net_199" "C2OV_source_net_206" "C2R1N_source_net_182" "C2R1P_source_net_181" "C2R2N_source_net_179" "C2R2P_source_net_180" "C2RAWN_source_net_31" "C2RAWP_source_net_30" "C2RXN_source_net_33" "C2RXP_source_net_32" "C2SB1_source_net_178" "C2SB2_source_net_183" "C2SEL_source_net_190" "C2SRC_source_net_200" "C2SW1_source_net_197" "C2SW2_source_net_198" "C2T1N_source_net_175" "C2T1P_source_net_174" "C2T2N_source_net_185" "C2T2P_source_net_186" "C2TXN_source_net_55" "C2TXP_source_net_54" "C2UV_source_net_195" "C2VA_source_net_191" "C2VAL_source_net_192" "C2VB_source_net_193" "C2VBL_source_net_194" "CARD_source_net_113" "CAS_CT_source_net_96" "CAS5_source_net_95" "CASCTL_source_net_36" "CASDN_source_net_17" "CASDP_source_net_16" "CASRAWN_source_net_19" "CASRAWP_source_net_18" "CASRETN_source_net_85" "CASRETP_source_net_84" "CASRXN_source_net_21" "CASRXP_source_net_20" "CASTXN_source_net_51" "CASTXP_source_net_50" "CD_source_net_115" "CORE_FB_source_net_14" "CORE_SW_source_net_13" "DIR_source_net_133" "FAULTN_source_net_129" "FUSED_source_net_2" "GL12_source_net_101" "GL33_source_net_104" "GLRAWN_source_net_99" "GLRAWP_source_net_100" "GLTERM_source_net_105" "GLXI_source_net_102" "GLXO_source_net_103" "GND_source_net_0" "H1BC_source_net_38" "H1BIAS_source_net_49" "H1DET_source_net_37" "H1NR_source_net_39" "H1RST_source_net_40" "H1XI_source_net_48" "H1XO_source_net_47" "H2BC_source_net_81" "H2BIAS_source_net_88" "H2DET_source_net_80" "H2NR_source_net_82" "H2RST_source_net_83" "H2XI_source_net_87" "H2XO_source_net_86" "HOST_VBUS_source_net_58" "JACK_source_net_1" "L_A1_source_net_243" "L_A2_source_net_244" "L_C1_source_net_245" "L_C2_source_net_247" "L_FAULT_source_net_241" "L_PC_source_net_242" "L_PD1_source_net_246" "L_PD2_source_net_248" "L_PWR_source_net_240" "LED_A1_source_net_232" "LED_A2_source_net_235" "LED_C1_source_net_236" "LED_C2_source_net_237" "LED_FAULT_source_net_229" "LED_PC_source_net_230" "LED_PD1_source_net_238" "LED_PD2_source_net_239" "LED_PWR_source_net_228" "NRST_source_net_231" "PCA_source_net_131" "PCB_source_net_130" "PCBIAS_source_net_128" "PCCC1_source_net_118" "PCCC2_source_net_125" "PCDN_source_net_42" "PCDP_source_net_41" "PCR1N_source_net_123" "PCR1P_source_net_122" "PCR2N_source_net_120" "PCR2P_source_net_121" "PCRAWN_source_net_44" "PCRAWP_source_net_43" "PCRXN_source_net_46" "PCRXP_source_net_45" "PCSB1_source_net_119" "PCSB2_source_net_124" "PCT1N_source_net_117" "PCT1P_source_net_116" "PCT2N_source_net_126" "PCT2P_source_net_127" "PCTXN_source_net_57" "PCTXP_source_net_56" "REV_GATE_source_net_3" "SCL_source_net_135" "SD_CT_source_net_97" "SD0_source_net_107" "SD1_source_net_106" "SD2_source_net_111" "SD3_source_net_110" "SD5_source_net_98" "SDA_source_net_134" "SDCLK_source_net_108" "SDCMD_source_net_109" "SDCTL_source_net_79" "SDDN_source_net_60" "SDDP_source_net_59" "SDRAWN_source_net_62" "SDRAWP_source_net_61" "SDRXN_source_net_64" "SDRXP_source_net_63" "SDTXN_source_net_90" "SDTXP_source_net_89" "SWCLK_source_net_234" "SWDIO_source_net_233" "UHS_source_net_112" "unconnected-(U1_source_component_35-Pad10)" "unconnected-(U1_source_component_35-Pad11)" "unconnected-(U1_source_component_35-Pad13)" "unconnected-(U1_source_component_35-Pad14)" "unconnected-(U1_source_component_35-Pad35)" "unconnected-(U1_source_component_35-Pad38)" "unconnected-(U1_source_component_35-Pad39)" "unconnected-(U10_source_component_138-Pad14)" "unconnected-(U10_source_component_138-Pad15)" "unconnected-(U10_source_component_138-Pad16)" "unconnected-(U10_source_component_138-Pad17)" "unconnected-(U11_source_component_150-Pad14)" "unconnected-(U11_source_component_150-Pad15)" "unconnected-(U11_source_component_150-Pad16)" "unconnected-(U11_source_component_150-Pad17)" "unconnected-(U12_source_component_204-Pad14)" "unconnected-(U12_source_component_204-Pad15)" "unconnected-(U12_source_component_204-Pad16)" "unconnected-(U12_source_component_204-Pad17)" "unconnected-(U13_source_component_141-Pad23)" "unconnected-(U13_source_component_141-Pad27)" "unconnected-(U14_source_component_153-Pad1)" "unconnected-(U14_source_component_153-Pad10)" "unconnected-(U15_source_component_207-Pad1)" "unconnected-(U15_source_component_207-Pad10)" "unconnected-(U2_source_component_69-Pad10)" "unconnected-(U2_source_component_69-Pad11)" "unconnected-(U2_source_component_69-Pad13)" "unconnected-(U2_source_component_69-Pad14)" "unconnected-(U2_source_component_69-Pad35)" "unconnected-(U2_source_component_69-Pad38)" "unconnected-(U2_source_component_69-Pad39)" "unconnected-(U21_source_component_164-Pad16)" "unconnected-(U22_source_component_218-Pad16)" "unconnected-(U24_source_component_185-Pad10)" "unconnected-(U24_source_component_185-Pad3)" "unconnected-(U25_source_component_239-Pad10)" "unconnected-(U25_source_component_239-Pad3)" "unconnected-(U3_source_component_111-Pad10)" "unconnected-(U3_source_component_111-Pad11)" "unconnected-(U3_source_component_111-Pad12)" "unconnected-(U3_source_component_111-Pad13)" "unconnected-(U3_source_component_111-Pad14)" "unconnected-(U4_source_component_281-Pad29)" "unconnected-(U4_source_component_281-Pad32)" "unconnected-(U4_source_component_281-Pad39)" "unconnected-(U4_source_component_281-Pad41)" "unconnected-(U4_source_component_281-Pad48)" "unconnected-(U5_source_component_7-Pad5)" "unconnected-(U5_source_component_7-Pad6)" "unconnected-(U6_source_component_18-Pad5)" "unconnected-(U6_source_component_18-Pad6)" "unconnected-(Z1_source_component_136-Pad10)" "unconnected-(Z1_source_component_136-Pad6)" "unconnected-(Z1_source_component_136-Pad7)" "unconnected-(Z1_source_component_136-Pad9)" "unconnected-(Z10_source_component_270-Pad10)" "unconnected-(Z10_source_component_270-Pad6)" "unconnected-(Z10_source_component_270-Pad7)" "unconnected-(Z10_source_component_270-Pad9)" "unconnected-(Z2_source_component_137-Pad10)" "unconnected-(Z2_source_component_137-Pad6)" "unconnected-(Z2_source_component_137-Pad7)" "unconnected-(Z2_source_component_137-Pad9)" "unconnected-(Z3_source_component_148-Pad10)" "unconnected-(Z3_source_component_148-Pad6)" "unconnected-(Z3_source_component_148-Pad7)" "unconnected-(Z3_source_component_148-Pad9)" "unconnected-(Z4_source_component_149-Pad10)" "unconnected-(Z4_source_component_149-Pad6)" "unconnected-(Z4_source_component_149-Pad7)" "unconnected-(Z4_source_component_149-Pad9)" "unconnected-(Z5_source_component_202-Pad10)" "unconnected-(Z5_source_component_202-Pad6)" "unconnected-(Z5_source_component_202-Pad7)" "unconnected-(Z5_source_component_202-Pad9)" "unconnected-(Z6_source_component_203-Pad10)" "unconnected-(Z6_source_component_203-Pad6)" "unconnected-(Z6_source_component_203-Pad7)" "unconnected-(Z6_source_component_203-Pad9)" "unconnected-(Z7_source_component_256-Pad10)" "unconnected-(Z7_source_component_256-Pad6)" "unconnected-(Z7_source_component_256-Pad7)" "unconnected-(Z7_source_component_256-Pad9)" "unconnected-(Z8_source_component_257-Pad10)" "unconnected-(Z8_source_component_257-Pad6)" "unconnected-(Z8_source_component_257-Pad7)" "unconnected-(Z8_source_component_257-Pad9)" "unconnected-(Z9_source_component_269-Pad10)" "unconnected-(Z9_source_component_269-Pad6)" "unconnected-(Z9_source_component_269-Pad7)" "unconnected-(Z9_source_component_269-Pad9)" "V12_source_net_15" "V33_source_net_12" "V5_source_net_8" "VBDET_source_net_132" "VIN_source_net_4" "WP_source_net_114"
+      (circuit
+        (use_via "Via[0-3]_600:300_um")
+      )
+      (rule
+        (width 150)
+        (clearance 150)
+      )
+    )
+  )
+  (wiring
+  )
+)

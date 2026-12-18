@@ -1,0 +1,3990 @@
+Errors: 0
+Warnings: 0
+
+Readable Netlist:
+COMPONENTS:
+ - J1: PJ-063AH
+ - F1: F1, source_component
+ - Q1: IPD90P04P4L-04-VB
+ - R1: 15kΩ resistor
+ - D1: D1, source_component
+ - D2: D2, source_component
+ - C1: 47uF capacitor
+ - U5: LMR51450SDRRR
+ - L1: L1, source_component
+ - C2: 100nF capacitor
+ - R2: 100kΩ resistor
+ - R3: 18.7kΩ resistor
+ - C3: 10uF capacitor
+ - C4: 10uF capacitor
+ - C5: 100nF capacitor
+ - C6: 22uF capacitor
+ - C7: 22uF capacitor
+ - C8: 22uF capacitor
+ - U6: LMR51450SDRRR
+ - L2: L2, source_component
+ - C9: 100nF capacitor
+ - R4: 100kΩ resistor
+ - R5: 32kΩ resistor
+ - C10: 10uF capacitor
+ - C11: 10uF capacitor
+ - C12: 100nF capacitor
+ - C13: 22uF capacitor
+ - C14: 22uF capacitor
+ - C15: 22uF capacitor
+ - U7: TLV62569DBVR
+ - L3: L3, source_component
+ - R6: 100kΩ resistor
+ - R7: 100kΩ resistor
+ - C16: 10uF capacitor
+ - C17: 22uF capacitor
+ - U1: USB5744-I/2G
+ - C18: 100nF capacitor
+ - C19: 100nF capacitor
+ - C20: 100nF capacitor
+ - C21: 100nF capacitor
+ - C22: 100nF capacitor
+ - C23: 100nF capacitor
+ - C24: 100nF capacitor
+ - C25: 100nF capacitor
+ - C26: 100nF capacitor
+ - C27: 100nF capacitor
+ - C28: 100nF capacitor
+ - C29: 100nF capacitor
+ - C30: 100nF capacitor
+ - C31: 100nF capacitor
+ - C32: 4.7uF capacitor
+ - C33: 4.7uF capacitor
+ - C34: 100nF capacitor
+ - C35: 100nF capacitor
+ - C36: 100nF capacitor
+ - C37: 100nF capacitor
+ - C38: 100nF capacitor
+ - C39: 100nF capacitor
+ - C40: 100nF capacitor
+ - C41: 100nF capacitor
+ - R8: 12kΩ resistor
+ - R9: 200kΩ resistor
+ - R10: 200kΩ resistor
+ - R11: 49.9kΩ resistor
+ - R12: 100kΩ resistor
+ - R13: 10kΩ resistor
+ - Y1: 25MHz CL10pF 20ppm
+ - C42: 15pF capacitor
+ - C43: 15pF capacitor
+ - U2: USB5744-I/2G
+ - C44: 100nF capacitor
+ - C45: 100nF capacitor
+ - C46: 100nF capacitor
+ - C47: 100nF capacitor
+ - C48: 100nF capacitor
+ - C49: 100nF capacitor
+ - C50: 100nF capacitor
+ - C51: 100nF capacitor
+ - C52: 100nF capacitor
+ - C53: 100nF capacitor
+ - C54: 100nF capacitor
+ - C55: 100nF capacitor
+ - C56: 100nF capacitor
+ - C57: 100nF capacitor
+ - C58: 4.7uF capacitor
+ - C59: 4.7uF capacitor
+ - C60: 100nF capacitor
+ - C61: 100nF capacitor
+ - C62: 100nF capacitor
+ - C63: 100nF capacitor
+ - C64: 100nF capacitor
+ - C65: 100nF capacitor
+ - C66: 100nF capacitor
+ - C67: 100nF capacitor
+ - R14: 12kΩ resistor
+ - R15: 200kΩ resistor
+ - R16: 200kΩ resistor
+ - R17: 49.9kΩ resistor
+ - R18: 100kΩ resistor
+ - R19: 10kΩ resistor
+ - Y2: 25MHz CL10pF 20ppm
+ - C68: 15pF capacitor
+ - C69: 15pF capacitor
+ - U8: TPS22918DBVR
+ - U9: TPS22918DBVR
+ - C70: 1nF capacitor
+ - C71: 1uF capacitor
+ - C72: 1uF capacitor
+ - C73: 1nF capacitor
+ - C74: 1uF capacitor
+ - C75: 1uF capacitor
+ - U3: GL3224-OIY04
+ - J7: DM1AA-SF-PEJ(82)
+ - C76: 100nF capacitor
+ - C77: 100nF capacitor
+ - Y3: 25MHz CL10pF 20ppm
+ - C78: 15pF capacitor
+ - C79: 15pF capacitor
+ - C80: 100nF capacitor
+ - C81: 100nF capacitor
+ - C82: 100nF capacitor
+ - C83: 100nF capacitor
+ - C84: 100nF capacitor
+ - C85: 100nF capacitor
+ - R20: 680Ω resistor
+ - C86: 4.7uF capacitor
+ - C87: 4.7uF capacitor
+ - C88: 4.7uF capacitor
+ - C89: 4.7uF capacitor
+ - C90: 4.7uF capacitor
+ - R21: 47kΩ resistor
+ - R22: 47kΩ resistor
+ - R23: 47kΩ resistor
+ - R24: 47kΩ resistor
+ - R25: 47kΩ resistor
+ - J2: 105450-0101
+ - Z1: TPD4E02B04DQAR
+ - Z2: TPD4E02B04DQAR
+ - U10: TPD6S300RUKR
+ - C91: 100nF capacitor
+ - C92: 1uF capacitor
+ - U13: HD3SS3220IRNHR
+ - R26: 900kΩ resistor
+ - R27: 200kΩ resistor
+ - C93: 100nF capacitor
+ - C94: 1uF capacitor
+ - D3: D3, source_component
+ - J5: 105450-0101
+ - Z3: TPD4E02B04DQAR
+ - Z4: TPD4E02B04DQAR
+ - U11: TPD6S300RUKR
+ - C95: 100nF capacitor
+ - C96: 1uF capacitor
+ - U14: HD3SS3212IRKSR
+ - C97: 100nF capacitor
+ - R28: 100kΩ resistor
+ - U17: TPS2553DBVR
+ - R29: 82kΩ resistor
+ - R30: 47kΩ resistor
+ - C98: 1uF capacitor
+ - U18: TPS2553DBVR
+ - R31: 82kΩ resistor
+ - R32: 47kΩ resistor
+ - C99: 1uF capacitor
+ - U21: TPS55289RYQR
+ - L4: L4, source_component
+ - C100: 100nF capacitor
+ - C101: 100nF capacitor
+ - R33: 150kΩ resistor
+ - R34: 10kΩ resistor
+ - R35: 49.9kΩ resistor
+ - C102: 10uF capacitor
+ - R36: 10kΩ resistor
+ - C103: 4.7nF capacitor
+ - C104: 47pF capacitor
+ - C105: 10uF capacitor
+ - C106: 10uF capacitor
+ - C107: 10uF capacitor
+ - C108: 100nF capacitor
+ - C109: 100nF capacitor
+ - C110: 22uF capacitor
+ - C111: 22uF capacitor
+ - C112: 22uF capacitor
+ - C113: 22uF capacitor
+ - R37: 10mΩ resistor
+ - U24: TPS259470ARPWR
+ - R38: 47kΩ resistor
+ - R39: 174kΩ resistor
+ - R40: 10kΩ resistor
+ - R41: 909Ω resistor
+ - C114: 1nF capacitor
+ - C115: 10uF capacitor
+ - C116: 10uF capacitor
+ - R42: 100kΩ resistor
+ - R43: 15kΩ resistor
+ - C117: 1nF capacitor
+ - R44: 330Ω resistor
+ - Q2: 2N7002
+ - R45: 47kΩ resistor
+ - R46: 100kΩ resistor
+ - D4: D4, source_component
+ - J6: 105450-0101
+ - Z5: TPD4E02B04DQAR
+ - Z6: TPD4E02B04DQAR
+ - U12: TPD6S300RUKR
+ - C118: 100nF capacitor
+ - C119: 1uF capacitor
+ - U15: HD3SS3212IRKSR
+ - C120: 100nF capacitor
+ - R47: 100kΩ resistor
+ - U19: TPS2553DBVR
+ - R48: 82kΩ resistor
+ - R49: 47kΩ resistor
+ - C121: 1uF capacitor
+ - U20: TPS2553DBVR
+ - R50: 82kΩ resistor
+ - R51: 47kΩ resistor
+ - C122: 1uF capacitor
+ - U22: TPS55289RYQR
+ - L5: L5, source_component
+ - C123: 100nF capacitor
+ - C124: 100nF capacitor
+ - R52: 150kΩ resistor
+ - R53: 10kΩ resistor
+ - R54: 49.9kΩ resistor
+ - C125: 10uF capacitor
+ - R55: 10kΩ resistor
+ - C126: 4.7nF capacitor
+ - C127: 47pF capacitor
+ - C128: 10uF capacitor
+ - C129: 10uF capacitor
+ - C130: 10uF capacitor
+ - C131: 100nF capacitor
+ - C132: 100nF capacitor
+ - C133: 22uF capacitor
+ - C134: 22uF capacitor
+ - C135: 22uF capacitor
+ - C136: 22uF capacitor
+ - R56: 10mΩ resistor
+ - U25: TPS259470ARPWR
+ - R57: 47kΩ resistor
+ - R58: 174kΩ resistor
+ - R59: 10kΩ resistor
+ - R60: 909Ω resistor
+ - C137: 1nF capacitor
+ - C138: 10uF capacitor
+ - C139: 10uF capacitor
+ - R61: 100kΩ resistor
+ - R62: 15kΩ resistor
+ - C140: 1nF capacitor
+ - R63: 330Ω resistor
+ - Q3: 2N7002
+ - R64: 47kΩ resistor
+ - R65: 100kΩ resistor
+ - D5: D5, source_component
+ - J3: HC-USB3.0-L168-WP
+ - Z7: TPD4E02B04DQAR
+ - Z8: TPD4E02B04DQAR
+ - U26: TPS2546RTER
+ - R66: 27.4kΩ resistor
+ - R67: 80.6kΩ resistor
+ - R68: 10kΩ resistor
+ - C141: 1uF capacitor
+ - C142: 10uF capacitor
+ - R69: 30mΩ resistor
+ - C143: 150uF capacitor
+ - U28: INA190A2IDCKR
+ - C144: 100nF capacitor
+ - J4: HC-USB3.0-L168-WP
+ - Z9: TPD4E02B04DQAR
+ - Z10: TPD4E02B04DQAR
+ - U27: TPS2546RTER
+ - R70: 27.4kΩ resistor
+ - R71: 80.6kΩ resistor
+ - R72: 10kΩ resistor
+ - C145: 1uF capacitor
+ - C146: 10uF capacitor
+ - R73: 30mΩ resistor
+ - C147: 150uF capacitor
+ - U29: INA190A2IDCKR
+ - C148: 100nF capacitor
+ - U4: STM32G0B1CBT6
+ - C149: 100nF capacitor
+ - C150: 100nF capacitor
+ - C151: 100nF capacitor
+ - C152: 4.7uF capacitor
+ - R74: 10kΩ resistor
+ - C153: 100nF capacitor
+ - R75: 2.2kΩ resistor
+ - R76: 2.2kΩ resistor
+ - R77: 2.2kΩ resistor
+ - J8: SWD 1x5 2.54mm
+ - R78: 1kΩ resistor
+ - D6: D6, source_component
+ - R79: 1kΩ resistor
+ - D7: D7, source_component
+ - R80: 1kΩ resistor
+ - D8: D8, source_component
+ - R81: 470Ω resistor
+ - D9: D9, source_component
+ - R82: 470Ω resistor
+ - D10: D10, source_component
+ - R83: 470Ω resistor
+ - D11: D11, source_component
+ - R84: 470Ω resistor
+ - D12: D12, source_component
+ - R85: 470Ω resistor
+ - D13: D13, source_component
+ - R86: 470Ω resistor
+ - D14: D14, source_component
+
+NET: JACK
+  - F1 pin1
+  - J1 P1_3
+
+NET: FUSED
+  - Q1 D_2
+  - F1 pin2
+
+NET: REV_GATE
+  - D1 pin1
+  - R1 pin1
+  - Q1 G_1
+
+NET: BUCK0BST
+  - C2 pin1
+  - U5 BOOT_4
+
+NET: BUCK0
+  - C2 pin2
+  - L1 pin1 (+)
+  - U5 SW_3
+  - U5 SW_2
+  - U5 SW_1
+
+NET: BUCK0FB
+  - R3 pin1
+  - R2 pin2
+  - U5 FB_7
+
+NET: BUCK1BST
+  - C9 pin1
+  - U6 BOOT_4
+
+NET: BUCK1
+  - C9 pin2
+  - L2 pin1 (+)
+  - U6 SW_3
+  - U6 SW_2
+  - U6 SW_1
+
+NET: BUCK1FB
+  - R5 pin1
+  - R4 pin2
+  - U6 FB_7
+
+NET: CORE_SW
+  - L3 pin1 (+)
+  - U7 SW_3
+
+NET: CORE_FB
+  - R7 pin1
+  - R6 pin2
+  - U7 FB_5
+
+NET: CASRAWP
+  - C34 pin1
+  - U1 USB3DN_TXDP1_3
+
+NET: CASRAWN
+  - C35 pin1
+  - U1 USB3DN_TXDM1_4
+
+NET: C1RAWP
+  - C36 pin1
+  - U1 USB3DN_TXDP3_19
+
+NET: C1RAWN
+  - C37 pin1
+  - U1 USB3DN_TXDM3_20
+
+NET: C2RAWP
+  - C38 pin1
+  - U1 USB3DN_TXDP4_26
+
+NET: C2RAWN
+  - C39 pin1
+  - U1 USB3DN_TXDM4_27
+
+NET: PCRAWP
+  - C40 pin1
+  - U1 USB3UP_TXDP_47
+
+NET: PCRAWN
+  - C41 pin1
+  - U1 USB3UP_TXDM_48
+
+NET: H1BIAS
+  - R8 pin1
+  - U1 RBIAS_56
+
+NET: H1BC
+  - R9 pin1
+  - U1 SPI_DI_40
+
+NET: H1NR
+  - R10 pin2
+  - U1 SPI_CE_N_41
+
+NET: H1DET
+  - R12 pin1
+  - R11 pin2
+  - U1 VBUS_DET_37
+
+NET: H1XI
+  - C42 pin1
+  - Y1 P1_1
+  - U1 XTALI_54
+
+NET: H1XO
+  - C43 pin1
+  - Y1 P3_3
+  - U1 XTALO_53
+
+NET: CASDP
+  - U2 USB2UP_DP_45
+  - U1 USB2DN_DP1_1
+
+NET: CASDN
+  - U2 USB2UP_DM_46
+  - U1 USB2DN_DM1_2
+
+NET: CASTXP
+  - U2 USB3UP_RXDP_50
+  - C34 pin2
+
+NET: CASTXN
+  - U2 USB3UP_RXDM_51
+  - C35 pin2
+
+NET: V12
+  - C58 pin1
+  - C56 pin1
+  - C54 pin1
+  - C53 pin1
+  - C51 pin1
+  - C50 pin1
+  - C48 pin1
+  - C47 pin1
+  - C44 pin1
+  - U2 VDD12_49
+  - U2 VDD12_43
+  - U2 VDD12_33
+  - U2 VDD12_28
+  - U2 VDD12_21
+  - U2 VDD12_15
+  - U2 VDD12_12
+  - U2 VDD12_5
+  - C32 pin1
+  - C30 pin1
+  - C28 pin1
+  - C27 pin1
+  - C25 pin1
+  - C24 pin1
+  - C22 pin1
+  - C21 pin1
+  - C18 pin1
+  - U1 VDD12_49
+  - U1 VDD12_43
+  - U1 VDD12_33
+  - U1 VDD12_28
+  - U1 VDD12_21
+  - U1 VDD12_15
+  - U1 VDD12_12
+  - U1 VDD12_5
+  - C17 pin1
+  - R6 pin1
+  - L3 pin2 (-)
+
+NET: SDRAWP
+  - C60 pin1
+  - U2 USB3DN_TXDP1_3
+
+NET: SDRAWN
+  - C61 pin1
+  - U2 USB3DN_TXDM1_4
+
+NET: A1RAWP
+  - C62 pin1
+  - U2 USB3DN_TXDP3_19
+
+NET: A1RAWN
+  - C63 pin1
+  - U2 USB3DN_TXDM3_20
+
+NET: A2RAWP
+  - C64 pin1
+  - U2 USB3DN_TXDP4_26
+
+NET: A2RAWN
+  - C65 pin1
+  - U2 USB3DN_TXDM4_27
+
+NET: CASRETP
+  - C66 pin1
+  - U2 USB3UP_TXDP_47
+
+NET: CASRXP
+  - C66 pin2
+  - U1 USB3DN_RXDP1_6
+
+NET: CASRETN
+  - C67 pin1
+  - U2 USB3UP_TXDM_48
+
+NET: CASRXN
+  - C67 pin2
+  - U1 USB3DN_RXDM1_7
+
+NET: H2BIAS
+  - R14 pin1
+  - U2 RBIAS_56
+
+NET: H2BC
+  - R15 pin1
+  - U2 SPI_DI_40
+
+NET: H2NR
+  - R16 pin2
+  - U2 SPI_CE_N_41
+
+NET: H2DET
+  - R18 pin1
+  - R17 pin2
+  - U2 VBUS_DET_37
+
+NET: H2XI
+  - C68 pin1
+  - Y2 P1_1
+  - U2 XTALI_54
+
+NET: H2XO
+  - C69 pin1
+  - Y2 P3_3
+  - U2 XTALO_53
+
+NET: CASCTL
+  - U8 ON_3
+  - U1 PRT_CTL1_36
+
+NET: SDCTL
+  - U9 ON_3
+  - U2 PRT_CTL1_36
+
+NET: CAS_CT
+  - C70 pin1
+  - U8 CT_4
+
+NET: CAS5
+  - C72 pin1
+  - U8 VOUT_6
+  - U8 QOD_5
+  - R17 pin1
+
+NET: SD_CT
+  - C73 pin1
+  - U9 CT_4
+
+NET: SDTXN
+  - U3 RXN_4
+  - C61 pin2
+
+NET: SDTXP
+  - U3 RXP_5
+  - C60 pin2
+
+NET: SDDN
+  - U3 DM_31
+  - U2 USB2DN_DM1_2
+
+NET: SDDP
+  - U3 DP_32
+  - U2 USB2DN_DP1_1
+
+NET: SDCLK
+  - J7 P5_5
+  - U3 SD_CK_20
+
+NET: WP
+  - J7 P10_10
+  - U3 SD_WP_28
+
+NET: CD
+  - J7 P12_12
+  - U3 SD_CDZ_29
+
+NET: GLRAWP
+  - C76 pin1
+  - U3 TXP_2
+
+NET: SDRXP
+  - C76 pin2
+  - U2 USB3DN_RXDP1_6
+
+NET: GLRAWN
+  - C77 pin1
+  - U3 TXN_1
+
+NET: SDRXN
+  - C77 pin2
+  - U2 USB3DN_RXDM1_7
+
+NET: GLXI
+  - C78 pin1
+  - Y3 P1_1
+  - U3 X1_6
+
+NET: GLXO
+  - C79 pin1
+  - Y3 P3_3
+  - U3 X2_7
+
+NET: GLTERM
+  - R20 pin1
+  - U3 RTERM_9
+
+NET: GL33
+  - C86 pin1
+  - C85 pin1
+  - C84 pin1
+  - C82 pin1
+  - C81 pin1
+  - U3 AVDD33_30
+  - U3 DVDD33_25
+  - U3 DVDD33_16
+  - U3 AVDD33_8
+
+NET: GL12
+  - C87 pin1
+  - C83 pin1
+  - C80 pin1
+  - U3 DVDD12_17
+  - U3 AVDD12_3
+
+NET: SD5
+  - C89 pin1
+  - U3 VBUS_15
+  - C75 pin1
+  - U9 VOUT_6
+  - U9 QOD_5
+
+NET: CARD
+  - C90 pin1
+  - J7 P4_4
+  - U3 SD_VCC_26
+
+NET: SD0
+  - R21 pin2
+  - J7 P7_7
+  - U3 SD_D0_19
+
+NET: SD1
+  - R22 pin2
+  - J7 P8_8
+  - U3 SD_D1_18
+
+NET: SD2
+  - R23 pin2
+  - J7 P9_9
+  - U3 SD_D2_23
+
+NET: SD3
+  - R24 pin2
+  - J7 P1_1
+  - U3 SD_D3_22
+
+NET: UHS
+  - R25 pin1
+  - R24 pin1
+  - R23 pin1
+  - R22 pin1
+  - R21 pin1
+  - C88 pin1
+  - U3 VUHSI_24
+
+NET: SDCMD
+  - R25 pin2
+  - J7 P2_2
+  - U3 SD_CM_21
+
+NET: PCSB1
+  - U10 C_SBU1_1
+  - J2 SBU1_12
+
+NET: PCSB2
+  - U10 C_SBU2_2
+  - J2 SBU2_21
+
+NET: PCCC1
+  - U10 C_CC1_4
+  - J2 CC1_9
+
+NET: PCCC2
+  - U10 C_CC2_5
+  - J2 CC2_24
+
+NET: PCDN
+  - U10 D2_19
+  - J2 D__22
+  - J2 D__11
+  - U1 USB2UP_DM_46
+
+NET: PCDP
+  - U10 D1_20
+  - J2 D__23
+  - J2 D__10
+  - U1 USB2UP_DP_45
+
+NET: PCBIAS
+  - C91 pin1
+  - U10 VBIAS_3
+
+NET: PCB
+  - U13 CC2_1
+  - U10 CC2_11
+
+NET: PCA
+  - U13 CC1_2
+  - U10 CC1_12
+
+NET: PCTXP
+  - U13 TXp_6
+  - C40 pin2
+
+NET: PCTXN
+  - U13 TXn_7
+  - C41 pin2
+
+NET: PCRXP
+  - U13 RXp_9
+  - U1 USB3UP_RXDP_50
+
+NET: PCRXN
+  - U13 RXn_10
+  - U1 USB3UP_RXDM_51
+
+NET: PCR1N
+  - U13 RX1n_14
+  - Z1 IO4_5
+  - J2 RX1__19
+
+NET: PCR1P
+  - U13 RX1p_15
+  - Z1 IO3_4
+  - J2 RX1__18
+
+NET: PCT1N
+  - U13 TX1n_16
+  - Z1 IO2_2
+  - J2 TX1__7
+
+NET: PCT1P
+  - U13 TX1p_17
+  - Z1 IO1_1
+  - J2 TX1__6
+
+NET: PCR2N
+  - U13 RX2n_18
+  - Z2 IO4_5
+  - J2 RX2__14
+
+NET: PCR2P
+  - U13 RX2p_19
+  - Z2 IO3_4
+  - J2 RX2__15
+
+NET: PCT2N
+  - U13 TX2n_20
+  - Z2 IO2_2
+  - J2 TX2__26
+
+NET: PCT2P
+  - U13 TX2p_21
+  - Z2 IO1_1
+  - J2 TX2__27
+
+NET: VBDET
+  - R26 pin2
+  - U13 VBUS_DET_5
+
+NET: DIR
+  - R27 pin2
+  - U13 DIR_11
+
+NET: HOST_VBUS
+  - D3 pin2
+  - R26 pin1
+  - J2 VBUS_25
+  - J2 VBUS_20
+  - J2 VBUS_13
+  - J2 VBUS_8
+  - R11 pin1
+
+NET: C1SB1
+  - U11 C_SBU1_1
+  - J5 SBU1_12
+
+NET: C1SB2
+  - U11 C_SBU2_2
+  - J5 SBU2_21
+
+NET: C1CC1
+  - U11 C_CC1_4
+  - J5 CC1_9
+
+NET: C1CC2
+  - U11 C_CC2_5
+  - J5 CC2_24
+
+NET: C1DN
+  - U11 D2_19
+  - J5 D__22
+  - J5 D__11
+  - U1 USB2DN_DM3_18
+
+NET: C1DP
+  - U11 D1_20
+  - J5 D__23
+  - J5 D__10
+  - U1 USB2DN_DP3_17
+
+NET: C1BIAS
+  - C95 pin1
+  - U11 VBIAS_3
+
+NET: C1RXP
+  - U14 A0p_3
+  - U1 USB3DN_RXDP3_22
+
+NET: C1RXN
+  - U14 A0n_4
+  - U1 USB3DN_RXDM3_23
+
+NET: C1TXP
+  - U14 A1p_7
+  - C36 pin2
+
+NET: C1TXN
+  - U14 A1n_8
+  - C37 pin2
+
+NET: C1T2N
+  - U14 C1N_12
+  - Z4 IO2_2
+  - J5 TX2__26
+
+NET: C1T2P
+  - U14 C1P_13
+  - Z4 IO1_1
+  - J5 TX2__27
+
+NET: C1R2N
+  - U14 C0N_14
+  - Z4 IO4_5
+  - J5 RX2__14
+
+NET: C1R2P
+  - U14 C0P_15
+  - Z4 IO3_4
+  - J5 RX2__15
+
+NET: C1T1N
+  - U14 B1N_16
+  - Z3 IO2_2
+  - J5 TX1__7
+
+NET: C1T1P
+  - U14 B1P_17
+  - Z3 IO1_1
+  - J5 TX1__6
+
+NET: C1R1N
+  - U14 B0N_18
+  - Z3 IO4_5
+  - J5 RX1__19
+
+NET: C1R1P
+  - U14 B0P_19
+  - Z3 IO3_4
+  - J5 RX1__18
+
+NET: C1VAL
+  - R29 pin1
+  - U17 ILIM_5
+
+NET: C1VBL
+  - R31 pin1
+  - U18 ILIM_5
+
+NET: C1BT1
+  - C100 pin1
+  - U21 BOOT1_20
+
+NET: C1SW1
+  - C100 pin2
+  - L4 pin1 (+)
+  - U21 SW1_8
+
+NET: C1BT2
+  - C101 pin1
+  - U21 BOOT2_19
+
+NET: C1SW2
+  - C101 pin2
+  - L4 pin2 (-)
+  - U21 SW2_10
+
+NET: C1UV
+  - R34 pin1
+  - R33 pin2
+  - U21 EN_1
+
+NET: C1FSW
+  - R35 pin1
+  - U21 FSW_6
+
+NET: C1CZ
+  - C103 pin1
+  - R36 pin2
+
+NET: C1COMP
+  - C104 pin1
+  - R36 pin1
+  - U21 COMP_15
+
+NET: C1OUT
+  - R37 pin1
+  - C113 pin1
+  - C112 pin1
+  - C111 pin1
+  - C110 pin1
+  - C109 pin1
+  - U21 ISP_12
+  - U21 VOUT_11
+
+NET: C1OV
+  - R40 pin1
+  - R39 pin2
+  - U24 OVLO_2
+
+NET: C1ILIM
+  - R41 pin1
+  - U24 ILM_9
+
+NET: C1DVDT
+  - C114 pin1
+  - U24 DVDT_7
+
+NET: C1SRC
+  - C115 pin1
+  - R39 pin1
+  - U24 IN_5
+  - R37 pin2
+  - U21 ISN_13
+
+NET: C1DRAIN
+  - Q2 D_3
+  - R44 pin2
+
+NET: C1BUS
+  - D4 pin2
+  - R46 pin1
+  - R44 pin1
+  - R42 pin1
+  - C116 pin1
+  - U24 OUT_6
+  - J5 VBUS_25
+  - J5 VBUS_20
+  - J5 VBUS_13
+  - J5 VBUS_8
+
+NET: C2SB1
+  - U12 C_SBU1_1
+  - J6 SBU1_12
+
+NET: C2SB2
+  - U12 C_SBU2_2
+  - J6 SBU2_21
+
+NET: C2CC1
+  - U12 C_CC1_4
+  - J6 CC1_9
+
+NET: C2CC2
+  - U12 C_CC2_5
+  - J6 CC2_24
+
+NET: C2DN
+  - U12 D2_19
+  - J6 D__22
+  - J6 D__11
+  - U1 USB2DN_DM4_25
+
+NET: C2DP
+  - U12 D1_20
+  - J6 D__23
+  - J6 D__10
+  - U1 USB2DN_DP4_24
+
+NET: C2BIAS
+  - C118 pin1
+  - U12 VBIAS_3
+
+NET: C2RXP
+  - U15 A0p_3
+  - U1 USB3DN_RXDP4_29
+
+NET: C2RXN
+  - U15 A0n_4
+  - U1 USB3DN_RXDM4_30
+
+NET: C2TXP
+  - U15 A1p_7
+  - C38 pin2
+
+NET: C2TXN
+  - U15 A1n_8
+  - C39 pin2
+
+NET: C2T2N
+  - U15 C1N_12
+  - Z6 IO2_2
+  - J6 TX2__26
+
+NET: C2T2P
+  - U15 C1P_13
+  - Z6 IO1_1
+  - J6 TX2__27
+
+NET: C2R2N
+  - U15 C0N_14
+  - Z6 IO4_5
+  - J6 RX2__14
+
+NET: C2R2P
+  - U15 C0P_15
+  - Z6 IO3_4
+  - J6 RX2__15
+
+NET: C2T1N
+  - U15 B1N_16
+  - Z5 IO2_2
+  - J6 TX1__7
+
+NET: C2T1P
+  - U15 B1P_17
+  - Z5 IO1_1
+  - J6 TX1__6
+
+NET: C2R1N
+  - U15 B0N_18
+  - Z5 IO4_5
+  - J6 RX1__19
+
+NET: C2R1P
+  - U15 B0P_19
+  - Z5 IO3_4
+  - J6 RX1__18
+
+NET: C2VAL
+  - R48 pin1
+  - U19 ILIM_5
+
+NET: C2VBL
+  - R50 pin1
+  - U20 ILIM_5
+
+NET: C2BT1
+  - C123 pin1
+  - U22 BOOT1_20
+
+NET: C2SW1
+  - C123 pin2
+  - L5 pin1 (+)
+  - U22 SW1_8
+
+NET: C2BT2
+  - C124 pin1
+  - U22 BOOT2_19
+
+NET: C2SW2
+  - C124 pin2
+  - L5 pin2 (-)
+  - U22 SW2_10
+
+NET: C2UV
+  - R53 pin1
+  - R52 pin2
+  - U22 EN_1
+
+NET: C2FSW
+  - R54 pin1
+  - U22 FSW_6
+
+NET: C2CZ
+  - C126 pin1
+  - R55 pin2
+
+NET: C2COMP
+  - C127 pin1
+  - R55 pin1
+  - U22 COMP_15
+
+NET: VIN
+  - C131 pin1
+  - C130 pin1
+  - C129 pin1
+  - C128 pin1
+  - R52 pin1
+  - U22 VIN_7
+  - C108 pin1
+  - C107 pin1
+  - C106 pin1
+  - C105 pin1
+  - R33 pin1
+  - U21 VIN_7
+  - C12 pin1
+  - C11 pin1
+  - C10 pin1
+  - U6 VIN_12
+  - U6 VIN_11
+  - U6 VIN_10
+  - U6 EN_9
+  - C5 pin1
+  - C4 pin1
+  - C3 pin1
+  - U5 VIN_12
+  - U5 VIN_11
+  - U5 VIN_10
+  - U5 EN_9
+  - C1 pin1
+  - D2 pin2
+  - D1 pin2
+  - Q1 S_3
+
+NET: C2OUT
+  - R56 pin1
+  - C136 pin1
+  - C135 pin1
+  - C134 pin1
+  - C133 pin1
+  - C132 pin1
+  - U22 ISP_12
+  - U22 VOUT_11
+
+NET: C2OV
+  - R59 pin1
+  - R58 pin2
+  - U25 OVLO_2
+
+NET: C2ILIM
+  - R60 pin1
+  - U25 ILM_9
+
+NET: C2DVDT
+  - C137 pin1
+  - U25 DVDT_7
+
+NET: C2SRC
+  - C138 pin1
+  - R58 pin1
+  - U25 IN_5
+  - R56 pin2
+  - U22 ISN_13
+
+NET: C2DRAIN
+  - Q3 D_3
+  - R63 pin2
+
+NET: C2BUS
+  - D5 pin2
+  - R65 pin1
+  - R63 pin1
+  - R61 pin1
+  - C139 pin1
+  - U25 OUT_6
+  - J6 VBUS_25
+  - J6 VBUS_20
+  - J6 VBUS_13
+  - J6 VBUS_8
+
+NET: A1TXP
+  - Z7 IO1_1
+  - J3 SSTX__9
+  - C62 pin2
+
+NET: A1TXN
+  - Z7 IO2_2
+  - J3 SSTX__8
+  - C63 pin2
+
+NET: A1RXP
+  - Z7 IO3_4
+  - J3 SSRX__6
+  - U2 USB3DN_RXDP3_22
+
+NET: A1RXN
+  - Z7 IO4_5
+  - J3 SSRX__5
+  - U2 USB3DN_RXDM3_23
+
+NET: A1M
+  - U26 DM_OUT_2
+  - Z8 IO1_1
+  - J3 D__2
+
+NET: A1P
+  - U26 DP_OUT_3
+  - Z8 IO2_2
+  - J3 D__3
+
+NET: A1DP
+  - U26 DP_IN_10
+  - U2 USB2DN_DP3_17
+
+NET: A1DN
+  - U26 DM_IN_11
+  - U2 USB2DN_DM3_18
+
+NET: A1CTL
+  - U26 _13
+  - U26 EN_5
+  - U2 PRT_CTL3_34
+
+NET: A1HI
+  - R66 pin1
+  - U26 ILIM_HI_16
+
+NET: A1LO
+  - R67 pin1
+  - U26 ILIM_LO_15
+
+NET: A1OUT
+  - U28 INP_4
+  - R69 pin1
+  - U26 OUT_12
+
+NET: A1BUS
+  - U28 INN_5
+  - C143 pin1
+  - R69 pin2
+  - J3 VBUS_1
+
+NET: A2TXP
+  - Z9 IO1_1
+  - J4 SSTX__9
+  - C64 pin2
+
+NET: A2TXN
+  - Z9 IO2_2
+  - J4 SSTX__8
+  - C65 pin2
+
+NET: A2RXP
+  - Z9 IO3_4
+  - J4 SSRX__6
+  - U2 USB3DN_RXDP4_29
+
+NET: A2RXN
+  - Z9 IO4_5
+  - J4 SSRX__5
+  - U2 USB3DN_RXDM4_30
+
+NET: A2M
+  - U27 DM_OUT_2
+  - Z10 IO1_1
+  - J4 D__2
+
+NET: A2P
+  - U27 DP_OUT_3
+  - Z10 IO2_2
+  - J4 D__3
+
+NET: A2DP
+  - U27 DP_IN_10
+  - U2 USB2DN_DP4_24
+
+NET: A2DN
+  - U27 DM_IN_11
+  - U2 USB2DN_DM4_25
+
+NET: A2CTL
+  - U27 _13
+  - U27 EN_5
+  - U2 PRT_CTL4_32
+
+NET: A2HI
+  - R70 pin1
+  - U27 ILIM_HI_16
+
+NET: A2LO
+  - R71 pin1
+  - U27 ILIM_LO_15
+
+NET: V5
+  - C146 pin1
+  - C145 pin1
+  - U27 IN_1
+  - C142 pin1
+  - C141 pin1
+  - U26 IN_1
+  - C125 pin1
+  - U22 VCC_18
+  - C122 pin1
+  - U20 IN_1
+  - C121 pin1
+  - U19 IN_1
+  - C102 pin1
+  - U21 VCC_18
+  - C99 pin1
+  - U18 IN_1
+  - C98 pin1
+  - U17 IN_1
+  - C94 pin1
+  - U13 VDD5_30
+  - C74 pin1
+  - C71 pin1
+  - U9 VIN_1
+  - U8 VIN_1
+  - C8 pin1
+  - C7 pin1
+  - C6 pin1
+  - R2 pin1
+  - L1 pin2 (-)
+
+NET: A2OUT
+  - U29 INP_4
+  - R73 pin1
+  - U27 OUT_12
+
+NET: A2BUS
+  - U29 INN_5
+  - C147 pin1
+  - R73 pin2
+  - J4 VBUS_1
+
+NET: H1RST
+  - U4 PF0_OSC_IN_8
+  - R13 pin1
+  - U1 RESET_N_42
+
+NET: H2RST
+  - U4 PF1_OSC_OUT_9
+  - R19 pin1
+  - U2 RESET_N_42
+
+NET: C1ADC
+  - U4 PA0_11
+  - C117 pin1
+  - R43 pin1
+  - R42 pin2
+
+NET: C2ADC
+  - U4 PA1_12
+  - C140 pin1
+  - R62 pin1
+  - R61 pin2
+
+NET: A1I
+  - U4 PA2_13
+  - U28 OUT_6
+
+NET: A2I
+  - U4 PA3_14
+  - U29 OUT_6
+
+NET: A1STAT
+  - U4 PA4_15
+  - R68 pin2
+  - U26 _9
+
+NET: A2STAT
+  - U4 PA5_16
+  - R72 pin2
+  - U27 _9
+
+NET: C1EN
+  - U4 PA6_17
+  - R38 pin1
+  - U24 EN_1
+
+NET: C2EN
+  - U4 PA7_18
+  - R57 pin1
+  - U25 EN_1
+
+NET: C1DIS
+  - U4 PB0_19
+  - R45 pin1
+  - Q2 G_1
+
+NET: C2DIS
+  - U4 PB1_20
+  - R64 pin1
+  - Q3 G_1
+
+NET: C1VA
+  - U4 PB10_22
+  - R30 pin1
+  - U17 EN_3
+
+NET: C1VB
+  - U4 PB11_23
+  - R32 pin1
+  - U18 EN_3
+
+NET: C1SEL
+  - U4 PB12_24
+  - R28 pin1
+  - U14 SEL_9
+
+NET: C1CTL
+  - U4 PB13_25
+  - U1 PRT_CTL3_34
+
+NET: C2CTL
+  - U4 PB14_26
+  - U1 PRT_CTL4_32
+
+NET: C1B
+  - U4 PB15_27
+  - U18 OUT_6
+  - U11 CC2_11
+
+NET: C1A
+  - U4 PA8_28
+  - U17 OUT_6
+  - U11 CC1_12
+
+NET: C2VA
+  - U4 PC6_30
+  - R49 pin1
+  - U19 EN_3
+
+NET: C2VB
+  - U4 PC7_31
+  - R51 pin1
+  - U20 EN_3
+
+NET: C2SEL
+  - U4 PA11_PA9__33
+  - R47 pin1
+  - U15 SEL_9
+
+NET: C2A
+  - U4 PD0_38
+  - U19 OUT_6
+  - U12 CC1_12
+
+NET: C2B
+  - U4 PD2_40
+  - U20 OUT_6
+  - U12 CC2_11
+
+NET: SCL
+  - R75 pin2
+  - U4 PB6_45
+  - U22 SCL_3
+  - U21 SCL_3
+  - U13 SCL_26
+
+NET: SDA
+  - R76 pin2
+  - U4 PB7_46
+  - U22 SDA_4
+  - U21 SDA_4
+  - U13 SDA_25
+
+NET: FAULTN
+  - R77 pin2
+  - U4 PB2_21
+  - U25 FLT__4
+  - U22 FB_14
+  - U20 _4
+  - U19 _4
+  - U12 FLT__9
+  - U24 FLT__4
+  - U21 FB_14
+  - U18 _4
+  - U17 _4
+  - U11 FLT__9
+  - U13 VCONN_FAULT_N_24
+  - U10 FLT__9
+
+NET: SWDIO
+  - J8 SWDIO_2
+  - U4 PA13_35
+
+NET: GND
+  - J8 GND_3
+  - C153 pin2
+  - C152 pin2
+  - C151 pin2
+  - C150 pin2
+  - C149 pin2
+  - U4 VSS_7
+  - C148 pin2
+  - U29 GND_2
+  - U29 REF_1
+  - C147 pin2
+  - C146 pin2
+  - C145 pin2
+  - R71 pin2
+  - R70 pin2
+  - U27 EP_17
+  - U27 GND_14
+  - Z10 GND_8
+  - Z10 IO4_5
+  - Z10 IO3_4
+  - Z10 GND_3
+  - Z9 GND_8
+  - Z9 GND_3
+  - J4 SH_11
+  - J4 SH_10
+  - J4 GND_DRAN_7
+  - J4 GND_4
+  - C144 pin2
+  - U28 GND_2
+  - U28 REF_1
+  - C143 pin2
+  - C142 pin2
+  - C141 pin2
+  - R67 pin2
+  - R66 pin2
+  - U26 EP_17
+  - U26 GND_14
+  - Z8 GND_8
+  - Z8 IO4_5
+  - Z8 IO3_4
+  - Z8 GND_3
+  - Z7 GND_8
+  - Z7 GND_3
+  - J3 SH_11
+  - J3 SH_10
+  - J3 GND_DRAN_7
+  - J3 GND_4
+  - D5 pin1
+  - R65 pin2
+  - R64 pin2
+  - Q3 S_2
+  - C140 pin2
+  - R62 pin2
+  - C139 pin2
+  - C138 pin2
+  - C137 pin2
+  - R60 pin2
+  - R59 pin2
+  - R57 pin2
+  - U25 GND_8
+  - C136 pin2
+  - C135 pin2
+  - C134 pin2
+  - C133 pin2
+  - C132 pin2
+  - C131 pin2
+  - C130 pin2
+  - C129 pin2
+  - C128 pin2
+  - C127 pin2
+  - C126 pin2
+  - C125 pin2
+  - R54 pin2
+  - R53 pin2
+  - U22 EXTVCC_21
+  - U22 AGND_17
+  - U22 PGND_9
+  - U22 DITH_5
+  - U22 MODE_2
+  - C122 pin2
+  - R51 pin2
+  - R50 pin2
+  - U20 GND_2
+  - C121 pin2
+  - R49 pin2
+  - R48 pin2
+  - U19 GND_2
+  - R47 pin2
+  - C120 pin2
+  - U15 EP_21
+  - U15 GND_20
+  - U15 GND_11
+  - U15 GND_5
+  - U15 OEn_2
+  - C119 pin2
+  - C118 pin2
+  - U12 EP_21
+  - U12 GND_18
+  - U12 GND_13
+  - U12 GND_8
+  - U12 RPD_G1_7
+  - U12 RPD_G2_6
+  - Z6 GND_8
+  - Z6 GND_3
+  - Z5 GND_8
+  - Z5 GND_3
+  - J6 GND_28
+  - J6 GND_17
+  - J6 GND_16
+  - J6 GND_5
+  - J6 SH_4
+  - J6 SH_3
+  - J6 SH_2
+  - J6 SH_1
+  - D4 pin1
+  - R46 pin2
+  - R45 pin2
+  - Q2 S_2
+  - C117 pin2
+  - R43 pin2
+  - C116 pin2
+  - C115 pin2
+  - C114 pin2
+  - R41 pin2
+  - R40 pin2
+  - R38 pin2
+  - U24 GND_8
+  - C113 pin2
+  - C112 pin2
+  - C111 pin2
+  - C110 pin2
+  - C109 pin2
+  - C108 pin2
+  - C107 pin2
+  - C106 pin2
+  - C105 pin2
+  - C104 pin2
+  - C103 pin2
+  - C102 pin2
+  - R35 pin2
+  - R34 pin2
+  - U21 EXTVCC_21
+  - U21 AGND_17
+  - U21 PGND_9
+  - U21 DITH_5
+  - C99 pin2
+  - R32 pin2
+  - R31 pin2
+  - U18 GND_2
+  - C98 pin2
+  - R30 pin2
+  - R29 pin2
+  - U17 GND_2
+  - R28 pin2
+  - C97 pin2
+  - U14 EP_21
+  - U14 GND_20
+  - U14 GND_11
+  - U14 GND_5
+  - U14 OEn_2
+  - C96 pin2
+  - C95 pin2
+  - U11 EP_21
+  - U11 GND_18
+  - U11 GND_13
+  - U11 GND_8
+  - U11 RPD_G1_7
+  - U11 RPD_G2_6
+  - Z4 GND_8
+  - Z4 GND_3
+  - Z3 GND_8
+  - Z3 GND_3
+  - J5 GND_28
+  - J5 GND_17
+  - J5 GND_16
+  - J5 GND_5
+  - J5 SH_4
+  - J5 SH_3
+  - J5 SH_2
+  - J5 SH_1
+  - D3 pin1
+  - C94 pin2
+  - C93 pin2
+  - U13 EP_31
+  - U13 ENn_CC_29
+  - U13 GND_28
+  - U13 ADDR_22
+  - U13 GND_13
+  - U13 ENn_MUX_12
+  - U13 PORT_4
+  - U13 CURRENT_MODE_3
+  - C92 pin2
+  - C91 pin2
+  - U10 EP_21
+  - U10 GND_18
+  - U10 GND_13
+  - U10 GND_8
+  - U10 RPD_G1_7
+  - U10 RPD_G2_6
+  - Z2 GND_8
+  - Z2 GND_3
+  - Z1 GND_8
+  - Z1 GND_3
+  - J2 GND_28
+  - J2 GND_17
+  - J2 GND_16
+  - J2 GND_5
+  - J2 SH_4
+  - J2 SH_3
+  - J2 SH_2
+  - J2 SH_1
+  - C90 pin2
+  - C89 pin2
+  - C88 pin2
+  - C87 pin2
+  - C86 pin2
+  - R20 pin2
+  - C85 pin2
+  - C84 pin2
+  - C83 pin2
+  - C82 pin2
+  - C81 pin2
+  - C80 pin2
+  - C79 pin2
+  - C78 pin2
+  - Y3 P4_4
+  - Y3 P2_2
+  - J7 P16_16
+  - J7 P15_15
+  - J7 P14_14
+  - J7 P13_13
+  - J7 P11_11
+  - J7 P6_6
+  - J7 P3_3
+  - U3 EP_33
+  - U3 GND_27
+  - C75 pin2
+  - C74 pin2
+  - C73 pin2
+  - C72 pin2
+  - C71 pin2
+  - C70 pin2
+  - U9 GND_2
+  - U8 GND_2
+  - C69 pin2
+  - C68 pin2
+  - Y2 P4_4
+  - Y2 P2_2
+  - R19 pin2
+  - R18 pin2
+  - R15 pin2
+  - R14 pin2
+  - C59 pin2
+  - C58 pin2
+  - C57 pin2
+  - C56 pin2
+  - C55 pin2
+  - C54 pin2
+  - C53 pin2
+  - C52 pin2
+  - C51 pin2
+  - C50 pin2
+  - C49 pin2
+  - C48 pin2
+  - C47 pin2
+  - C46 pin2
+  - C45 pin2
+  - C44 pin2
+  - U2 EP_57
+  - U2 ATEST_52
+  - C43 pin2
+  - C42 pin2
+  - Y1 P4_4
+  - Y1 P2_2
+  - R13 pin2
+  - R12 pin2
+  - R9 pin2
+  - R8 pin2
+  - C33 pin2
+  - C32 pin2
+  - C31 pin2
+  - C30 pin2
+  - C29 pin2
+  - C28 pin2
+  - C27 pin2
+  - C26 pin2
+  - C25 pin2
+  - C24 pin2
+  - C23 pin2
+  - C22 pin2
+  - C21 pin2
+  - C20 pin2
+  - C19 pin2
+  - C18 pin2
+  - U1 EP_57
+  - U1 ATEST_52
+  - C17 pin2
+  - C16 pin2
+  - R7 pin2
+  - U7 GND_2
+  - C15 pin2
+  - C14 pin2
+  - C13 pin2
+  - C12 pin2
+  - C11 pin2
+  - C10 pin2
+  - R5 pin2
+  - U6 EP_13
+  - U6 AGND_8
+  - C8 pin2
+  - C7 pin2
+  - C6 pin2
+  - C5 pin2
+  - C4 pin2
+  - C3 pin2
+  - R3 pin2
+  - U5 EP_13
+  - U5 AGND_8
+  - C1 pin2
+  - D2 pin1
+  - R1 pin2
+  - J1 P2_4
+  - J1 SH_2
+  - J1 SH_1
+
+NET: SWCLK
+  - J8 SWCLK_4
+  - U4 PA14_BOOT0_36
+
+NET: NRST
+  - J8 NRST_5
+  - C153 pin1
+  - R74 pin2
+  - U4 PF2_NRST_10
+
+NET: L_PWR
+  - D6 pin1
+  - R78 pin2
+
+NET: LED_PWR
+  - D6 pin2
+  - U4 PC13_1
+
+NET: L_FAULT
+  - D7 pin1
+  - R79 pin2
+
+NET: LED_FAULT
+  - D7 pin2
+  - U4 PC14_OSC32_IN_2
+
+NET: L_PC
+  - D8 pin1
+  - R80 pin2
+
+NET: LED_PC
+  - D8 pin2
+  - U4 PC15_OSC32_OUT_3
+
+NET: L_A1
+  - D9 pin1
+  - R81 pin2
+
+NET: LED_A1
+  - D9 pin2
+  - U4 PA12_PA10__34
+
+NET: L_A2
+  - D10 pin1
+  - R82 pin2
+
+NET: LED_A2
+  - D10 pin2
+  - U4 PA15_37
+
+NET: L_C1
+  - D11 pin1
+  - R83 pin2
+
+NET: LED_C1
+  - D11 pin2
+  - U4 PB3_42
+
+NET: L_PD1
+  - D12 pin1
+  - R84 pin2
+
+NET: LED_PD1
+  - D12 pin2
+  - U4 PB5_44
+
+NET: L_C2
+  - D13 pin1
+  - R85 pin2
+
+NET: LED_C2
+  - D13 pin2
+  - U4 PB4_43
+
+NET: V33
+  - R86 pin1
+  - R85 pin1
+  - R84 pin1
+  - R83 pin1
+  - R82 pin1
+  - R81 pin1
+  - R80 pin1
+  - R79 pin1
+  - R78 pin1
+  - J8 VTREF_1
+  - R77 pin1
+  - R76 pin1
+  - R75 pin1
+  - R74 pin1
+  - C152 pin1
+  - C151 pin1
+  - C150 pin1
+  - C149 pin1
+  - U4 VDD_6
+  - U4 VREF__5
+  - U4 VBAT_4
+  - C148 pin1
+  - U29 VS_3
+  - R72 pin1
+  - U27 CLT3_8
+  - U27 CLT2_7
+  - U27 CLT1_6
+  - U27 ILIM_SEL_4
+  - C144 pin1
+  - U28 VS_3
+  - R68 pin1
+  - U26 CLT3_8
+  - U26 CLT2_7
+  - U26 CLT1_6
+  - U26 ILIM_SEL_4
+  - C120 pin1
+  - U15 VCC_6
+  - C119 pin1
+  - U12 VPWR_10
+  - U21 MODE_2
+  - C97 pin1
+  - U14 VCC_6
+  - C96 pin1
+  - U11 VPWR_10
+  - C93 pin1
+  - R27 pin1
+  - U13 VCC33_8
+  - C92 pin1
+  - U10 VPWR_10
+  - R16 pin1
+  - C59 pin1
+  - C57 pin1
+  - C55 pin1
+  - C52 pin1
+  - C49 pin1
+  - C46 pin1
+  - C45 pin1
+  - U2 VDD33_55
+  - U2 VDD33_44
+  - U2 VDD33_31
+  - U2 VDD33_16
+  - U2 USB2DN_DM2_9
+  - U2 USB2DN_DP2_8
+  - R10 pin1
+  - C33 pin1
+  - C31 pin1
+  - C29 pin1
+  - C26 pin1
+  - C23 pin1
+  - C20 pin1
+  - C19 pin1
+  - U1 VDD33_55
+  - U1 VDD33_44
+  - U1 VDD33_31
+  - U1 VDD33_16
+  - U1 USB2DN_DM2_9
+  - U1 USB2DN_DP2_8
+  - C16 pin1
+  - U7 VIN_4
+  - U7 EN_1
+  - C15 pin1
+  - C14 pin1
+  - C13 pin1
+  - R4 pin1
+  - L2 pin2 (-)
+
+NET: L_PD2
+  - D14 pin1
+  - R86 pin2
+
+NET: LED_PD2
+  - D14 pin2
+  - U4 PB8_47
+
+
+EMPTY NET PINS:
+  - U5 PG_5
+  - U5 RT_6
+  - U6 PG_5
+  - U6 RT_6
+  - U1 USB3DN_TXDP2_10
+  - U1 USB3DN_TXDM2_11
+  - U1 USB3DN_RXDP2_13
+  - U1 USB3DN_RXDM2_14
+  - U1 PRT_CTL2_35
+  - U1 SPI_CLK_38
+  - U1 SPI_DO_39
+  - U2 USB3DN_TXDP2_10
+  - U2 USB3DN_TXDM2_11
+  - U2 USB3DN_RXDP2_13
+  - U2 USB3DN_RXDM2_14
+  - U2 PRT_CTL2_35
+  - U2 SPI_CLK_38
+  - U2 SPI_DO_39
+  - U3 SPI_MISO_10
+  - U3 SPI_MOSI_11
+  - U3 SPI_CK_12
+  - U3 SPI_CS_13
+  - U3 LED_14
+  - Z1 NC_6
+  - Z1 NC_7
+  - Z1 NC_9
+  - Z1 NC_10
+  - Z2 NC_6
+  - Z2 NC_7
+  - Z2 NC_9
+  - Z2 NC_10
+  - U10 SBU2_14
+  - U10 SBU1_15
+  - U10 N_C__16
+  - U10 N_C__17
+  - U13 INT_N_23
+  - U13 ID_27
+  - Z3 NC_6
+  - Z3 NC_7
+  - Z3 NC_9
+  - Z3 NC_10
+  - Z4 NC_6
+  - Z4 NC_7
+  - Z4 NC_9
+  - Z4 NC_10
+  - U11 SBU2_14
+  - U11 SBU1_15
+  - U11 N_C__16
+  - U11 N_C__17
+  - U14 RSVD1_1
+  - U14 RSVD2_10
+  - U21 CDC_16
+  - U24 PG_3
+  - U24 ITIMER_10
+  - Z5 NC_6
+  - Z5 NC_7
+  - Z5 NC_9
+  - Z5 NC_10
+  - Z6 NC_6
+  - Z6 NC_7
+  - Z6 NC_9
+  - Z6 NC_10
+  - U12 SBU2_14
+  - U12 SBU1_15
+  - U12 N_C__16
+  - U12 N_C__17
+  - U15 RSVD1_1
+  - U15 RSVD2_10
+  - U22 CDC_16
+  - U25 PG_3
+  - U25 ITIMER_10
+  - Z7 NC_6
+  - Z7 NC_7
+  - Z7 NC_9
+  - Z7 NC_10
+  - Z8 NC_6
+  - Z8 NC_7
+  - Z8 NC_9
+  - Z8 NC_10
+  - Z9 NC_6
+  - Z9 NC_7
+  - Z9 NC_9
+  - Z9 NC_10
+  - Z10 NC_6
+  - Z10 NC_7
+  - Z10 NC_9
+  - Z10 NC_10
+  - U4 PA9_29
+  - U4 PA10_32
+  - U4 PD1_39
+  - U4 PD3_41
+  - U4 PB9_48
+
+COMPONENT_PINS:
+J1 (PJ-063AH)
+- pin1(SH_1): NETS(GND)
+- pin2(SH_2): NETS(GND)
+- pin3(P1_3): NETS(JACK)
+- pin4(P2_4): NETS(GND)
+
+F1
+- pin1: NETS(JACK)
+- pin2: NETS(FUSED)
+
+Q1 (IPD90P04P4L-04-VB)
+- pin1(G_1): NETS(REV_GATE)
+- pin2(D_2): NETS(FUSED)
+- pin3(S_3): NETS(VIN)
+
+R1 (15kΩ undefined)
+- pin1(anode, pos, left): NETS(REV_GATE)
+- pin2(cathode, neg, right): NETS(GND)
+
+D1 (BZT52C12)
+- pin1: NETS(REV_GATE)
+- pin2: NETS(VIN)
+
+D2 (SMBJ24A)
+- pin1: NETS(GND)
+- pin2: NETS(VIN)
+
+C1 (47uF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+U5 (LMR51450SDRRR)
+- pin1(SW_1): NETS(BUCK0)
+- pin2(SW_2): NETS(BUCK0)
+- pin3(SW_3): NETS(BUCK0)
+- pin4(BOOT_4): NETS(BUCK0BST)
+- pin5(PG_5): NETS(U5_PG_5)
+- pin6(RT_6): NETS(U5_RT_6)
+- pin7(FB_7): NETS(BUCK0FB)
+- pin8(AGND_8): NETS(GND)
+- pin9(EN_9): NETS(VIN)
+- pin10(VIN_10): NETS(VIN)
+- pin11(VIN_11): NETS(VIN)
+- pin12(VIN_12): NETS(VIN)
+- pin13(EP_13): NETS(GND)
+
+L1
+- pin1(anode, pos, left): NETS(BUCK0)
+- pin2(cathode, neg, right): NETS(V5)
+
+C2 (100nF undefined)
+- pin1: NETS(BUCK0BST)
+- pin2: NETS(BUCK0)
+
+R2 (100kΩ undefined)
+- pin1(anode, pos, left): NETS(V5)
+- pin2(cathode, neg, right): NETS(BUCK0FB)
+
+R3 (18.7kΩ undefined)
+- pin1(anode, pos, left): NETS(BUCK0FB)
+- pin2(cathode, neg, right): NETS(GND)
+
+C3 (10uF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C4 (10uF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C5 (100nF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C6 (22uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+C7 (22uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+C8 (22uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+U6 (LMR51450SDRRR)
+- pin1(SW_1): NETS(BUCK1)
+- pin2(SW_2): NETS(BUCK1)
+- pin3(SW_3): NETS(BUCK1)
+- pin4(BOOT_4): NETS(BUCK1BST)
+- pin5(PG_5): NETS(U6_PG_5)
+- pin6(RT_6): NETS(U6_RT_6)
+- pin7(FB_7): NETS(BUCK1FB)
+- pin8(AGND_8): NETS(GND)
+- pin9(EN_9): NETS(VIN)
+- pin10(VIN_10): NETS(VIN)
+- pin11(VIN_11): NETS(VIN)
+- pin12(VIN_12): NETS(VIN)
+- pin13(EP_13): NETS(GND)
+
+L2
+- pin1(anode, pos, left): NETS(BUCK1)
+- pin2(cathode, neg, right): NETS(V33)
+
+C9 (100nF undefined)
+- pin1: NETS(BUCK1BST)
+- pin2: NETS(BUCK1)
+
+R4 (100kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(BUCK1FB)
+
+R5 (32kΩ undefined)
+- pin1(anode, pos, left): NETS(BUCK1FB)
+- pin2(cathode, neg, right): NETS(GND)
+
+C10 (10uF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C11 (10uF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C12 (100nF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C13 (22uF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C14 (22uF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C15 (22uF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+U7 (TLV62569DBVR)
+- pin1(EN_1): NETS(V33)
+- pin2(GND_2): NETS(GND)
+- pin3(SW_3): NETS(CORE_SW)
+- pin4(VIN_4): NETS(V33)
+- pin5(FB_5): NETS(CORE_FB)
+
+L3
+- pin1(anode, pos, left): NETS(CORE_SW)
+- pin2(cathode, neg, right): NETS(V12)
+
+R6 (100kΩ undefined)
+- pin1(anode, pos, left): NETS(V12)
+- pin2(cathode, neg, right): NETS(CORE_FB)
+
+R7 (100kΩ undefined)
+- pin1(anode, pos, left): NETS(CORE_FB)
+- pin2(cathode, neg, right): NETS(GND)
+
+C16 (10uF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C17 (22uF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+U1 (USB5744-I/2G)
+- pin1(USB2DN_DP1_1): NETS(CASDP)
+- pin2(USB2DN_DM1_2): NETS(CASDN)
+- pin3(USB3DN_TXDP1_3): NETS(CASRAWP)
+- pin4(USB3DN_TXDM1_4): NETS(CASRAWN)
+- pin5(VDD12_5): NETS(V12)
+- pin6(USB3DN_RXDP1_6): NETS(CASRXP)
+- pin7(USB3DN_RXDM1_7): NETS(CASRXN)
+- pin8(USB2DN_DP2_8): NETS(V33)
+- pin9(USB2DN_DM2_9): NETS(V33)
+- pin10(USB3DN_TXDP2_10): NETS(U1_USB3DN_TXDP2_10)
+- pin11(USB3DN_TXDM2_11): NETS(U1_USB3DN_TXDM2_11)
+- pin12(VDD12_12): NETS(V12)
+- pin13(USB3DN_RXDP2_13): NETS(U1_USB3DN_RXDP2_13)
+- pin14(USB3DN_RXDM2_14): NETS(U1_USB3DN_RXDM2_14)
+- pin15(VDD12_15): NETS(V12)
+- pin16(VDD33_16): NETS(V33)
+- pin17(USB2DN_DP3_17): NETS(C1DP)
+- pin18(USB2DN_DM3_18): NETS(C1DN)
+- pin19(USB3DN_TXDP3_19): NETS(C1RAWP)
+- pin20(USB3DN_TXDM3_20): NETS(C1RAWN)
+- pin21(VDD12_21): NETS(V12)
+- pin22(USB3DN_RXDP3_22): NETS(C1RXP)
+- pin23(USB3DN_RXDM3_23): NETS(C1RXN)
+- pin24(USB2DN_DP4_24): NETS(C2DP)
+- pin25(USB2DN_DM4_25): NETS(C2DN)
+- pin26(USB3DN_TXDP4_26): NETS(C2RAWP)
+- pin27(USB3DN_TXDM4_27): NETS(C2RAWN)
+- pin28(VDD12_28): NETS(V12)
+- pin29(USB3DN_RXDP4_29): NETS(C2RXP)
+- pin30(USB3DN_RXDM4_30): NETS(C2RXN)
+- pin31(VDD33_31): NETS(V33)
+- pin32(PRT_CTL4_32): NETS(C2CTL)
+- pin33(VDD12_33): NETS(V12)
+- pin34(PRT_CTL3_34): NETS(C1CTL)
+- pin35(PRT_CTL2_35): NETS(U1_PRT_CTL2_35)
+- pin36(PRT_CTL1_36): NETS(CASCTL)
+- pin37(VBUS_DET_37): NETS(H1DET)
+- pin38(SPI_CLK_38): NETS(U1_SPI_CLK_38)
+- pin39(SPI_DO_39): NETS(U1_SPI_DO_39)
+- pin40(SPI_DI_40): NETS(H1BC)
+- pin41(SPI_CE_N_41): NETS(H1NR)
+- pin42(RESET_N_42): NETS(H1RST)
+- pin43(VDD12_43): NETS(V12)
+- pin44(VDD33_44): NETS(V33)
+- pin45(USB2UP_DP_45): NETS(PCDP)
+- pin46(USB2UP_DM_46): NETS(PCDN)
+- pin47(USB3UP_TXDP_47): NETS(PCRAWP)
+- pin48(USB3UP_TXDM_48): NETS(PCRAWN)
+- pin49(VDD12_49): NETS(V12)
+- pin50(USB3UP_RXDP_50): NETS(PCRXP)
+- pin51(USB3UP_RXDM_51): NETS(PCRXN)
+- pin52(ATEST_52): NETS(GND)
+- pin53(XTALO_53): NETS(H1XO)
+- pin54(XTALI_54): NETS(H1XI)
+- pin55(VDD33_55): NETS(V33)
+- pin56(RBIAS_56): NETS(H1BIAS)
+- pin57(EP_57): NETS(GND)
+
+C18 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C19 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C20 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C21 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C22 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C23 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C24 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C25 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C26 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C27 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C28 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C29 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C30 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C31 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C32 (4.7uF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C33 (4.7uF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C34 (100nF undefined)
+- pin1: NETS(CASRAWP)
+- pin2: NETS(CASTXP)
+
+C35 (100nF undefined)
+- pin1: NETS(CASRAWN)
+- pin2: NETS(CASTXN)
+
+C36 (100nF undefined)
+- pin1: NETS(C1RAWP)
+- pin2: NETS(C1TXP)
+
+C37 (100nF undefined)
+- pin1: NETS(C1RAWN)
+- pin2: NETS(C1TXN)
+
+C38 (100nF undefined)
+- pin1: NETS(C2RAWP)
+- pin2: NETS(C2TXP)
+
+C39 (100nF undefined)
+- pin1: NETS(C2RAWN)
+- pin2: NETS(C2TXN)
+
+C40 (100nF undefined)
+- pin1: NETS(PCRAWP)
+- pin2: NETS(PCTXP)
+
+C41 (100nF undefined)
+- pin1: NETS(PCRAWN)
+- pin2: NETS(PCTXN)
+
+R8 (12kΩ undefined)
+- pin1(anode, pos, left): NETS(H1BIAS)
+- pin2(cathode, neg, right): NETS(GND)
+
+R9 (200kΩ undefined)
+- pin1(anode, pos, left): NETS(H1BC)
+- pin2(cathode, neg, right): NETS(GND)
+
+R10 (200kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(H1NR)
+
+R11 (49.9kΩ undefined)
+- pin1(anode, pos, left): NETS(HOST_VBUS)
+- pin2(cathode, neg, right): NETS(H1DET)
+
+R12 (100kΩ undefined)
+- pin1(anode, pos, left): NETS(H1DET)
+- pin2(cathode, neg, right): NETS(GND)
+
+R13 (10kΩ undefined)
+- pin1(anode, pos, left): NETS(H1RST)
+- pin2(cathode, neg, right): NETS(GND)
+
+Y1 (25MHz CL10pF 20ppm)
+- pin1(P1_1): NETS(H1XI)
+- pin2(P2_2): NETS(GND)
+- pin3(P3_3): NETS(H1XO)
+- pin4(P4_4): NETS(GND)
+
+C42 (15pF undefined)
+- pin1: NETS(H1XI)
+- pin2: NETS(GND)
+
+C43 (15pF undefined)
+- pin1: NETS(H1XO)
+- pin2: NETS(GND)
+
+U2 (USB5744-I/2G)
+- pin1(USB2DN_DP1_1): NETS(SDDP)
+- pin2(USB2DN_DM1_2): NETS(SDDN)
+- pin3(USB3DN_TXDP1_3): NETS(SDRAWP)
+- pin4(USB3DN_TXDM1_4): NETS(SDRAWN)
+- pin5(VDD12_5): NETS(V12)
+- pin6(USB3DN_RXDP1_6): NETS(SDRXP)
+- pin7(USB3DN_RXDM1_7): NETS(SDRXN)
+- pin8(USB2DN_DP2_8): NETS(V33)
+- pin9(USB2DN_DM2_9): NETS(V33)
+- pin10(USB3DN_TXDP2_10): NETS(U2_USB3DN_TXDP2_10)
+- pin11(USB3DN_TXDM2_11): NETS(U2_USB3DN_TXDM2_11)
+- pin12(VDD12_12): NETS(V12)
+- pin13(USB3DN_RXDP2_13): NETS(U2_USB3DN_RXDP2_13)
+- pin14(USB3DN_RXDM2_14): NETS(U2_USB3DN_RXDM2_14)
+- pin15(VDD12_15): NETS(V12)
+- pin16(VDD33_16): NETS(V33)
+- pin17(USB2DN_DP3_17): NETS(A1DP)
+- pin18(USB2DN_DM3_18): NETS(A1DN)
+- pin19(USB3DN_TXDP3_19): NETS(A1RAWP)
+- pin20(USB3DN_TXDM3_20): NETS(A1RAWN)
+- pin21(VDD12_21): NETS(V12)
+- pin22(USB3DN_RXDP3_22): NETS(A1RXP)
+- pin23(USB3DN_RXDM3_23): NETS(A1RXN)
+- pin24(USB2DN_DP4_24): NETS(A2DP)
+- pin25(USB2DN_DM4_25): NETS(A2DN)
+- pin26(USB3DN_TXDP4_26): NETS(A2RAWP)
+- pin27(USB3DN_TXDM4_27): NETS(A2RAWN)
+- pin28(VDD12_28): NETS(V12)
+- pin29(USB3DN_RXDP4_29): NETS(A2RXP)
+- pin30(USB3DN_RXDM4_30): NETS(A2RXN)
+- pin31(VDD33_31): NETS(V33)
+- pin32(PRT_CTL4_32): NETS(A2CTL)
+- pin33(VDD12_33): NETS(V12)
+- pin34(PRT_CTL3_34): NETS(A1CTL)
+- pin35(PRT_CTL2_35): NETS(U2_PRT_CTL2_35)
+- pin36(PRT_CTL1_36): NETS(SDCTL)
+- pin37(VBUS_DET_37): NETS(H2DET)
+- pin38(SPI_CLK_38): NETS(U2_SPI_CLK_38)
+- pin39(SPI_DO_39): NETS(U2_SPI_DO_39)
+- pin40(SPI_DI_40): NETS(H2BC)
+- pin41(SPI_CE_N_41): NETS(H2NR)
+- pin42(RESET_N_42): NETS(H2RST)
+- pin43(VDD12_43): NETS(V12)
+- pin44(VDD33_44): NETS(V33)
+- pin45(USB2UP_DP_45): NETS(CASDP)
+- pin46(USB2UP_DM_46): NETS(CASDN)
+- pin47(USB3UP_TXDP_47): NETS(CASRETP)
+- pin48(USB3UP_TXDM_48): NETS(CASRETN)
+- pin49(VDD12_49): NETS(V12)
+- pin50(USB3UP_RXDP_50): NETS(CASTXP)
+- pin51(USB3UP_RXDM_51): NETS(CASTXN)
+- pin52(ATEST_52): NETS(GND)
+- pin53(XTALO_53): NETS(H2XO)
+- pin54(XTALI_54): NETS(H2XI)
+- pin55(VDD33_55): NETS(V33)
+- pin56(RBIAS_56): NETS(H2BIAS)
+- pin57(EP_57): NETS(GND)
+
+C44 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C45 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C46 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C47 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C48 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C49 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C50 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C51 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C52 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C53 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C54 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C55 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C56 (100nF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C57 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C58 (4.7uF undefined)
+- pin1: NETS(V12)
+- pin2: NETS(GND)
+
+C59 (4.7uF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C60 (100nF undefined)
+- pin1: NETS(SDRAWP)
+- pin2: NETS(SDTXP)
+
+C61 (100nF undefined)
+- pin1: NETS(SDRAWN)
+- pin2: NETS(SDTXN)
+
+C62 (100nF undefined)
+- pin1: NETS(A1RAWP)
+- pin2: NETS(A1TXP)
+
+C63 (100nF undefined)
+- pin1: NETS(A1RAWN)
+- pin2: NETS(A1TXN)
+
+C64 (100nF undefined)
+- pin1: NETS(A2RAWP)
+- pin2: NETS(A2TXP)
+
+C65 (100nF undefined)
+- pin1: NETS(A2RAWN)
+- pin2: NETS(A2TXN)
+
+C66 (100nF undefined)
+- pin1: NETS(CASRETP)
+- pin2: NETS(CASRXP)
+
+C67 (100nF undefined)
+- pin1: NETS(CASRETN)
+- pin2: NETS(CASRXN)
+
+R14 (12kΩ undefined)
+- pin1(anode, pos, left): NETS(H2BIAS)
+- pin2(cathode, neg, right): NETS(GND)
+
+R15 (200kΩ undefined)
+- pin1(anode, pos, left): NETS(H2BC)
+- pin2(cathode, neg, right): NETS(GND)
+
+R16 (200kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(H2NR)
+
+R17 (49.9kΩ undefined)
+- pin1(anode, pos, left): NETS(CAS5)
+- pin2(cathode, neg, right): NETS(H2DET)
+
+R18 (100kΩ undefined)
+- pin1(anode, pos, left): NETS(H2DET)
+- pin2(cathode, neg, right): NETS(GND)
+
+R19 (10kΩ undefined)
+- pin1(anode, pos, left): NETS(H2RST)
+- pin2(cathode, neg, right): NETS(GND)
+
+Y2 (25MHz CL10pF 20ppm)
+- pin1(P1_1): NETS(H2XI)
+- pin2(P2_2): NETS(GND)
+- pin3(P3_3): NETS(H2XO)
+- pin4(P4_4): NETS(GND)
+
+C68 (15pF undefined)
+- pin1: NETS(H2XI)
+- pin2: NETS(GND)
+
+C69 (15pF undefined)
+- pin1: NETS(H2XO)
+- pin2: NETS(GND)
+
+U8 (TPS22918DBVR)
+- pin1(VIN_1): NETS(V5)
+- pin2(GND_2): NETS(GND)
+- pin3(ON_3): NETS(CASCTL)
+- pin4(CT_4): NETS(CAS_CT)
+- pin5(QOD_5): NETS(CAS5)
+- pin6(VOUT_6): NETS(CAS5)
+
+U9 (TPS22918DBVR)
+- pin1(VIN_1): NETS(V5)
+- pin2(GND_2): NETS(GND)
+- pin3(ON_3): NETS(SDCTL)
+- pin4(CT_4): NETS(SD_CT)
+- pin5(QOD_5): NETS(SD5)
+- pin6(VOUT_6): NETS(SD5)
+
+C70 (1nF undefined)
+- pin1: NETS(CAS_CT)
+- pin2: NETS(GND)
+
+C71 (1uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+C72 (1uF undefined)
+- pin1: NETS(CAS5)
+- pin2: NETS(GND)
+
+C73 (1nF undefined)
+- pin1: NETS(SD_CT)
+- pin2: NETS(GND)
+
+C74 (1uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+C75 (1uF undefined)
+- pin1: NETS(SD5)
+- pin2: NETS(GND)
+
+U3 (GL3224-OIY04)
+- pin1(TXN_1): NETS(GLRAWN)
+- pin2(TXP_2): NETS(GLRAWP)
+- pin3(AVDD12_3): NETS(GL12)
+- pin4(RXN_4): NETS(SDTXN)
+- pin5(RXP_5): NETS(SDTXP)
+- pin6(X1_6): NETS(GLXI)
+- pin7(X2_7): NETS(GLXO)
+- pin8(AVDD33_8): NETS(GL33)
+- pin9(RTERM_9): NETS(GLTERM)
+- pin10(SPI_MISO_10): NETS(U3_SPI_MISO_10)
+- pin11(SPI_MOSI_11): NETS(U3_SPI_MOSI_11)
+- pin12(SPI_CK_12): NETS(U3_SPI_CK_12)
+- pin13(SPI_CS_13): NETS(U3_SPI_CS_13)
+- pin14(LED_14): NETS(U3_LED_14)
+- pin15(VBUS_15): NETS(SD5)
+- pin16(DVDD33_16): NETS(GL33)
+- pin17(DVDD12_17): NETS(GL12)
+- pin18(SD_D1_18): NETS(SD1)
+- pin19(SD_D0_19): NETS(SD0)
+- pin20(SD_CK_20): NETS(SDCLK)
+- pin21(SD_CM_21): NETS(SDCMD)
+- pin22(SD_D3_22): NETS(SD3)
+- pin23(SD_D2_23): NETS(SD2)
+- pin24(VUHSI_24): NETS(UHS)
+- pin25(DVDD33_25): NETS(GL33)
+- pin26(SD_VCC_26): NETS(CARD)
+- pin27(GND_27): NETS(GND)
+- pin28(SD_WP_28): NETS(WP)
+- pin29(SD_CDZ_29): NETS(CD)
+- pin30(AVDD33_30): NETS(GL33)
+- pin31(DM_31): NETS(SDDN)
+- pin32(DP_32): NETS(SDDP)
+- pin33(EP_33): NETS(GND)
+
+J7 (DM1AA-SF-PEJ(82))
+- pin1(P1_1): NETS(SD3)
+- pin2(P2_2): NETS(SDCMD)
+- pin3(P3_3): NETS(GND)
+- pin4(P4_4): NETS(CARD)
+- pin5(P5_5): NETS(SDCLK)
+- pin6(P6_6): NETS(GND)
+- pin7(P7_7): NETS(SD0)
+- pin8(P8_8): NETS(SD1)
+- pin9(P9_9): NETS(SD2)
+- pin10(P10_10): NETS(WP)
+- pin11(P11_11): NETS(GND)
+- pin12(P12_12): NETS(CD)
+- pin13(P13_13): NETS(GND)
+- pin14(P14_14): NETS(GND)
+- pin15(P15_15): NETS(GND)
+- pin16(P16_16): NETS(GND)
+
+C76 (100nF undefined)
+- pin1: NETS(GLRAWP)
+- pin2: NETS(SDRXP)
+
+C77 (100nF undefined)
+- pin1: NETS(GLRAWN)
+- pin2: NETS(SDRXN)
+
+Y3 (25MHz CL10pF 20ppm)
+- pin1(P1_1): NETS(GLXI)
+- pin2(P2_2): NETS(GND)
+- pin3(P3_3): NETS(GLXO)
+- pin4(P4_4): NETS(GND)
+
+C78 (15pF undefined)
+- pin1: NETS(GLXI)
+- pin2: NETS(GND)
+
+C79 (15pF undefined)
+- pin1: NETS(GLXO)
+- pin2: NETS(GND)
+
+C80 (100nF undefined)
+- pin1: NETS(GL12)
+- pin2: NETS(GND)
+
+C81 (100nF undefined)
+- pin1: NETS(GL33)
+- pin2: NETS(GND)
+
+C82 (100nF undefined)
+- pin1: NETS(GL33)
+- pin2: NETS(GND)
+
+C83 (100nF undefined)
+- pin1: NETS(GL12)
+- pin2: NETS(GND)
+
+C84 (100nF undefined)
+- pin1: NETS(GL33)
+- pin2: NETS(GND)
+
+C85 (100nF undefined)
+- pin1: NETS(GL33)
+- pin2: NETS(GND)
+
+R20 (680Ω undefined)
+- pin1(anode, pos, left): NETS(GLTERM)
+- pin2(cathode, neg, right): NETS(GND)
+
+C86 (4.7uF undefined)
+- pin1: NETS(GL33)
+- pin2: NETS(GND)
+
+C87 (4.7uF undefined)
+- pin1: NETS(GL12)
+- pin2: NETS(GND)
+
+C88 (4.7uF undefined)
+- pin1: NETS(UHS)
+- pin2: NETS(GND)
+
+C89 (4.7uF undefined)
+- pin1: NETS(SD5)
+- pin2: NETS(GND)
+
+C90 (4.7uF undefined)
+- pin1: NETS(CARD)
+- pin2: NETS(GND)
+
+R21 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(UHS)
+- pin2(cathode, neg, right): NETS(SD0)
+
+R22 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(UHS)
+- pin2(cathode, neg, right): NETS(SD1)
+
+R23 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(UHS)
+- pin2(cathode, neg, right): NETS(SD2)
+
+R24 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(UHS)
+- pin2(cathode, neg, right): NETS(SD3)
+
+R25 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(UHS)
+- pin2(cathode, neg, right): NETS(SDCMD)
+
+J2 (105450-0101)
+- pin1(SH_1): NETS(GND)
+- pin2(SH_2): NETS(GND)
+- pin3(SH_3): NETS(GND)
+- pin4(SH_4): NETS(GND)
+- pin5(GND_5): NETS(GND)
+- pin6(TX1__6): NETS(PCT1P)
+- pin7(TX1__7): NETS(PCT1N)
+- pin8(VBUS_8): NETS(HOST_VBUS)
+- pin9(CC1_9): NETS(PCCC1)
+- pin10(D__10): NETS(PCDP)
+- pin11(D__11): NETS(PCDN)
+- pin12(SBU1_12): NETS(PCSB1)
+- pin13(VBUS_13): NETS(HOST_VBUS)
+- pin14(RX2__14): NETS(PCR2N)
+- pin15(RX2__15): NETS(PCR2P)
+- pin16(GND_16): NETS(GND)
+- pin17(GND_17): NETS(GND)
+- pin18(RX1__18): NETS(PCR1P)
+- pin19(RX1__19): NETS(PCR1N)
+- pin20(VBUS_20): NETS(HOST_VBUS)
+- pin21(SBU2_21): NETS(PCSB2)
+- pin22(D__22): NETS(PCDN)
+- pin23(D__23): NETS(PCDP)
+- pin24(CC2_24): NETS(PCCC2)
+- pin25(VBUS_25): NETS(HOST_VBUS)
+- pin26(TX2__26): NETS(PCT2N)
+- pin27(TX2__27): NETS(PCT2P)
+- pin28(GND_28): NETS(GND)
+
+Z1 (TPD4E02B04DQAR)
+- pin1(IO1_1): NETS(PCT1P)
+- pin2(IO2_2): NETS(PCT1N)
+- pin3(GND_3): NETS(GND)
+- pin4(IO3_4): NETS(PCR1P)
+- pin5(IO4_5): NETS(PCR1N)
+- pin6(NC_6): NETS(Z1_NC_6)
+- pin7(NC_7): NETS(Z1_NC_7)
+- pin8(GND_8): NETS(GND)
+- pin9(NC_9): NETS(Z1_NC_9)
+- pin10(NC_10): NETS(Z1_NC_10)
+
+Z2 (TPD4E02B04DQAR)
+- pin1(IO1_1): NETS(PCT2P)
+- pin2(IO2_2): NETS(PCT2N)
+- pin3(GND_3): NETS(GND)
+- pin4(IO3_4): NETS(PCR2P)
+- pin5(IO4_5): NETS(PCR2N)
+- pin6(NC_6): NETS(Z2_NC_6)
+- pin7(NC_7): NETS(Z2_NC_7)
+- pin8(GND_8): NETS(GND)
+- pin9(NC_9): NETS(Z2_NC_9)
+- pin10(NC_10): NETS(Z2_NC_10)
+
+U10 (TPD6S300RUKR)
+- pin1(C_SBU1_1): NETS(PCSB1)
+- pin2(C_SBU2_2): NETS(PCSB2)
+- pin3(VBIAS_3): NETS(PCBIAS)
+- pin4(C_CC1_4): NETS(PCCC1)
+- pin5(C_CC2_5): NETS(PCCC2)
+- pin6(RPD_G2_6): NETS(GND)
+- pin7(RPD_G1_7): NETS(GND)
+- pin8(GND_8): NETS(GND)
+- pin9(FLT__9): NETS(FAULTN)
+- pin10(VPWR_10): NETS(V33)
+- pin11(CC2_11): NETS(PCB)
+- pin12(CC1_12): NETS(PCA)
+- pin13(GND_13): NETS(GND)
+- pin14(SBU2_14): NETS(U10_SBU2_14)
+- pin15(SBU1_15): NETS(U10_SBU1_15)
+- pin16(N_C__16): NETS(U10_N_C__16)
+- pin17(N_C__17): NETS(U10_N_C__17)
+- pin18(GND_18): NETS(GND)
+- pin19(D2_19): NETS(PCDN)
+- pin20(D1_20): NETS(PCDP)
+- pin21(EP_21): NETS(GND)
+
+C91 (100nF undefined)
+- pin1: NETS(PCBIAS)
+- pin2: NETS(GND)
+
+C92 (1uF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+U13 (HD3SS3220IRNHR)
+- pin1(CC2_1): NETS(PCB)
+- pin2(CC1_2): NETS(PCA)
+- pin3(CURRENT_MODE_3): NETS(GND)
+- pin4(PORT_4): NETS(GND)
+- pin5(VBUS_DET_5): NETS(VBDET)
+- pin6(TXp_6): NETS(PCTXP)
+- pin7(TXn_7): NETS(PCTXN)
+- pin8(VCC33_8): NETS(V33)
+- pin9(RXp_9): NETS(PCRXP)
+- pin10(RXn_10): NETS(PCRXN)
+- pin11(DIR_11): NETS(DIR)
+- pin12(ENn_MUX_12): NETS(GND)
+- pin13(GND_13): NETS(GND)
+- pin14(RX1n_14): NETS(PCR1N)
+- pin15(RX1p_15): NETS(PCR1P)
+- pin16(TX1n_16): NETS(PCT1N)
+- pin17(TX1p_17): NETS(PCT1P)
+- pin18(RX2n_18): NETS(PCR2N)
+- pin19(RX2p_19): NETS(PCR2P)
+- pin20(TX2n_20): NETS(PCT2N)
+- pin21(TX2p_21): NETS(PCT2P)
+- pin22(ADDR_22): NETS(GND)
+- pin23(INT_N_23): NETS(U13_INT_N_23)
+- pin24(VCONN_FAULT_N_24): NETS(FAULTN)
+- pin25(SDA_25): NETS(SDA)
+- pin26(SCL_26): NETS(SCL)
+- pin27(ID_27): NETS(U13_ID_27)
+- pin28(GND_28): NETS(GND)
+- pin29(ENn_CC_29): NETS(GND)
+- pin30(VDD5_30): NETS(V5)
+- pin31(EP_31): NETS(GND)
+
+R26 (900kΩ undefined)
+- pin1(anode, pos, left): NETS(HOST_VBUS)
+- pin2(cathode, neg, right): NETS(VBDET)
+
+R27 (200kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(DIR)
+
+C93 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C94 (1uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+D3 (SMBJ5.0A)
+- pin1: NETS(GND)
+- pin2: NETS(HOST_VBUS)
+
+J5 (105450-0101)
+- pin1(SH_1): NETS(GND)
+- pin2(SH_2): NETS(GND)
+- pin3(SH_3): NETS(GND)
+- pin4(SH_4): NETS(GND)
+- pin5(GND_5): NETS(GND)
+- pin6(TX1__6): NETS(C1T1P)
+- pin7(TX1__7): NETS(C1T1N)
+- pin8(VBUS_8): NETS(C1BUS)
+- pin9(CC1_9): NETS(C1CC1)
+- pin10(D__10): NETS(C1DP)
+- pin11(D__11): NETS(C1DN)
+- pin12(SBU1_12): NETS(C1SB1)
+- pin13(VBUS_13): NETS(C1BUS)
+- pin14(RX2__14): NETS(C1R2N)
+- pin15(RX2__15): NETS(C1R2P)
+- pin16(GND_16): NETS(GND)
+- pin17(GND_17): NETS(GND)
+- pin18(RX1__18): NETS(C1R1P)
+- pin19(RX1__19): NETS(C1R1N)
+- pin20(VBUS_20): NETS(C1BUS)
+- pin21(SBU2_21): NETS(C1SB2)
+- pin22(D__22): NETS(C1DN)
+- pin23(D__23): NETS(C1DP)
+- pin24(CC2_24): NETS(C1CC2)
+- pin25(VBUS_25): NETS(C1BUS)
+- pin26(TX2__26): NETS(C1T2N)
+- pin27(TX2__27): NETS(C1T2P)
+- pin28(GND_28): NETS(GND)
+
+Z3 (TPD4E02B04DQAR)
+- pin1(IO1_1): NETS(C1T1P)
+- pin2(IO2_2): NETS(C1T1N)
+- pin3(GND_3): NETS(GND)
+- pin4(IO3_4): NETS(C1R1P)
+- pin5(IO4_5): NETS(C1R1N)
+- pin6(NC_6): NETS(Z3_NC_6)
+- pin7(NC_7): NETS(Z3_NC_7)
+- pin8(GND_8): NETS(GND)
+- pin9(NC_9): NETS(Z3_NC_9)
+- pin10(NC_10): NETS(Z3_NC_10)
+
+Z4 (TPD4E02B04DQAR)
+- pin1(IO1_1): NETS(C1T2P)
+- pin2(IO2_2): NETS(C1T2N)
+- pin3(GND_3): NETS(GND)
+- pin4(IO3_4): NETS(C1R2P)
+- pin5(IO4_5): NETS(C1R2N)
+- pin6(NC_6): NETS(Z4_NC_6)
+- pin7(NC_7): NETS(Z4_NC_7)
+- pin8(GND_8): NETS(GND)
+- pin9(NC_9): NETS(Z4_NC_9)
+- pin10(NC_10): NETS(Z4_NC_10)
+
+U11 (TPD6S300RUKR)
+- pin1(C_SBU1_1): NETS(C1SB1)
+- pin2(C_SBU2_2): NETS(C1SB2)
+- pin3(VBIAS_3): NETS(C1BIAS)
+- pin4(C_CC1_4): NETS(C1CC1)
+- pin5(C_CC2_5): NETS(C1CC2)
+- pin6(RPD_G2_6): NETS(GND)
+- pin7(RPD_G1_7): NETS(GND)
+- pin8(GND_8): NETS(GND)
+- pin9(FLT__9): NETS(FAULTN)
+- pin10(VPWR_10): NETS(V33)
+- pin11(CC2_11): NETS(C1B)
+- pin12(CC1_12): NETS(C1A)
+- pin13(GND_13): NETS(GND)
+- pin14(SBU2_14): NETS(U11_SBU2_14)
+- pin15(SBU1_15): NETS(U11_SBU1_15)
+- pin16(N_C__16): NETS(U11_N_C__16)
+- pin17(N_C__17): NETS(U11_N_C__17)
+- pin18(GND_18): NETS(GND)
+- pin19(D2_19): NETS(C1DN)
+- pin20(D1_20): NETS(C1DP)
+- pin21(EP_21): NETS(GND)
+
+C95 (100nF undefined)
+- pin1: NETS(C1BIAS)
+- pin2: NETS(GND)
+
+C96 (1uF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+U14 (HD3SS3212IRKSR)
+- pin1(RSVD1_1): NETS(U14_RSVD1_1)
+- pin2(OEn_2): NETS(GND)
+- pin3(A0p_3): NETS(C1RXP)
+- pin4(A0n_4): NETS(C1RXN)
+- pin5(GND_5): NETS(GND)
+- pin6(VCC_6): NETS(V33)
+- pin7(A1p_7): NETS(C1TXP)
+- pin8(A1n_8): NETS(C1TXN)
+- pin9(SEL_9): NETS(C1SEL)
+- pin10(RSVD2_10): NETS(U14_RSVD2_10)
+- pin11(GND_11): NETS(GND)
+- pin12(C1N_12): NETS(C1T2N)
+- pin13(C1P_13): NETS(C1T2P)
+- pin14(C0N_14): NETS(C1R2N)
+- pin15(C0P_15): NETS(C1R2P)
+- pin16(B1N_16): NETS(C1T1N)
+- pin17(B1P_17): NETS(C1T1P)
+- pin18(B0N_18): NETS(C1R1N)
+- pin19(B0P_19): NETS(C1R1P)
+- pin20(GND_20): NETS(GND)
+- pin21(EP_21): NETS(GND)
+
+C97 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+R28 (100kΩ undefined)
+- pin1(anode, pos, left): NETS(C1SEL)
+- pin2(cathode, neg, right): NETS(GND)
+
+U17 (TPS2553DBVR)
+- pin1(IN_1): NETS(V5)
+- pin2(GND_2): NETS(GND)
+- pin3(EN_3): NETS(C1VA)
+- pin4(_4): NETS(FAULTN)
+- pin5(ILIM_5): NETS(C1VAL)
+- pin6(OUT_6): NETS(C1A)
+
+R29 (82kΩ undefined)
+- pin1(anode, pos, left): NETS(C1VAL)
+- pin2(cathode, neg, right): NETS(GND)
+
+R30 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(C1VA)
+- pin2(cathode, neg, right): NETS(GND)
+
+C98 (1uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+U18 (TPS2553DBVR)
+- pin1(IN_1): NETS(V5)
+- pin2(GND_2): NETS(GND)
+- pin3(EN_3): NETS(C1VB)
+- pin4(_4): NETS(FAULTN)
+- pin5(ILIM_5): NETS(C1VBL)
+- pin6(OUT_6): NETS(C1B)
+
+R31 (82kΩ undefined)
+- pin1(anode, pos, left): NETS(C1VBL)
+- pin2(cathode, neg, right): NETS(GND)
+
+R32 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(C1VB)
+- pin2(cathode, neg, right): NETS(GND)
+
+C99 (1uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+U21 (TPS55289RYQR)
+- pin1(EN_1): NETS(C1UV)
+- pin2(MODE_2): NETS(V33)
+- pin3(SCL_3): NETS(SCL)
+- pin4(SDA_4): NETS(SDA)
+- pin5(DITH_5): NETS(GND)
+- pin6(FSW_6): NETS(C1FSW)
+- pin7(VIN_7): NETS(VIN)
+- pin8(SW1_8): NETS(C1SW1)
+- pin9(PGND_9): NETS(GND)
+- pin10(SW2_10): NETS(C1SW2)
+- pin11(VOUT_11): NETS(C1OUT)
+- pin12(ISP_12): NETS(C1OUT)
+- pin13(ISN_13): NETS(C1SRC)
+- pin14(FB_14): NETS(FAULTN)
+- pin15(COMP_15): NETS(C1COMP)
+- pin16(CDC_16): NETS(U21_CDC_16)
+- pin17(AGND_17): NETS(GND)
+- pin18(VCC_18): NETS(V5)
+- pin19(BOOT2_19): NETS(C1BT2)
+- pin20(BOOT1_20): NETS(C1BT1)
+- pin21(EXTVCC_21): NETS(GND)
+
+L4
+- pin1(anode, pos, left): NETS(C1SW1)
+- pin2(cathode, neg, right): NETS(C1SW2)
+
+C100 (100nF undefined)
+- pin1: NETS(C1BT1)
+- pin2: NETS(C1SW1)
+
+C101 (100nF undefined)
+- pin1: NETS(C1BT2)
+- pin2: NETS(C1SW2)
+
+R33 (150kΩ undefined)
+- pin1(anode, pos, left): NETS(VIN)
+- pin2(cathode, neg, right): NETS(C1UV)
+
+R34 (10kΩ undefined)
+- pin1(anode, pos, left): NETS(C1UV)
+- pin2(cathode, neg, right): NETS(GND)
+
+R35 (49.9kΩ undefined)
+- pin1(anode, pos, left): NETS(C1FSW)
+- pin2(cathode, neg, right): NETS(GND)
+
+C102 (10uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+R36 (10kΩ undefined)
+- pin1(anode, pos, left): NETS(C1COMP)
+- pin2(cathode, neg, right): NETS(C1CZ)
+
+C103 (4.7nF undefined)
+- pin1: NETS(C1CZ)
+- pin2: NETS(GND)
+
+C104 (47pF undefined)
+- pin1: NETS(C1COMP)
+- pin2: NETS(GND)
+
+C105 (10uF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C106 (10uF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C107 (10uF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C108 (100nF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C109 (100nF undefined)
+- pin1: NETS(C1OUT)
+- pin2: NETS(GND)
+
+C110 (22uF undefined)
+- pin1: NETS(C1OUT)
+- pin2: NETS(GND)
+
+C111 (22uF undefined)
+- pin1: NETS(C1OUT)
+- pin2: NETS(GND)
+
+C112 (22uF undefined)
+- pin1: NETS(C1OUT)
+- pin2: NETS(GND)
+
+C113 (22uF undefined)
+- pin1: NETS(C1OUT)
+- pin2: NETS(GND)
+
+R37 (10mΩ undefined)
+- pin1(anode, pos, left): NETS(C1OUT)
+- pin2(cathode, neg, right): NETS(C1SRC)
+
+U24 (TPS259470ARPWR)
+- pin1(EN_1): NETS(C1EN)
+- pin2(OVLO_2): NETS(C1OV)
+- pin3(PG_3): NETS(U24_PG_3)
+- pin4(FLT__4): NETS(FAULTN)
+- pin5(IN_5): NETS(C1SRC)
+- pin6(OUT_6): NETS(C1BUS)
+- pin7(DVDT_7): NETS(C1DVDT)
+- pin8(GND_8): NETS(GND)
+- pin9(ILM_9): NETS(C1ILIM)
+- pin10(ITIMER_10): NETS(U24_ITIMER_10)
+
+R38 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(C1EN)
+- pin2(cathode, neg, right): NETS(GND)
+
+R39 (174kΩ undefined)
+- pin1(anode, pos, left): NETS(C1SRC)
+- pin2(cathode, neg, right): NETS(C1OV)
+
+R40 (10kΩ undefined)
+- pin1(anode, pos, left): NETS(C1OV)
+- pin2(cathode, neg, right): NETS(GND)
+
+R41 (909Ω undefined)
+- pin1(anode, pos, left): NETS(C1ILIM)
+- pin2(cathode, neg, right): NETS(GND)
+
+C114 (1nF undefined)
+- pin1: NETS(C1DVDT)
+- pin2: NETS(GND)
+
+C115 (10uF undefined)
+- pin1: NETS(C1SRC)
+- pin2: NETS(GND)
+
+C116 (10uF undefined)
+- pin1: NETS(C1BUS)
+- pin2: NETS(GND)
+
+R42 (100kΩ undefined)
+- pin1(anode, pos, left): NETS(C1BUS)
+- pin2(cathode, neg, right): NETS(C1ADC)
+
+R43 (15kΩ undefined)
+- pin1(anode, pos, left): NETS(C1ADC)
+- pin2(cathode, neg, right): NETS(GND)
+
+C117 (1nF undefined)
+- pin1: NETS(C1ADC)
+- pin2: NETS(GND)
+
+R44 (330Ω undefined)
+- pin1(anode, pos, left): NETS(C1BUS)
+- pin2(cathode, neg, right): NETS(C1DRAIN)
+
+Q2 (2N7002)
+- pin1(G_1): NETS(C1DIS)
+- pin2(S_2): NETS(GND)
+- pin3(D_3): NETS(C1DRAIN)
+
+R45 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(C1DIS)
+- pin2(cathode, neg, right): NETS(GND)
+
+R46 (100kΩ undefined)
+- pin1(anode, pos, left): NETS(C1BUS)
+- pin2(cathode, neg, right): NETS(GND)
+
+D4 (SMBJ20A)
+- pin1: NETS(GND)
+- pin2: NETS(C1BUS)
+
+J6 (105450-0101)
+- pin1(SH_1): NETS(GND)
+- pin2(SH_2): NETS(GND)
+- pin3(SH_3): NETS(GND)
+- pin4(SH_4): NETS(GND)
+- pin5(GND_5): NETS(GND)
+- pin6(TX1__6): NETS(C2T1P)
+- pin7(TX1__7): NETS(C2T1N)
+- pin8(VBUS_8): NETS(C2BUS)
+- pin9(CC1_9): NETS(C2CC1)
+- pin10(D__10): NETS(C2DP)
+- pin11(D__11): NETS(C2DN)
+- pin12(SBU1_12): NETS(C2SB1)
+- pin13(VBUS_13): NETS(C2BUS)
+- pin14(RX2__14): NETS(C2R2N)
+- pin15(RX2__15): NETS(C2R2P)
+- pin16(GND_16): NETS(GND)
+- pin17(GND_17): NETS(GND)
+- pin18(RX1__18): NETS(C2R1P)
+- pin19(RX1__19): NETS(C2R1N)
+- pin20(VBUS_20): NETS(C2BUS)
+- pin21(SBU2_21): NETS(C2SB2)
+- pin22(D__22): NETS(C2DN)
+- pin23(D__23): NETS(C2DP)
+- pin24(CC2_24): NETS(C2CC2)
+- pin25(VBUS_25): NETS(C2BUS)
+- pin26(TX2__26): NETS(C2T2N)
+- pin27(TX2__27): NETS(C2T2P)
+- pin28(GND_28): NETS(GND)
+
+Z5 (TPD4E02B04DQAR)
+- pin1(IO1_1): NETS(C2T1P)
+- pin2(IO2_2): NETS(C2T1N)
+- pin3(GND_3): NETS(GND)
+- pin4(IO3_4): NETS(C2R1P)
+- pin5(IO4_5): NETS(C2R1N)
+- pin6(NC_6): NETS(Z5_NC_6)
+- pin7(NC_7): NETS(Z5_NC_7)
+- pin8(GND_8): NETS(GND)
+- pin9(NC_9): NETS(Z5_NC_9)
+- pin10(NC_10): NETS(Z5_NC_10)
+
+Z6 (TPD4E02B04DQAR)
+- pin1(IO1_1): NETS(C2T2P)
+- pin2(IO2_2): NETS(C2T2N)
+- pin3(GND_3): NETS(GND)
+- pin4(IO3_4): NETS(C2R2P)
+- pin5(IO4_5): NETS(C2R2N)
+- pin6(NC_6): NETS(Z6_NC_6)
+- pin7(NC_7): NETS(Z6_NC_7)
+- pin8(GND_8): NETS(GND)
+- pin9(NC_9): NETS(Z6_NC_9)
+- pin10(NC_10): NETS(Z6_NC_10)
+
+U12 (TPD6S300RUKR)
+- pin1(C_SBU1_1): NETS(C2SB1)
+- pin2(C_SBU2_2): NETS(C2SB2)
+- pin3(VBIAS_3): NETS(C2BIAS)
+- pin4(C_CC1_4): NETS(C2CC1)
+- pin5(C_CC2_5): NETS(C2CC2)
+- pin6(RPD_G2_6): NETS(GND)
+- pin7(RPD_G1_7): NETS(GND)
+- pin8(GND_8): NETS(GND)
+- pin9(FLT__9): NETS(FAULTN)
+- pin10(VPWR_10): NETS(V33)
+- pin11(CC2_11): NETS(C2B)
+- pin12(CC1_12): NETS(C2A)
+- pin13(GND_13): NETS(GND)
+- pin14(SBU2_14): NETS(U12_SBU2_14)
+- pin15(SBU1_15): NETS(U12_SBU1_15)
+- pin16(N_C__16): NETS(U12_N_C__16)
+- pin17(N_C__17): NETS(U12_N_C__17)
+- pin18(GND_18): NETS(GND)
+- pin19(D2_19): NETS(C2DN)
+- pin20(D1_20): NETS(C2DP)
+- pin21(EP_21): NETS(GND)
+
+C118 (100nF undefined)
+- pin1: NETS(C2BIAS)
+- pin2: NETS(GND)
+
+C119 (1uF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+U15 (HD3SS3212IRKSR)
+- pin1(RSVD1_1): NETS(U15_RSVD1_1)
+- pin2(OEn_2): NETS(GND)
+- pin3(A0p_3): NETS(C2RXP)
+- pin4(A0n_4): NETS(C2RXN)
+- pin5(GND_5): NETS(GND)
+- pin6(VCC_6): NETS(V33)
+- pin7(A1p_7): NETS(C2TXP)
+- pin8(A1n_8): NETS(C2TXN)
+- pin9(SEL_9): NETS(C2SEL)
+- pin10(RSVD2_10): NETS(U15_RSVD2_10)
+- pin11(GND_11): NETS(GND)
+- pin12(C1N_12): NETS(C2T2N)
+- pin13(C1P_13): NETS(C2T2P)
+- pin14(C0N_14): NETS(C2R2N)
+- pin15(C0P_15): NETS(C2R2P)
+- pin16(B1N_16): NETS(C2T1N)
+- pin17(B1P_17): NETS(C2T1P)
+- pin18(B0N_18): NETS(C2R1N)
+- pin19(B0P_19): NETS(C2R1P)
+- pin20(GND_20): NETS(GND)
+- pin21(EP_21): NETS(GND)
+
+C120 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+R47 (100kΩ undefined)
+- pin1(anode, pos, left): NETS(C2SEL)
+- pin2(cathode, neg, right): NETS(GND)
+
+U19 (TPS2553DBVR)
+- pin1(IN_1): NETS(V5)
+- pin2(GND_2): NETS(GND)
+- pin3(EN_3): NETS(C2VA)
+- pin4(_4): NETS(FAULTN)
+- pin5(ILIM_5): NETS(C2VAL)
+- pin6(OUT_6): NETS(C2A)
+
+R48 (82kΩ undefined)
+- pin1(anode, pos, left): NETS(C2VAL)
+- pin2(cathode, neg, right): NETS(GND)
+
+R49 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(C2VA)
+- pin2(cathode, neg, right): NETS(GND)
+
+C121 (1uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+U20 (TPS2553DBVR)
+- pin1(IN_1): NETS(V5)
+- pin2(GND_2): NETS(GND)
+- pin3(EN_3): NETS(C2VB)
+- pin4(_4): NETS(FAULTN)
+- pin5(ILIM_5): NETS(C2VBL)
+- pin6(OUT_6): NETS(C2B)
+
+R50 (82kΩ undefined)
+- pin1(anode, pos, left): NETS(C2VBL)
+- pin2(cathode, neg, right): NETS(GND)
+
+R51 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(C2VB)
+- pin2(cathode, neg, right): NETS(GND)
+
+C122 (1uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+U22 (TPS55289RYQR)
+- pin1(EN_1): NETS(C2UV)
+- pin2(MODE_2): NETS(GND)
+- pin3(SCL_3): NETS(SCL)
+- pin4(SDA_4): NETS(SDA)
+- pin5(DITH_5): NETS(GND)
+- pin6(FSW_6): NETS(C2FSW)
+- pin7(VIN_7): NETS(VIN)
+- pin8(SW1_8): NETS(C2SW1)
+- pin9(PGND_9): NETS(GND)
+- pin10(SW2_10): NETS(C2SW2)
+- pin11(VOUT_11): NETS(C2OUT)
+- pin12(ISP_12): NETS(C2OUT)
+- pin13(ISN_13): NETS(C2SRC)
+- pin14(FB_14): NETS(FAULTN)
+- pin15(COMP_15): NETS(C2COMP)
+- pin16(CDC_16): NETS(U22_CDC_16)
+- pin17(AGND_17): NETS(GND)
+- pin18(VCC_18): NETS(V5)
+- pin19(BOOT2_19): NETS(C2BT2)
+- pin20(BOOT1_20): NETS(C2BT1)
+- pin21(EXTVCC_21): NETS(GND)
+
+L5
+- pin1(anode, pos, left): NETS(C2SW1)
+- pin2(cathode, neg, right): NETS(C2SW2)
+
+C123 (100nF undefined)
+- pin1: NETS(C2BT1)
+- pin2: NETS(C2SW1)
+
+C124 (100nF undefined)
+- pin1: NETS(C2BT2)
+- pin2: NETS(C2SW2)
+
+R52 (150kΩ undefined)
+- pin1(anode, pos, left): NETS(VIN)
+- pin2(cathode, neg, right): NETS(C2UV)
+
+R53 (10kΩ undefined)
+- pin1(anode, pos, left): NETS(C2UV)
+- pin2(cathode, neg, right): NETS(GND)
+
+R54 (49.9kΩ undefined)
+- pin1(anode, pos, left): NETS(C2FSW)
+- pin2(cathode, neg, right): NETS(GND)
+
+C125 (10uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+R55 (10kΩ undefined)
+- pin1(anode, pos, left): NETS(C2COMP)
+- pin2(cathode, neg, right): NETS(C2CZ)
+
+C126 (4.7nF undefined)
+- pin1: NETS(C2CZ)
+- pin2: NETS(GND)
+
+C127 (47pF undefined)
+- pin1: NETS(C2COMP)
+- pin2: NETS(GND)
+
+C128 (10uF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C129 (10uF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C130 (10uF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C131 (100nF undefined)
+- pin1: NETS(VIN)
+- pin2: NETS(GND)
+
+C132 (100nF undefined)
+- pin1: NETS(C2OUT)
+- pin2: NETS(GND)
+
+C133 (22uF undefined)
+- pin1: NETS(C2OUT)
+- pin2: NETS(GND)
+
+C134 (22uF undefined)
+- pin1: NETS(C2OUT)
+- pin2: NETS(GND)
+
+C135 (22uF undefined)
+- pin1: NETS(C2OUT)
+- pin2: NETS(GND)
+
+C136 (22uF undefined)
+- pin1: NETS(C2OUT)
+- pin2: NETS(GND)
+
+R56 (10mΩ undefined)
+- pin1(anode, pos, left): NETS(C2OUT)
+- pin2(cathode, neg, right): NETS(C2SRC)
+
+U25 (TPS259470ARPWR)
+- pin1(EN_1): NETS(C2EN)
+- pin2(OVLO_2): NETS(C2OV)
+- pin3(PG_3): NETS(U25_PG_3)
+- pin4(FLT__4): NETS(FAULTN)
+- pin5(IN_5): NETS(C2SRC)
+- pin6(OUT_6): NETS(C2BUS)
+- pin7(DVDT_7): NETS(C2DVDT)
+- pin8(GND_8): NETS(GND)
+- pin9(ILM_9): NETS(C2ILIM)
+- pin10(ITIMER_10): NETS(U25_ITIMER_10)
+
+R57 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(C2EN)
+- pin2(cathode, neg, right): NETS(GND)
+
+R58 (174kΩ undefined)
+- pin1(anode, pos, left): NETS(C2SRC)
+- pin2(cathode, neg, right): NETS(C2OV)
+
+R59 (10kΩ undefined)
+- pin1(anode, pos, left): NETS(C2OV)
+- pin2(cathode, neg, right): NETS(GND)
+
+R60 (909Ω undefined)
+- pin1(anode, pos, left): NETS(C2ILIM)
+- pin2(cathode, neg, right): NETS(GND)
+
+C137 (1nF undefined)
+- pin1: NETS(C2DVDT)
+- pin2: NETS(GND)
+
+C138 (10uF undefined)
+- pin1: NETS(C2SRC)
+- pin2: NETS(GND)
+
+C139 (10uF undefined)
+- pin1: NETS(C2BUS)
+- pin2: NETS(GND)
+
+R61 (100kΩ undefined)
+- pin1(anode, pos, left): NETS(C2BUS)
+- pin2(cathode, neg, right): NETS(C2ADC)
+
+R62 (15kΩ undefined)
+- pin1(anode, pos, left): NETS(C2ADC)
+- pin2(cathode, neg, right): NETS(GND)
+
+C140 (1nF undefined)
+- pin1: NETS(C2ADC)
+- pin2: NETS(GND)
+
+R63 (330Ω undefined)
+- pin1(anode, pos, left): NETS(C2BUS)
+- pin2(cathode, neg, right): NETS(C2DRAIN)
+
+Q3 (2N7002)
+- pin1(G_1): NETS(C2DIS)
+- pin2(S_2): NETS(GND)
+- pin3(D_3): NETS(C2DRAIN)
+
+R64 (47kΩ undefined)
+- pin1(anode, pos, left): NETS(C2DIS)
+- pin2(cathode, neg, right): NETS(GND)
+
+R65 (100kΩ undefined)
+- pin1(anode, pos, left): NETS(C2BUS)
+- pin2(cathode, neg, right): NETS(GND)
+
+D5 (SMBJ20A)
+- pin1: NETS(GND)
+- pin2: NETS(C2BUS)
+
+J3 (HC-USB3.0-L168-WP)
+- pin1(VBUS_1): NETS(A1BUS)
+- pin2(D__2): NETS(A1M)
+- pin3(D__3): NETS(A1P)
+- pin4(GND_4): NETS(GND)
+- pin5(SSRX__5): NETS(A1RXN)
+- pin6(SSRX__6): NETS(A1RXP)
+- pin7(GND_DRAN_7): NETS(GND)
+- pin8(SSTX__8): NETS(A1TXN)
+- pin9(SSTX__9): NETS(A1TXP)
+- pin10(SH_10): NETS(GND)
+- pin11(SH_11): NETS(GND)
+
+Z7 (TPD4E02B04DQAR)
+- pin1(IO1_1): NETS(A1TXP)
+- pin2(IO2_2): NETS(A1TXN)
+- pin3(GND_3): NETS(GND)
+- pin4(IO3_4): NETS(A1RXP)
+- pin5(IO4_5): NETS(A1RXN)
+- pin6(NC_6): NETS(Z7_NC_6)
+- pin7(NC_7): NETS(Z7_NC_7)
+- pin8(GND_8): NETS(GND)
+- pin9(NC_9): NETS(Z7_NC_9)
+- pin10(NC_10): NETS(Z7_NC_10)
+
+Z8 (TPD4E02B04DQAR)
+- pin1(IO1_1): NETS(A1M)
+- pin2(IO2_2): NETS(A1P)
+- pin3(GND_3): NETS(GND)
+- pin4(IO3_4): NETS(GND)
+- pin5(IO4_5): NETS(GND)
+- pin6(NC_6): NETS(Z8_NC_6)
+- pin7(NC_7): NETS(Z8_NC_7)
+- pin8(GND_8): NETS(GND)
+- pin9(NC_9): NETS(Z8_NC_9)
+- pin10(NC_10): NETS(Z8_NC_10)
+
+U26 (TPS2546RTER)
+- pin1(IN_1): NETS(V5)
+- pin2(DM_OUT_2): NETS(A1M)
+- pin3(DP_OUT_3): NETS(A1P)
+- pin4(ILIM_SEL_4): NETS(V33)
+- pin5(EN_5): NETS(A1CTL)
+- pin6(CLT1_6): NETS(V33)
+- pin7(CLT2_7): NETS(V33)
+- pin8(CLT3_8): NETS(V33)
+- pin9(_9): NETS(A1STAT)
+- pin10(DP_IN_10): NETS(A1DP)
+- pin11(DM_IN_11): NETS(A1DN)
+- pin12(OUT_12): NETS(A1OUT)
+- pin13(_13): NETS(A1CTL)
+- pin14(GND_14): NETS(GND)
+- pin15(ILIM_LO_15): NETS(A1LO)
+- pin16(ILIM_HI_16): NETS(A1HI)
+- pin17(EP_17): NETS(GND)
+
+R66 (27.4kΩ undefined)
+- pin1(anode, pos, left): NETS(A1HI)
+- pin2(cathode, neg, right): NETS(GND)
+
+R67 (80.6kΩ undefined)
+- pin1(anode, pos, left): NETS(A1LO)
+- pin2(cathode, neg, right): NETS(GND)
+
+R68 (10kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(A1STAT)
+
+C141 (1uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+C142 (10uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+R69 (30mΩ undefined)
+- pin1(anode, pos, left): NETS(A1OUT)
+- pin2(cathode, neg, right): NETS(A1BUS)
+
+C143 (150uF undefined)
+- pin1: NETS(A1BUS)
+- pin2: NETS(GND)
+
+U28 (INA190A2IDCKR)
+- pin1(REF_1): NETS(GND)
+- pin2(GND_2): NETS(GND)
+- pin3(VS_3): NETS(V33)
+- pin4(INP_4): NETS(A1OUT)
+- pin5(INN_5): NETS(A1BUS)
+- pin6(OUT_6): NETS(A1I)
+
+C144 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+J4 (HC-USB3.0-L168-WP)
+- pin1(VBUS_1): NETS(A2BUS)
+- pin2(D__2): NETS(A2M)
+- pin3(D__3): NETS(A2P)
+- pin4(GND_4): NETS(GND)
+- pin5(SSRX__5): NETS(A2RXN)
+- pin6(SSRX__6): NETS(A2RXP)
+- pin7(GND_DRAN_7): NETS(GND)
+- pin8(SSTX__8): NETS(A2TXN)
+- pin9(SSTX__9): NETS(A2TXP)
+- pin10(SH_10): NETS(GND)
+- pin11(SH_11): NETS(GND)
+
+Z9 (TPD4E02B04DQAR)
+- pin1(IO1_1): NETS(A2TXP)
+- pin2(IO2_2): NETS(A2TXN)
+- pin3(GND_3): NETS(GND)
+- pin4(IO3_4): NETS(A2RXP)
+- pin5(IO4_5): NETS(A2RXN)
+- pin6(NC_6): NETS(Z9_NC_6)
+- pin7(NC_7): NETS(Z9_NC_7)
+- pin8(GND_8): NETS(GND)
+- pin9(NC_9): NETS(Z9_NC_9)
+- pin10(NC_10): NETS(Z9_NC_10)
+
+Z10 (TPD4E02B04DQAR)
+- pin1(IO1_1): NETS(A2M)
+- pin2(IO2_2): NETS(A2P)
+- pin3(GND_3): NETS(GND)
+- pin4(IO3_4): NETS(GND)
+- pin5(IO4_5): NETS(GND)
+- pin6(NC_6): NETS(Z10_NC_6)
+- pin7(NC_7): NETS(Z10_NC_7)
+- pin8(GND_8): NETS(GND)
+- pin9(NC_9): NETS(Z10_NC_9)
+- pin10(NC_10): NETS(Z10_NC_10)
+
+U27 (TPS2546RTER)
+- pin1(IN_1): NETS(V5)
+- pin2(DM_OUT_2): NETS(A2M)
+- pin3(DP_OUT_3): NETS(A2P)
+- pin4(ILIM_SEL_4): NETS(V33)
+- pin5(EN_5): NETS(A2CTL)
+- pin6(CLT1_6): NETS(V33)
+- pin7(CLT2_7): NETS(V33)
+- pin8(CLT3_8): NETS(V33)
+- pin9(_9): NETS(A2STAT)
+- pin10(DP_IN_10): NETS(A2DP)
+- pin11(DM_IN_11): NETS(A2DN)
+- pin12(OUT_12): NETS(A2OUT)
+- pin13(_13): NETS(A2CTL)
+- pin14(GND_14): NETS(GND)
+- pin15(ILIM_LO_15): NETS(A2LO)
+- pin16(ILIM_HI_16): NETS(A2HI)
+- pin17(EP_17): NETS(GND)
+
+R70 (27.4kΩ undefined)
+- pin1(anode, pos, left): NETS(A2HI)
+- pin2(cathode, neg, right): NETS(GND)
+
+R71 (80.6kΩ undefined)
+- pin1(anode, pos, left): NETS(A2LO)
+- pin2(cathode, neg, right): NETS(GND)
+
+R72 (10kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(A2STAT)
+
+C145 (1uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+C146 (10uF undefined)
+- pin1: NETS(V5)
+- pin2: NETS(GND)
+
+R73 (30mΩ undefined)
+- pin1(anode, pos, left): NETS(A2OUT)
+- pin2(cathode, neg, right): NETS(A2BUS)
+
+C147 (150uF undefined)
+- pin1: NETS(A2BUS)
+- pin2: NETS(GND)
+
+U29 (INA190A2IDCKR)
+- pin1(REF_1): NETS(GND)
+- pin2(GND_2): NETS(GND)
+- pin3(VS_3): NETS(V33)
+- pin4(INP_4): NETS(A2OUT)
+- pin5(INN_5): NETS(A2BUS)
+- pin6(OUT_6): NETS(A2I)
+
+C148 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+U4 (STM32G0B1CBT6)
+- pin1(PC13_1): NETS(LED_PWR)
+- pin2(PC14_OSC32_IN_2): NETS(LED_FAULT)
+- pin3(PC15_OSC32_OUT_3): NETS(LED_PC)
+- pin4(VBAT_4): NETS(V33)
+- pin5(VREF__5): NETS(V33)
+- pin6(VDD_6): NETS(V33)
+- pin7(VSS_7): NETS(GND)
+- pin8(PF0_OSC_IN_8): NETS(H1RST)
+- pin9(PF1_OSC_OUT_9): NETS(H2RST)
+- pin10(PF2_NRST_10): NETS(NRST)
+- pin11(PA0_11): NETS(C1ADC)
+- pin12(PA1_12): NETS(C2ADC)
+- pin13(PA2_13): NETS(A1I)
+- pin14(PA3_14): NETS(A2I)
+- pin15(PA4_15): NETS(A1STAT)
+- pin16(PA5_16): NETS(A2STAT)
+- pin17(PA6_17): NETS(C1EN)
+- pin18(PA7_18): NETS(C2EN)
+- pin19(PB0_19): NETS(C1DIS)
+- pin20(PB1_20): NETS(C2DIS)
+- pin21(PB2_21): NETS(FAULTN)
+- pin22(PB10_22): NETS(C1VA)
+- pin23(PB11_23): NETS(C1VB)
+- pin24(PB12_24): NETS(C1SEL)
+- pin25(PB13_25): NETS(C1CTL)
+- pin26(PB14_26): NETS(C2CTL)
+- pin27(PB15_27): NETS(C1B)
+- pin28(PA8_28): NETS(C1A)
+- pin29(PA9_29): NETS(U4_PA9_29)
+- pin30(PC6_30): NETS(C2VA)
+- pin31(PC7_31): NETS(C2VB)
+- pin32(PA10_32): NETS(U4_PA10_32)
+- pin33(PA11_PA9__33): NETS(C2SEL)
+- pin34(PA12_PA10__34): NETS(LED_A1)
+- pin35(PA13_35): NETS(SWDIO)
+- pin36(PA14_BOOT0_36): NETS(SWCLK)
+- pin37(PA15_37): NETS(LED_A2)
+- pin38(PD0_38): NETS(C2A)
+- pin39(PD1_39): NETS(U4_PD1_39)
+- pin40(PD2_40): NETS(C2B)
+- pin41(PD3_41): NETS(U4_PD3_41)
+- pin42(PB3_42): NETS(LED_C1)
+- pin43(PB4_43): NETS(LED_C2)
+- pin44(PB5_44): NETS(LED_PD1)
+- pin45(PB6_45): NETS(SCL)
+- pin46(PB7_46): NETS(SDA)
+- pin47(PB8_47): NETS(LED_PD2)
+- pin48(PB9_48): NETS(U4_PB9_48)
+
+C149 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C150 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C151 (100nF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+C152 (4.7uF undefined)
+- pin1: NETS(V33)
+- pin2: NETS(GND)
+
+R74 (10kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(NRST)
+
+C153 (100nF undefined)
+- pin1: NETS(NRST)
+- pin2: NETS(GND)
+
+R75 (2.2kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(SCL)
+
+R76 (2.2kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(SDA)
+
+R77 (2.2kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(FAULTN)
+
+J8 (SWD 1x5 2.54mm)
+- pin1(VTREF_1): NETS(V33)
+- pin2(SWDIO_2): NETS(SWDIO)
+- pin3(GND_3): NETS(GND)
+- pin4(SWCLK_4): NETS(SWCLK)
+- pin5(NRST_5): NETS(NRST)
+
+R78 (1kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(L_PWR)
+
+D6
+- pin1: NETS(L_PWR)
+- pin2: NETS(LED_PWR)
+
+R79 (1kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(L_FAULT)
+
+D7
+- pin1: NETS(L_FAULT)
+- pin2: NETS(LED_FAULT)
+
+R80 (1kΩ undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(L_PC)
+
+D8
+- pin1: NETS(L_PC)
+- pin2: NETS(LED_PC)
+
+R81 (470Ω undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(L_A1)
+
+D9
+- pin1: NETS(L_A1)
+- pin2: NETS(LED_A1)
+
+R82 (470Ω undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(L_A2)
+
+D10
+- pin1: NETS(L_A2)
+- pin2: NETS(LED_A2)
+
+R83 (470Ω undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(L_C1)
+
+D11
+- pin1: NETS(L_C1)
+- pin2: NETS(LED_C1)
+
+R84 (470Ω undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(L_PD1)
+
+D12
+- pin1: NETS(L_PD1)
+- pin2: NETS(LED_PD1)
+
+R85 (470Ω undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(L_C2)
+
+D13
+- pin1: NETS(L_C2)
+- pin2: NETS(LED_C2)
+
+R86 (470Ω undefined)
+- pin1(anode, pos, left): NETS(V33)
+- pin2(cathode, neg, right): NETS(L_PD2)
+
+D14
+- pin1: NETS(L_PD2)
+- pin2: NETS(LED_PD2)
+

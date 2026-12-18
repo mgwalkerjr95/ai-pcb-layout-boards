@@ -1,0 +1,36 @@
+Segment,P planar mm,N planar mm,P vias,N vias,abs planar delta mm,widths mm,layers,fixed coupled length per leg mm,continuous 90 ohm verified
+A1RAW,5.158,1.612,2,0,3.546,0.1,bottom top,0.0,NO
+A1RX,27.572,27.509,2,3,0.063,0.1 0.11 0.19,bottom inner1 inner2 top,19.36,NO
+A1TX,24.242,28.564,2,2,4.322,0.11 0.19,bottom inner1 inner2 top,18.48,NO
+A2RAW,3.367,3.479,0,0,0.112,0.1,top,0.0,NO
+A2RX,24.449,21.79,3,3,2.659,0.11 0.19,bottom inner1 inner2 top,11.86,NO
+A2TX,13.882,18.549,2,3,4.667,0.1 0.11 0.19,bottom inner1 inner2 top,8.06,NO
+C1R1,11.762,10.334,4,3,1.428,0.1 0.11,bottom inner1 inner2 top,0.0,NO
+C1R2,7.706,10.457,0,2,2.751,0.11,inner2 top,0.0,NO
+C1RAW,2.317,1.799,0,0,0.518,0.11,top,0.0,NO
+C1RX,38.189,36.558,3,2,1.631,0.1 0.11 0.19,bottom inner2 top,35.04,NO
+C1T1,9.865,11.432,2,3,1.567,0.1 0.11,bottom inner1 top,0.0,NO
+C1T2,12.024,14.085,3,4,2.061,0.11,inner1 inner2 top,0.0,NO
+C1TX,31.592,31.066,2,2,0.525,0.11 0.19,bottom top,29.26,NO
+C2R1,10.683,7.826,2,2,2.857,0.1 0.11,inner1 top,0.0,NO
+C2R2,7.23,9.928,2,3,2.698,0.11,inner1 top,0.0,NO
+C2RAW,1.874,2.202,0,2,0.328,0.1 0.11,inner1 top,0.0,NO
+C2RX,62.917,60.359,3,2,2.558,0.1 0.11 0.19,bottom inner1 top,59.11,NO
+C2T1,9.292,11.845,2,0,2.553,0.1 0.11,inner2 top,0.0,NO
+C2T2,9.292,11.752,3,4,2.46,0.11,bottom inner1 inner2 top,0.0,NO
+C2TX,47.192,48.909,2,2,1.717,0.11 0.19,bottom top,45.31,NO
+CASRAW,2.741,2.216,0,0,0.524,0.11,top,0.0,NO
+CASRET,3.087,2.033,2,0,1.054,0.11,inner2 top,0.0,NO
+CASRX,19.11,18.186,2,3,0.924,0.11 0.19,bottom inner1 top,14.04,NO
+CASTX,20.067,18.624,3,2,1.442,0.11 0.19,bottom inner2 top,15.73,NO
+GLRAW,2.523,3.139,2,2,0.617,0.1 0.11,inner1 inner2 top,0.0,NO
+PCR1,12.962,12.481,2,3,0.481,0.1 0.11,inner1 inner2 top,0.0,NO
+PCR2,9.149,10.057,0,2,0.908,0.1,bottom top,0.0,NO
+PCRAW,3.365,7.078,0,2,3.714,0.11,inner2 top,0.0,NO
+PCRX,25.025,22.98,3,2,2.045,0.1 0.11 0.19,bottom inner2 top,21.47,NO
+PCT1,10.858,11.454,3,3,0.596,0.1 0.11,inner1 inner2 top,0.0,NO
+PCT2,9.772,12.659,3,4,2.887,0.1,bottom inner1 inner2 top,0.0,NO
+PCTX,24.315,23.354,2,2,0.961,0.11 0.19,bottom top,20.52,NO
+SDRAW,4.353,5.108,2,2,0.755,0.11,inner1 top,0.0,NO
+SDRX,22.528,20.304,3,2,2.224,0.1 0.11 0.19,bottom inner2 top,17.58,NO
+SDTX,20.71,19.943,3,2,0.766,0.1 0.11 0.19,bottom inner2 top,15.68,NO

@@ -1,0 +1,6 @@
+Refdes,Qty,Value / function,MPN or part family,JLCPCB,Package,Lookup quantity,Snapshot status,Engineering note,JLCPCB detail
+R5,1,32k,,,0402,,Select and verify,1% or better,
+L3,1,1uH 3A,BWVF003030151R0M00,C17688895,3030,0,Out of stock,"Confirm RMS, saturation and core loss hot",https://jlcpcb.com/partdetail/C17688895
+R26,1,900k,,,0402,,Select and verify,1% or better,
+R41 R60,2,909,RC-02W9090FT,C321642,0402,0,Out of stock,1% or better,https://jlcpcb.com/partdetail/C321642
+C143 C147,2,150u 10V,UWT1A151MCL1GS,C445077,D6.3 SMD,0,Out of stock,Low ESR polarized,https://jlcpcb.com/partdetail/C445077

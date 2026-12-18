@@ -1,0 +1,233 @@
+Detected entrypoint: 'index.circuit.tsx'
+<SchematicSheet name="S1" id="schematic_sheet_0">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="J1" positionAnchor="center" schX="-18" schY="8" width="1.5" height="0.6" />
+<SchematicBoxPlacement componentName="F1" positionAnchor="center" schX="0" schY="12" width="1.5" height="0.4" />
+<SchematicBoxPlacement componentName="C1" positionAnchor="center" schX="15" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="U5" positionAnchor="center" schX="-18" schY="-5" width="1.7" height="1.6" />
+<SchematicBoxPlacement componentName="R2" positionAnchor="center" schX="3.75" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R3" positionAnchor="center" schX="7.5" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C3" positionAnchor="center" schX="11.25" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C4" positionAnchor="center" schX="15" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C5" positionAnchor="center" schX="18.75" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C6" positionAnchor="center" schX="0" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C7" positionAnchor="center" schX="3.75" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C8" positionAnchor="center" schX="7.5" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="U6" positionAnchor="center" schX="-9" schY="-5" width="1.7" height="1.6" />
+<SchematicBoxPlacement componentName="R4" positionAnchor="center" schX="18.75" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R5" positionAnchor="center" schX="0" schY="2.1" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C10" positionAnchor="center" schX="3.75" schY="2.1" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C11" positionAnchor="center" schX="7.5" schY="2.1" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C12" positionAnchor="center" schX="11.25" schY="2.1" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C13" positionAnchor="center" schX="15" schY="2.1" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C14" positionAnchor="center" schX="18.75" schY="2.1" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C15" positionAnchor="center" schX="0" schY="-1.2" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="U7" positionAnchor="center" schX="-18" schY="-18" width="1.6" height="0.8" />
+<SchematicBoxPlacement componentName="C16" positionAnchor="center" schX="15" schY="-1.2" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<FuseShouldUseSchematicSymbol componentName="F1" severity="warning" message="Use a fuse symbol for F1." />
+<DecouplingCapacitorsNotCloseTogether rail="VIN" ground="GND" capacitorNames="C1, C3, C4, C5, C10, C11, C12" maxBodyGap="6" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between VIN and GND closer together in this schematic block. Preserve their net connections." />
+<DecouplingCapacitorsNotCloseTogether rail="V5" ground="GND" capacitorNames="C6, C7, C8" maxBodyGap="2.85" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V5 and GND closer together in this schematic block. Preserve their net connections." />
+<DecouplingCapacitorsNotCloseTogether rail="V33" ground="GND" capacitorNames="C13, C14, C15, C16" maxBodyGap="14.1" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V33 and GND closer together in this schematic block. Preserve their net connections." />
+<RailPathTooSpreadOut hostName="J1" pinName="P2_4" railType="ground" pathSpan="16.85" pathLength="23.35" message="Visible path from J1.P2_4 to ground spans 16.85 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="U7" pinName="GND_2" railType="ground" pathSpan="30.971" pathLength="39.742" message="Visible path from U7.GND_2 to ground spans 30.97 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<ResistorDividerSeparatedFromChip hostComponentName="U5" supplyResistorName="R2" groundResistorName="R3" message="Place the divider R2 / R3 beside its connected pin on the left side of U5. Both resistors are beyond the opposite chip edge. Keep supply above ground and make the tap connection direct, preserving values, symbols and all pin connections. Leave room for labels and reroute affected traces." />
+<ResistorDividerSeparatedFromChip hostComponentName="U6" supplyResistorName="R4" groundResistorName="R5" message="Place the divider R4 / R5 beside its connected pin on the left side of U6. Both resistors are beyond the opposite chip edge. Keep supply above ground and make the tap connection direct, preserving values, symbols and all pin connections. Leave room for labels and reroute affected traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S2" id="schematic_sheet_1">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U1" positionAnchor="center" schX="-18" schY="8" width="3.2" height="6" />
+<SchematicBoxPlacement componentName="C18" positionAnchor="center" schX="0" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C19" positionAnchor="center" schX="3.75" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C20" positionAnchor="center" schX="7.5" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C21" positionAnchor="center" schX="11.25" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C22" positionAnchor="center" schX="15" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C23" positionAnchor="center" schX="18.75" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C24" positionAnchor="center" schX="0" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C25" positionAnchor="center" schX="3.75" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C26" positionAnchor="center" schX="7.5" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C27" positionAnchor="center" schX="11.25" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C28" positionAnchor="center" schX="15" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C29" positionAnchor="center" schX="18.75" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C30" positionAnchor="center" schX="0" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C31" positionAnchor="center" schX="3.75" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C32" positionAnchor="center" schX="7.5" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C33" positionAnchor="center" schX="11.25" schY="5.4" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<DecouplingCapacitorsNotCloseTogether rail="V12" ground="GND" capacitorNames="C18, C21, C22, C24, C25, C27, C28, C30, C32" maxBodyGap="3.926" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V12 and GND closer together in this schematic block. Preserve their net connections." />
+<DecouplingCapacitorsNotCloseTogether rail="V33" ground="GND" capacitorNames="C19, C20, C23, C26, C29, C31, C33" maxBodyGap="7.131" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V33 and GND closer together in this schematic block. Preserve their net connections." />
+<RailPathTooSpreadOut hostName="U1" pinName="VDD33_31" railType="power" pathSpan="23.5" pathLength="28.59" message="Visible path from U1.VDD33_31 to power spans 23.50 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S3" id="schematic_sheet_2">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U2" positionAnchor="center" schX="-18" schY="8" width="3.2" height="6" />
+<SchematicBoxPlacement componentName="C44" positionAnchor="center" schX="0" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C45" positionAnchor="center" schX="3.75" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C46" positionAnchor="center" schX="7.5" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C47" positionAnchor="center" schX="11.25" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C48" positionAnchor="center" schX="15" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C49" positionAnchor="center" schX="18.75" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C50" positionAnchor="center" schX="0" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C51" positionAnchor="center" schX="3.75" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C52" positionAnchor="center" schX="7.5" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C53" positionAnchor="center" schX="11.25" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C54" positionAnchor="center" schX="15" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C55" positionAnchor="center" schX="18.75" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C56" positionAnchor="center" schX="0" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C57" positionAnchor="center" schX="3.75" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C58" positionAnchor="center" schX="7.5" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C59" positionAnchor="center" schX="11.25" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="U9" positionAnchor="center" schX="-9" schY="-5" width="1.7" height="0.8" />
+<SchematicBoxPlacement componentName="C71" positionAnchor="center" schX="11.25" schY="-4.5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C74" positionAnchor="center" schX="0" schY="-7.8" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C75" positionAnchor="center" schX="3.75" schY="-7.8" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<DecouplingCapacitorsNotCloseTogether rail="V12" ground="GND" capacitorNames="C44, C47, C48, C50, C51, C53, C54, C56, C58" maxBodyGap="3.926" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V12 and GND closer together in this schematic block. Preserve their net connections." />
+<DecouplingCapacitorsNotCloseTogether rail="V33" ground="GND" capacitorNames="C45, C46, C49, C52, C55, C57, C59" maxBodyGap="7.131" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V33 and GND closer together in this schematic block. Preserve their net connections." />
+<DecouplingCapacitorsNotCloseTogether rail="V5" ground="GND" capacitorNames="C71, C74" maxBodyGap="10.696" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V5 and GND closer together in this schematic block. Preserve their net connections." />
+<RailPathTooSpreadOut hostName="U2" pinName="VDD33_31" railType="power" pathSpan="23.5" pathLength="28.59" message="Visible path from U2.VDD33_31 to power spans 23.50 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="U9" pinName="VIN_1" railType="power" pathSpan="9.2" pathLength="9.84" message="Visible path from U9.VIN_1 to power spans 9.20 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="U9" pinName="GND_2" railType="ground" pathSpan="9.941" pathLength="10.761" message="Visible path from U9.GND_2 to ground spans 9.94 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="U9" pinName="QOD_5" railType="ground" pathSpan="11.5" pathLength="19.03" message="Visible path from U9.QOD_5 to ground spans 11.50 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="U9" pinName="VOUT_6" railType="ground" pathSpan="11.5" pathLength="18.83" message="Visible path from U9.VOUT_6 to ground spans 11.50 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S5" id="schematic_sheet_4">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U10" positionAnchor="center" schX="-9" schY="-5" width="1.9" height="2.4" />
+<SchematicBoxPlacement componentName="C91" positionAnchor="center" schX="0" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C92" positionAnchor="center" schX="3.75" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C93" positionAnchor="center" schX="15" schY="12" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<DecouplingCapacitorsNotCloseTogether rail="V33" ground="GND" capacitorNames="C92, C93" maxBodyGap="10.35" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V33 and GND closer together in this schematic block. Preserve their net connections." />
+<CapacitorSeparatedFromChipPins hostComponentName="U10" capacitorName="C91" maxPinDistance="19.647" maxRecommendedPinDistance="4" message="Place C91 beside its connected pin on the left side of U10, with ground at the other terminal. Preserve connections and symbol orientation, leave room for labels, and reroute the wire; exact alignment is not required." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S6" id="schematic_sheet_5">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U11" positionAnchor="center" schX="-9" schY="-5" width="1.9" height="2.4" />
+<SchematicBoxPlacement componentName="C95" positionAnchor="center" schX="0" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C96" positionAnchor="center" schX="3.75" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C97" positionAnchor="center" schX="7.5" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C98" positionAnchor="center" schX="0" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C99" positionAnchor="center" schX="11.25" schY="8.7" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<DecouplingCapacitorsNotCloseTogether rail="V33" ground="GND" capacitorNames="C96, C97" maxBodyGap="2.85" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V33 and GND closer together in this schematic block. Preserve their net connections." />
+<DecouplingCapacitorsNotCloseTogether rail="V5" ground="GND" capacitorNames="C98, C99" maxBodyGap="10.35" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V5 and GND closer together in this schematic block. Preserve their net connections." />
+<CapacitorSeparatedFromChipPins hostComponentName="U11" capacitorName="C95" maxPinDistance="19.647" maxRecommendedPinDistance="4" message="Place C95 beside its connected pin on the left side of U11, with ground at the other terminal. Preserve connections and symbol orientation, leave room for labels, and reroute the wire; exact alignment is not required." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S7" id="schematic_sheet_6">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U21" positionAnchor="center" schX="-18" schY="8" width="2" height="2.4" />
+<SchematicBoxPlacement componentName="R33" positionAnchor="center" schX="11.25" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R34" positionAnchor="center" schX="15" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R35" positionAnchor="center" schX="18.75" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C104" positionAnchor="center" schX="11.25" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C105" positionAnchor="center" schX="15" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C106" positionAnchor="center" schX="18.75" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C107" positionAnchor="center" schX="0" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C108" positionAnchor="center" schX="3.75" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="Q2" positionAnchor="center" schX="-18" schY="-5" width="1.4" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<DecouplingCapacitorsNotCloseTogether rail="VIN" ground="GND" capacitorNames="C105, C106, C107, C108" maxBodyGap="10.696" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between VIN and GND closer together in this schematic block. Preserve their net connections." />
+<ResistorSeparatedFromChipPin hostComponentName="U21" resistorName="R35" pinDistance="38.392" maxRecommendedPinDistance="4" message="Place R35 beside its connected pin on the left side of U21 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+<RailPathTooSpreadOut hostName="U21" pinName="EN_1" railType="power" pathSpan="30.85" pathLength="34.35" message="Visible path from U21.EN_1 to power spans 30.85 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="U21" pinName="COMP_15" railType="ground" pathSpan="27.85" pathLength="35.342" message="Visible path from U21.COMP_15 to ground spans 27.85 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="Q2" pinName="S_2" railType="ground" pathSpan="27.421" pathLength="33.832" message="Visible path from Q2.S_2 to ground spans 27.42 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<ResistorDividerSeparatedFromChip hostComponentName="U21" supplyResistorName="R33" groundResistorName="R34" message="Place the divider R33 / R34 beside its connected pin on the left side of U21. Both resistors are beyond the opposite chip edge. Keep supply above ground and make the tap connection direct, preserving values, symbols and all pin connections. Leave room for labels and reroute affected traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S8" id="schematic_sheet_7">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U12" positionAnchor="center" schX="-9" schY="-5" width="1.9" height="2.4" />
+<SchematicBoxPlacement componentName="C118" positionAnchor="center" schX="0" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C119" positionAnchor="center" schX="3.75" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C120" positionAnchor="center" schX="7.5" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C121" positionAnchor="center" schX="0" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C122" positionAnchor="center" schX="11.25" schY="8.7" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<DecouplingCapacitorsNotCloseTogether rail="V33" ground="GND" capacitorNames="C119, C120" maxBodyGap="2.85" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V33 and GND closer together in this schematic block. Preserve their net connections." />
+<DecouplingCapacitorsNotCloseTogether rail="V5" ground="GND" capacitorNames="C121, C122" maxBodyGap="10.35" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V5 and GND closer together in this schematic block. Preserve their net connections." />
+<CapacitorSeparatedFromChipPins hostComponentName="U12" capacitorName="C118" maxPinDistance="19.647" maxRecommendedPinDistance="4" message="Place C118 beside its connected pin on the left side of U12, with ground at the other terminal. Preserve connections and symbol orientation, leave room for labels, and reroute the wire; exact alignment is not required." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S9" id="schematic_sheet_8">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U22" positionAnchor="center" schX="-18" schY="8" width="2" height="2.4" />
+<SchematicBoxPlacement componentName="R52" positionAnchor="center" schX="11.25" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R53" positionAnchor="center" schX="15" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R54" positionAnchor="center" schX="18.75" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C127" positionAnchor="center" schX="11.25" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C128" positionAnchor="center" schX="15" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C129" positionAnchor="center" schX="18.75" schY="8.7" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C130" positionAnchor="center" schX="0" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C131" positionAnchor="center" schX="3.75" schY="5.4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="Q3" positionAnchor="center" schX="-18" schY="-5" width="1.4" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<DecouplingCapacitorsNotCloseTogether rail="VIN" ground="GND" capacitorNames="C128, C129, C130, C131" maxBodyGap="10.696" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between VIN and GND closer together in this schematic block. Preserve their net connections." />
+<ResistorSeparatedFromChipPin hostComponentName="U22" resistorName="R54" pinDistance="38.392" maxRecommendedPinDistance="4" message="Place R54 beside its connected pin on the left side of U22 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+<RailPathTooSpreadOut hostName="U22" pinName="EN_1" railType="power" pathSpan="30.85" pathLength="34.35" message="Visible path from U22.EN_1 to power spans 30.85 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="U22" pinName="COMP_15" railType="ground" pathSpan="27.85" pathLength="35.342" message="Visible path from U22.COMP_15 to ground spans 27.85 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<RailPathTooSpreadOut hostName="Q3" pinName="S_2" railType="ground" pathSpan="27.421" pathLength="33.832" message="Visible path from Q3.S_2 to ground spans 27.42 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+<ResistorDividerSeparatedFromChip hostComponentName="U22" supplyResistorName="R52" groundResistorName="R53" message="Place the divider R52 / R53 beside its connected pin on the left side of U22. Both resistors are beyond the opposite chip edge. Keep supply above ground and make the tap connection direct, preserving values, symbols and all pin connections. Leave room for labels and reroute affected traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S10" id="schematic_sheet_9">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="J3" positionAnchor="center" schX="-18" schY="8" width="2.1" height="1.4" />
+<SchematicBoxPlacement componentName="C141" positionAnchor="center" schX="11.25" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C142" positionAnchor="center" schX="15" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C143" positionAnchor="center" schX="0" schY="8.7" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<DecouplingCapacitorsNotCloseTogether rail="V5" ground="GND" capacitorNames="C141, C142" maxBodyGap="2.85" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V5 and GND closer together in this schematic block. Preserve their net connections." />
+<RailPathTooSpreadOut hostName="J3" pinName="VBUS_1" railType="ground" pathSpan="19.65" pathLength="21.79" message="Visible path from J3.VBUS_1 to ground spans 19.65 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S11" id="schematic_sheet_10">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="J4" positionAnchor="center" schX="-18" schY="8" width="2.1" height="1.4" />
+<SchematicBoxPlacement componentName="C145" positionAnchor="center" schX="11.25" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C146" positionAnchor="center" schX="15" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C147" positionAnchor="center" schX="0" schY="8.7" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<DecouplingCapacitorsNotCloseTogether rail="V5" ground="GND" capacitorNames="C145, C146" maxBodyGap="2.85" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V5 and GND closer together in this schematic block. Preserve their net connections." />
+<RailPathTooSpreadOut hostName="J4" pinName="VBUS_1" railType="ground" pathSpan="19.65" pathLength="21.79" message="Visible path from J4.VBUS_1 to ground spans 19.65 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S12" id="schematic_sheet_11">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="C149" positionAnchor="center" schX="0" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C150" positionAnchor="center" schX="3.75" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C151" positionAnchor="center" schX="7.5" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C152" positionAnchor="center" schX="11.25" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="J8" positionAnchor="center" schX="-9" schY="8" width="1.8" height="0.8" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<DecouplingCapacitorsNotCloseTogether rail="V33" ground="GND" capacitorNames="C149, C150, C151, C152" maxBodyGap="2.85" maxRecommendedBodyGap="1" message="Group the decoupling capacitors between V33 and GND closer together in this schematic block. Preserve their net connections." />
+<RailPathTooSpreadOut hostName="J8" pinName="GND_3" railType="ground" pathSpan="29.68" pathLength="32.22" message="Visible path from J8.GND_3 to ground spans 29.68 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S4" id="schematic_sheet_3">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U3" positionAnchor="center" schX="-18" schY="8" width="2.2" height="3.6" />
+<SchematicBoxPlacement componentName="C78" positionAnchor="center" schX="7.5" schY="12" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R20" positionAnchor="center" schX="15" schY="8.7" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ResistorSeparatedFromChipPin hostComponentName="U3" resistorName="R20" pinDistance="34.514" maxRecommendedPinDistance="4" message="Place R20 beside its connected pin on the left side of U3 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+<RailPathTooSpreadOut hostName="U3" pinName="X1_6" railType="ground" pathSpan="27.941" pathLength="35.504" message="Visible path from U3.X1_6 to ground spans 27.94 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>

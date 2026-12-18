@@ -1,0 +1,159 @@
+<SchematicSheet name="S7" id="schematic_sheet_6">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="R36" positionAnchor="center" schX="0.8" schY="3.5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C103" positionAnchor="center" schX="-1.35" schY="9" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="U24" positionAnchor="center" schX="4" schY="2" width="2" height="1.2" />
+<SchematicBoxPlacement componentName="R39" positionAnchor="center" schX="6.5" schY="4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R40" positionAnchor="center" schX="6.5" schY="1" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C114" positionAnchor="center" schX="-3" schY="-6" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<SeriesRcBranchNotGrouped resistorName="R36" capacitorName="C103" parallelCapacitorName="C104" sharedPinDistance="5.905" maxRecommendedSharedPinDistance="4" message="Group R36 and C103 at their private shared node so this series branch is easy to follow beside the parallel capacitor. Preserve pin connections, leave room for labels, and reroute the wires; exact alignment is not required." />
+<CapacitorSeparatedFromChipPins hostComponentName="U24" capacitorName="C114" maxPinDistance="11.261" maxRecommendedPinDistance="4" message="Place C114 beside its connected pin on the right side of U24, with ground at the other terminal. Preserve connections and symbol orientation, leave room for labels, and reroute the wire; exact alignment is not required." />
+<RailPathTooSpreadOut hostName="U24" pinName="IN_5" railType="ground" pathSpan="6.861" pathLength="21.843" message="Visible path from U24.IN_5 to ground spans 6.86 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S9" id="schematic_sheet_8">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="R55" positionAnchor="center" schX="0.8" schY="3.5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C126" positionAnchor="center" schX="-1.35" schY="9" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="U25" positionAnchor="center" schX="4" schY="2" width="2" height="1.2" />
+<SchematicBoxPlacement componentName="R58" positionAnchor="center" schX="6.5" schY="4" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R59" positionAnchor="center" schX="6.5" schY="1" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="C137" positionAnchor="center" schX="-3" schY="-6" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<SeriesRcBranchNotGrouped resistorName="R55" capacitorName="C126" parallelCapacitorName="C127" sharedPinDistance="5.905" maxRecommendedSharedPinDistance="4" message="Group R55 and C126 at their private shared node so this series branch is easy to follow beside the parallel capacitor. Preserve pin connections, leave room for labels, and reroute the wires; exact alignment is not required." />
+<CapacitorSeparatedFromChipPins hostComponentName="U25" capacitorName="C137" maxPinDistance="11.261" maxRecommendedPinDistance="4" message="Place C137 beside its connected pin on the right side of U25, with ground at the other terminal. Preserve connections and symbol orientation, leave room for labels, and reroute the wire; exact alignment is not required." />
+<RailPathTooSpreadOut hostName="U25" pinName="IN_5" railType="ground" pathSpan="6.861" pathLength="21.843" message="Visible path from U25.IN_5 to ground spans 6.86 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S2" id="schematic_sheet_1">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U1" positionAnchor="center" schX="0" schY="0" width="3.2" height="6" />
+<SchematicBoxPlacement componentName="R8" positionAnchor="center" schX="-5" schY="-5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R9" positionAnchor="center" schX="-3.35" schY="-5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R13" positionAnchor="center" schX="3.25" schY="-5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="Y1" positionAnchor="center" schX="4" schY="-5" width="1.5" height="0.6" />
+<SchematicBoxPlacement componentName="C42" positionAnchor="center" schX="6" schY="-5" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ComponentOverlap component1Name="R13" component2Name="Y1" component1SchX="3.25" component1SchY="-5" component2SchX="4" component2SchY="-5" overlapWidth="0.45" overlapHeight="0.6">
+<OverlapCorrectionSuggestion target="R13" newSchX="2.8" deltaSchX="-0.45" />
+<OverlapCorrectionSuggestion target="R13" newSchY="-5.6" deltaSchY="-0.6" />
+</ComponentOverlap>
+<ComponentNetLabelCollision pair1="R13/Y1" pair2="C42/Y1">
+  <SuggestedFix note="Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.">
+    <Move componentName="R13" newSchX="2.02" newSchY="-5" />
+    <Move componentName="Y1" newSchX="4.42" newSchY="-5" />
+    <Move componentName="C42" newSchX="6.82" newSchY="-5" />
+  </SuggestedFix>
+</ComponentNetLabelCollision>
+<ResistorSeparatedFromChipPin hostComponentName="U1" resistorName="R8" pinDistance="10.042" maxRecommendedPinDistance="4" message="Place R8 beside its connected pin on the right side of U1 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+<ResistorSeparatedFromChipPin hostComponentName="U1" resistorName="R9" pinDistance="6.68" maxRecommendedPinDistance="4" message="Place R9 beside its connected pin on the right side of U1 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S3" id="schematic_sheet_2">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U2" positionAnchor="center" schX="0" schY="0" width="3.2" height="6" />
+<SchematicBoxPlacement componentName="R14" positionAnchor="center" schX="-5" schY="-5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R15" positionAnchor="center" schX="-3.35" schY="-5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="R19" positionAnchor="center" schX="3.25" schY="-5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="Y2" positionAnchor="center" schX="4" schY="-5" width="1.5" height="0.6" />
+<SchematicBoxPlacement componentName="C68" positionAnchor="center" schX="6" schY="-5" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ComponentOverlap component1Name="R19" component2Name="Y2" component1SchX="3.25" component1SchY="-5" component2SchX="4" component2SchY="-5" overlapWidth="0.45" overlapHeight="0.6">
+<OverlapCorrectionSuggestion target="R19" newSchX="2.8" deltaSchX="-0.45" />
+<OverlapCorrectionSuggestion target="R19" newSchY="-5.6" deltaSchY="-0.6" />
+</ComponentOverlap>
+<ComponentNetLabelCollision pair1="R19/Y2" pair2="C68/Y2">
+  <SuggestedFix note="Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.">
+    <Move componentName="R19" newSchX="2.02" newSchY="-5" />
+    <Move componentName="Y2" newSchX="4.42" newSchY="-5" />
+    <Move componentName="C68" newSchX="6.82" newSchY="-5" />
+  </SuggestedFix>
+</ComponentNetLabelCollision>
+<ResistorSeparatedFromChipPin hostComponentName="U2" resistorName="R14" pinDistance="10.042" maxRecommendedPinDistance="4" message="Place R14 beside its connected pin on the right side of U2 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+<ResistorSeparatedFromChipPin hostComponentName="U2" resistorName="R15" pinDistance="6.68" maxRecommendedPinDistance="4" message="Place R15 beside its connected pin on the right side of U2 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S1" id="schematic_sheet_0">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U7" positionAnchor="center" schX="-4" schY="-4" width="1.6" height="0.8" />
+<SchematicBoxPlacement componentName="L3" positionAnchor="center" schX="-1.5" schY="-4" width="0.54" height="1.056" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ComponentNetLabelCollision pair1="L3/U7">
+  <SuggestedFix note="Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.">
+    <Move componentName="U7" newSchX="-4.07" newSchY="-4" />
+    <Move componentName="L3" newSchX="-1.43" newSchY="-4" />
+  </SuggestedFix>
+</ComponentNetLabelCollision>
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S4" id="schematic_sheet_3">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="Y3" positionAnchor="center" schX="-4" schY="3" width="1.5" height="0.6" />
+<SchematicBoxPlacement componentName="C78" positionAnchor="center" schX="-2" schY="3" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ComponentNetLabelCollision pair1="C78/Y3">
+  <SuggestedFix note="Apply all moves simultaneously. Set schAutoLayoutEnabled on your circuit.">
+    <Move componentName="Y3" newSchX="-4.2" newSchY="3" />
+    <Move componentName="C78" newSchX="-1.8" newSchY="3" />
+  </SuggestedFix>
+</ComponentNetLabelCollision>
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S6" id="schematic_sheet_5">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U17" positionAnchor="center" schX="2" schY="-3" width="1.7" height="0.8" />
+<SchematicBoxPlacement componentName="R29" positionAnchor="center" schX="-4.35" schY="-6" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="U18" positionAnchor="center" schX="7" schY="-3" width="1.7" height="0.8" />
+<SchematicBoxPlacement componentName="R31" positionAnchor="center" schX="-1.05" schY="-6" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ResistorSeparatedFromChipPin hostComponentName="U17" resistorName="R29" pinDistance="8.065" maxRecommendedPinDistance="4" message="Place R29 beside its connected pin on the right side of U17 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+<ResistorSeparatedFromChipPin hostComponentName="U18" resistorName="R31" pinDistance="9.684" maxRecommendedPinDistance="4" message="Place R31 beside its connected pin on the right side of U18 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S8" id="schematic_sheet_7">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U19" positionAnchor="center" schX="2" schY="-3" width="1.7" height="0.8" />
+<SchematicBoxPlacement componentName="R48" positionAnchor="center" schX="-4.35" schY="-6" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="U20" positionAnchor="center" schX="7" schY="-3" width="1.7" height="0.8" />
+<SchematicBoxPlacement componentName="R50" positionAnchor="center" schX="-1.05" schY="-6" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ResistorSeparatedFromChipPin hostComponentName="U19" resistorName="R48" pinDistance="8.065" maxRecommendedPinDistance="4" message="Place R48 beside its connected pin on the right side of U19 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+<ResistorSeparatedFromChipPin hostComponentName="U20" resistorName="R50" pinDistance="9.684" maxRecommendedPinDistance="4" message="Place R50 beside its connected pin on the right side of U20 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S10" id="schematic_sheet_9">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U26" positionAnchor="center" schX="1" schY="1" width="2.2" height="2" />
+<SchematicBoxPlacement componentName="R66" positionAnchor="center" schX="-2" schY="-5" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ResistorSeparatedFromChipPin hostComponentName="U26" resistorName="R66" pinDistance="7.661" maxRecommendedPinDistance="4" message="Place R66 beside its connected pin on the right side of U26 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S11" id="schematic_sheet_10">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="U27" positionAnchor="center" schX="1" schY="1" width="2.2" height="2" />
+<SchematicBoxPlacement componentName="R70" positionAnchor="center" schX="-2" schY="-5" width="0.9" height="0.6" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<ResistorSeparatedFromChipPin hostComponentName="U27" resistorName="R70" pinDistance="7.661" maxRecommendedPinDistance="4" message="Place R70 beside its connected pin on the right side of U27 so the resistor-to-ground branch can be read together. Preserve pin connections, leave room for labels, and reroute affected traces; exact alignment is not required." />
+</SchematicPlacementIssues>
+</SchematicSheet>
+<SchematicSheet name="S12" id="schematic_sheet_11">
+<SchematicBoxPositions>
+<SchematicBoxPlacement componentName="R74" positionAnchor="center" schX="-2.35" schY="-5" width="0.9" height="0.6" />
+<SchematicBoxPlacement componentName="J8" positionAnchor="center" schX="6" schY="1" width="1.8" height="0.8" />
+</SchematicBoxPositions>
+<SchematicPlacementIssues>
+<RailPathTooSpreadOut hostName="J8" pinName="NRST_5" railType="power" pathSpan="10.471" pathLength="22.024" message="Visible path from J8.NRST_5 to power spans 10.47 schematic units; move the connected support elements closer together near the pin and recompute their schematic traces." />
+</SchematicPlacementIssues>
+</SchematicSheet>

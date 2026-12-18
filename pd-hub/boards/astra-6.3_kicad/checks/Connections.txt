@@ -1,0 +1,4 @@
+J3 VBUS pin set, D16, both sense networks, U5 role strap OK
+Four distinct VBUS outputs and two protected UCPD channels OK
+Seven USB 2.0 and SuperSpeed links, orientation branches, 24 series capacitors match expected pin lists
+Static pin-set checks only. Does not model component internals, firmware states, leakage or analog performance.

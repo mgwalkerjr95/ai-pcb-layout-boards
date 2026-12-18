@@ -1,0 +1,15 @@
+Matched source net and physical position for 1276 pins, 249 nets.
+Drilled lands 43 slots 16 vias 635
+F_Cu.gbr flashes 1918 regions 320
+F_SilkScreen.gbr flashes 0 regions 0
+F_Mask.gbr flashes 1283 regions 0
+F_Paste.gbr flashes 1233 regions 0
+B_Cu.gbr flashes 685 regions 190
+B_SilkScreen.gbr flashes 0 regions 0
+B_Mask.gbr flashes 50 regions 0
+B_Paste.gbr flashes 0 regions 0
+Edge_Cuts.gbr flashes 0 regions 0
+In1_Cu.gbr flashes 685 regions 114
+In2_Cu.gbr flashes 685 regions 140
+drill-L1-L4.drl 678 slots 16
+drill_npth.drl 7 slots 0

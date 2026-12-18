@@ -1,0 +1,63 @@
+2026-12-17 10:37:36.107 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-17 10:37:36.121 INFO   Hardware: 12 CPU cores, 14745 MB RAM
+2026-12-17 10:37:36.128 WARN   The '-mp' command-line flag is deprecated and will be removed in a future release; use '--router.autorouter.max_passes' instead.
+2026-12-17 10:37:36.128 WARN   The '-mt' command-line flag is deprecated and will be removed in a future release; use '--router.max_threads=<n>' instead.
+2026-12-17 10:37:36.390 INFO   [221478\23DF7F] Loading board file 'again.dsn'...
+2026-12-17 10:37:36.953 INFO   The board's own vias decide: router.autorouter.via_touching_pad = true.
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: CASD (CASDP, CASDN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: CASRAW (CASRAWP, CASRAWN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: CASRX (CASRXP, CASRXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: C1D (C1DP, C1DN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: C1RAW (C1RAWP, C1RAWN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: C1RX (C1RXP, C1RXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: C2D (C2DP, C2DN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: C2RAW (C2RAWP, C2RAWN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: C2RX (C2RXP, C2RXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: PCD (PCDP, PCDN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: PCRAW (PCRAWP, PCRAWN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: PCRX (PCRXP, PCRXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: CASTX (CASTXP, CASTXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: C1TX (C1TXP, C1TXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: C2TX (C2TXP, C2TXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: PCTX (PCTXP, PCTXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: SDD (SDDP, SDDN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: SDRAW (SDRAWP, SDRAWN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: SDRX (SDRXP, SDRXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: A1D (A1DP, A1DN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: A1RAW (A1RAWP, A1RAWN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: A1RX (A1RXP, A1RXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: A2D (A2DP, A2DN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: A2RAW (A2RAWP, A2RAWN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: A2RX (A2RXP, A2RXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: CASRET (CASRETP, CASRETN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: SDTX (SDTXP, SDTXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: A1TX (A1TXP, A1TXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: A2TX (A2TXP, A2TXN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: GLRAW (GLRAWP, GLRAWN)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: PCT1 (PCT1P, PCT1N)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: PCR2 (PCR2P, PCR2N)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: PCR1 (PCR1P, PCR1N)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: PCT2 (PCT2P, PCT2N)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: C1T1 (C1T1P, C1T1N)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: C1R2 (C1R2P, C1R2N)
+2026-12-17 10:37:36.968 INFO   Auto-detected differential pair: C1R1 (C1R1P, C1R1N)
+2026-12-17 10:37:36.969 INFO   Auto-detected differential pair: C1T2 (C1T2P, C1T2N)
+2026-12-17 10:37:36.969 INFO   Auto-detected differential pair: C2T1 (C2T1P, C2T1N)
+2026-12-17 10:37:36.969 INFO   Auto-detected differential pair: C2R2 (C2R2P, C2R2N)
+2026-12-17 10:37:36.969 INFO   Auto-detected differential pair: C2R1 (C2R1P, C2R1N)
+2026-12-17 10:37:36.969 INFO   Auto-detected differential pair: C2T2 (C2T2P, C2T2N)
+2026-12-17 10:37:36.970 INFO   [221478\23DF7F] Job '221478\23DF7F' started at 2026-12-17T16:37:36.970363Z.
+2026-12-17 10:37:37.443 INFO   [221478\23DF7F] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=4.
+2026-12-17 10:37:37.749 INFO   [221478\23DF7F] Auto-routing stage started on board 'a8f430d175695c15873e4dc320b657c8' with baseline score 921.57 for 55 unrouted items.
+2026-12-17 10:38:12.243 INFO   [221478\23DF7F] Auto-routing pass #1 on board 'a8f430d175695c15873e4dc320b657c8' was completed in 34.31 seconds with score 928.70 (50 unrouted and 0 violations).
+2026-12-17 10:39:04.297 INFO   [221478\23DF7F] Auto-routing pass #2 on board '58fee4d7839d191eb0a43964da1b33bb' was completed in 51.58 seconds with score 935.83 (45 unrouted and 0 violations).
+2026-12-17 10:39:25.610 INFO   [221478\23DF7F] Auto-routing pass #3 on board '77ee13d21952f7280d2848d1fd6e9ea7' was completed in 20.92 seconds with score 955.79 (31 unrouted and 0 violations).
+2026-12-17 10:39:45.836 INFO   [221478\23DF7F] Auto-routing pass #4 on board '687fa1f098fa1fc9af20ecea37495575' was completed in 20.04 seconds with score 977.18 (16 unrouted and 0 violations).
+2026-12-17 10:40:01.500 INFO   [221478\23DF7F] Auto-routing pass #5 on board '719481101e18478b009f1de136369f4f' was completed in 15.34 seconds with score 988.59 (8 unrouted and 0 violations).
+2026-12-17 10:40:28.578 INFO   [221478\23DF7F] Auto-routing pass #6 on board '3c2021455d4a3c7875ba20422aec65ef' was completed in 26.85 seconds with score 985.74 (10 unrouted and 0 violations).
+2026-12-17 10:40:29.720 INFO   [221478\23DF7F] Routing fallback skipped: the pass loop stopped at its pass limit with 8 unrouted, 0 new violations (0 total), score 988.59.
+2026-12-17 10:40:30.175 INFO   [221478\23DF7F] Auto-routing stage completed: started with 55 unrouted nets, completed in 172.28 seconds, final score: 988.59 (8 unrouted and 0 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 377.9 MB peak heap usage.
+2026-12-17 10:40:30.215 INFO   [221478\23DF7F] Dangling copper after the last stage: removed 1 via(s) and 2 trace piece(s) behind 3 tail(s) in 1 pass(es); 2 connection(s) of their nets open, as before.
+2026-12-17 10:40:30.288 INFO   [221478\23DF7F] Job '221478\23DF7F' finished with state: COMPLETED (elapsed: 2 minutes 53.32 seconds, finished at UTC: 2026-12-17T16:40:30.288033Z).
+2026-12-17 10:40:30.313 INFO   Saving output file './work/again.ses' (SES)...
+2026-12-17 10:40:30.315 INFO   Successfully saved output file './work/again.ses' (381695 bytes).

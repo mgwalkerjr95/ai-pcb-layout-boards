@@ -1,0 +1,23 @@
+A props object containing a "key" prop is being spread into JSX:
+  let props = {key: someKey, pcbX: ..., pcbY: ..., portHints: ..., shape: ..., outerWidth: ..., outerHeight: ..., holeWidth: ..., holeHeight: ...};
+  <platedhole {...props} />
+React keys must be passed directly to JSX without using spread:
+  let props = {pcbX: ..., pcbY: ..., portHints: ..., shape: ..., outerWidth: ..., outerHeight: ..., holeWidth: ..., holeHeight: ...};
+  <platedhole key={someKey} {...props} />
+A props object containing a "key" prop is being spread into JSX:
+  let props = {key: someKey, pcbX: ..., pcbY: ..., portHints: ..., layer: ..., shape: ..., width: ..., height: ...};
+  <smtpad {...props} />
+React keys must be passed directly to JSX without using spread:
+  let props = {pcbX: ..., pcbY: ..., portHints: ..., layer: ..., shape: ..., width: ..., height: ...};
+  <smtpad key={someKey} {...props} />
+A props object containing a "key" prop is being spread into JSX:
+  let props = {key: someKey, pcbX: ..., pcbY: ..., portHints: ..., shape: ..., holeDiameter: ..., outerDiameter: ...};
+  <platedhole {...props} />
+React keys must be passed directly to JSX without using spread:
+  let props = {pcbX: ..., pcbY: ..., portHints: ..., shape: ..., holeDiameter: ..., outerDiameter: ...};
+  <platedhole key={someKey} {...props} />
+Each child in a list should have a unique "key" prop.
+
+Check the render method of `board`. It was passed a child from default. See https://react.dev/link/warning-keys for more information.
+Errors: 0
+Warnings: 0

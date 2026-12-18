@@ -5,7 +5,7 @@ footprints, design rules and task, started from the same unplaced board, and wor
 boards are here so you can open them and judge them yourself.
 
 There are three test boards and 23 finished layouts, one two-pass test on the third board, one layout of the
-third board made in tscircuit, not KiCad, and one test that starts from a prompt and no files at all:
+third board made in tscircuit, not KiCad, and two tests that start from a prompt and no files at all:
 
 - **`buck/`**: a 24 V to 5 V, 5 A synchronous buck converter. 25 parts, 45 x 33 mm, 4 layers. 11 layouts.
 - **`iox32/`**: a 32-channel I2C I/O expander. 115 parts and 4 mounting holes, 215 connections, 2 layers. 10 layouts.
@@ -18,10 +18,13 @@ third board made in tscircuit, not KiCad, and one test that starts from a prompt
 - **`nvme/prompt-start/`**: the adapter designed from a one-paragraph prompt in an empty folder, with no schematic
   and no footprints given, by Astra 6.3 twice in tscircuit (without and with its autorouter) and once in KiCad.
   3 boards, each with its own schematic.
+- **`pd-hub/`**: a USB-C hub with USB Power Delivery, designed from one prompt in an empty folder by Astra 6.3, once
+  in tscircuit and once in KiCad. About 300 parts, 100 x 80 mm, 4 layers, two 45 W USB-C outputs, 5 Gb/s on every
+  port. 2 boards, each with its own schematic.
 
 Every layout in the first five passes its board's judge with 0 DRC violations and 0 unconnected items. Passing the
-judge does not prove a board works. The three boards of `nvme/prompt-start/` have no starting kit to be judged against;
-they were checked from their Gerber files (see below).
+judge does not prove a board works. The three boards of `nvme/prompt-start/` and the two of `pd-hub/` have no starting
+kit to be judged against; they were checked from their Gerber files (see below).
 
 ## What is in each folder
 
@@ -185,6 +188,26 @@ in Python and a small router of its own in C++ for the rest. None of the boards 
 `nvme/prompt-start/RESULTS.md` has the side-by-side pictures, the checks and an AI review of the first tscircuit
 circuit and the KiCad circuit.
 
+### USB-C PD hub from a prompt
+
+Astra 6.3 (gpt-6.3-astra, high reasoning effort, in the Codex CLI) got one prompt and an empty folder, once with
+tscircuit and once with KiCad (`pd-hub/prompts/`). The prompt names the main chips, the board size and which edge each
+connector goes on: a 24 V barrel jack in, a USB-C port to the computer, two USB-C outputs with USB PD up to 45 W each,
+two USB-A outputs, an SD card slot, and 5 Gb/s on every USB link.
+
+| Run | Tool | Time | Cost (estimate) | Parts | Nets | Vias | Opens / shorts | JLCPCB limits not met |
+|---|---|---|---|---|---|---|---|---|
+| [astra-6.3_tscircuit](pd-hub/boards/astra-6.3_tscircuit) | tscircuit 0.0.3368 | 44.9 min | $19.31 | 310 | 249 | 635 | 0 / 0 | 0 |
+| [astra-6.3_kicad](pd-hub/boards/astra-6.3_kicad) | KiCad 10.0.8 | 35.4 min | $13.19 | 305 | 235 | 841 | 0 / 0 | 2 |
+
+The last two columns are from the same Gerber checker as the adapter above (`pd-hub/checks/`). In the tscircuit run
+the agent started tscircuit's built-in autorouter twice and stopped it both times, then routed most tracks with
+Freerouting, which it downloaded, so this run does not test tscircuit's own autorouter. In KiCad the agent wrote its
+own router in C++ during the run. On the tscircuit board, the 1.2 V supply of both USB hub chips runs through one
+track 0.11 mm wide and 13 mm long; calculated from the copper, the chips get 0.95 V and 0.89 V with several fast
+ports busy, against a minimum of 1.08 V. On the KiCad board the same calculation gives 1.20 V. Neither board has
+been built. `pd-hub/RESULTS.md` has the prompt, the pictures, the checks and an AI review of each circuit.
+
 ## How the boards were judged
 
 The scripts are in each board's `start/judge/` and need Python 3 and KiCad 10.0 (`kicad-cli`).
@@ -224,5 +247,5 @@ python3 ../../start/judge/score.py --kicad iox32.kicad_pcb
 ## What is not here
 
 Only the boards, the starting kit, the judge and the agents' reports are in this repository. The agents' own
-scripts, the session logs and the time-lapse recordings are not. `nvme/prompt-start/` is the one exception for
-scripts: there the agents' scripts are how the boards were written, so they are included.
+scripts, the session logs and the time-lapse recordings are not. `nvme/prompt-start/` and `pd-hub/` are the
+exceptions for scripts: there the agents' scripts are how the boards were written, so they are included.

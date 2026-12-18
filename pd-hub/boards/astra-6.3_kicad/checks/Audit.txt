@@ -1,0 +1,19 @@
+3648 track segments, 841 filled and capped vias
+38 SuperSpeed sections, max planar delta 0.5609 mm on HR1
+SuperSpeed planar length 819.118 mm, 99.37% at nominal width, 27.90% on bottom
+Strait-F_Cu.gtl Copper,L1,Top 245400 bytes
+Strait-GND.g1 Copper,L2,Inr 498019 bytes
+Strait-Rails.g2 Copper,L3,Inr 967107 bytes
+Strait-B_Cu.gbl Copper,L4,Bot 254994 bytes
+Strait-F_Paste.gtp SolderPaste,Top 31607 bytes
+Strait-B_Paste.gbp SolderPaste,Bot 5042 bytes
+Strait-F_Silkscreen.gto Legend,Top 68776 bytes
+Strait-B_Silkscreen.gbo Legend,Bot 24851 bytes
+Strait-F_Mask.gts SolderMask,Top 31993 bytes
+Strait-B_Mask.gbs SolderMask,Bot 6514 bytes
+Strait-Edge_Cuts.gm1 Profile 556 bytes
+Closed 100 x 80 mm profile, coordinates in 1 nm units
+PTH metric Excellon end marker OK
+NPTH metric Excellon end marker OK
+Four 3.2 mm unplated holes 4 mm from edges
+58 BOM lines, 301 placements plus H1 to H4

@@ -1,0 +1,3 @@
+p='design.py'
+s=open(p).read().replace('CC1A - EN2 IRQ1 -','CC1A CTL1 EN2 IRQ1 CTL2').replace('14.6,30','14.6,22.8').replace('t+2,72','t+1.25,71.7').replace('Y-6.2','Y-6.9').replace('Y-2.12','Y-2.35').replace('Y+6.9','Y+7.4').replace('=10+26','=10+29').replace('else 43','else 44.5').replace('x+9.4,74','x+9.8,70').replace('x-6,58,','x-6,58.25,').replace('x-6,54','x-6,53.6').replace('4.35','4.35').replace('x-6,58.25','x-6,58.3').replace('39.7,28.6','39.7,28.3').replace("34,'XT',1,False","34,'XT',1,True").replace("50,'A1T',1)","50,'A1T',1,True)").replace("50,'A2T',1)","50,'A2T',1,True)").replace('y+4.3','y+4.3')
+open(p,'w').write(s)

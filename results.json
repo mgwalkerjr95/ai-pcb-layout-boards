@@ -507,5 +507,45 @@
    "needs_filled_vias": true,
    "note": "from a one-paragraph prompt in an empty folder; the agent wrote the layout from Python scripts, with a small router of its own in C++ for the less critical tracks"
   }
+ ],
+ "pd-hub": [
+  {
+   "model": "GPT-6.3 Astra (high), in Codex CLI 0.177.1",
+   "date": "2026-12-17",
+   "cost_approx": true,
+   "opens": 0,
+   "shorts": 0,
+   "slug": "astra-6.3_tscircuit",
+   "tool": "tscircuit 0.0.3368",
+   "time_min": 44.9,
+   "cost_usd": 19.31,
+   "input_tokens": 33345741,
+   "cached_input_tokens": 32977582,
+   "output_tokens": 79330,
+   "parts": 310,
+   "nets": 249,
+   "vias": 635,
+   "jlcpcb_limits_not_met": 0,
+   "note": "from one prompt in an empty folder; the agent started tscircuit's built-in autorouter twice and stopped it both times, then routed most tracks with Freerouting 2.6, which it downloaded, plus scripted pairs and hand fixes"
+  },
+  {
+   "model": "GPT-6.3 Astra (high), in Codex CLI 0.177.1",
+   "date": "2026-12-17",
+   "cost_approx": true,
+   "opens": 0,
+   "shorts": 0,
+   "slug": "astra-6.3_kicad",
+   "tool": "KiCad 10.0.8",
+   "time_min": 35.4,
+   "cost_usd": 13.19,
+   "input_tokens": 20157081,
+   "cached_input_tokens": 19840133,
+   "output_tokens": 68051,
+   "parts": 305,
+   "nets": 235,
+   "vias": 841,
+   "jlcpcb_limits_not_met": 2,
+   "note": "from one prompt in an empty folder; the agent wrote its own router in C++ during the run, plus fixed pairs"
+  }
  ]
 }
