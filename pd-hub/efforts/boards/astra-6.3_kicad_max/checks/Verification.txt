@@ -1,0 +1,15 @@
+PASS    All 314 fitted BOM placements match the XML netlist and position CSV. Four mounting holes excluded.
+PASS    All 231 connected nets have identical pin sets in the KiCad schematic export and layout model.
+PASS    PCVB pin membership limited to J2 A4/A9/B4/B9, R16.2, R67.1, C31.1, D1.1 and U4.2.
+PASS    Nine indicators. Each white attach and blue contract LED has its own GPIO.
+PASS    Seven USB 2.0 pairs. Seven full-duplex SuperSpeed links, 35 copper sections, 20 unidirectional paths including orientation alternatives.
+PASS    Matched P/N via counts. Checked centerlines above the main GND fill on the adjacent layer, excluding each conductor’s own vias and connector through holes.
+PASS    SuperSpeed widths 0.245 mm with 0.20 mm via escapes. Worst copper skew 0.1069 mm.
+PASS    Fill and cap enabled in setup and on all 868 vias.
+PASS    Eleven Gerber layers.
+PASS    Gerber header units, common origin, layer functions and end records.
+PASS    Closed 100 × 80 mm Gerber centerline profile.
+PASS    915 plated holes and slots match CAD at 1 µm drawing resolution, including 24 routed plated slots.
+PASS    Seven non-plated holes match CAD, four Ø3.2 mounting holes and three locators.
+PASS    M3 hole centers 4 mm from both edges at every corner.
+PASS    Four copper layers, nominal 1.6 mm. Gerber job size normalized to route centerline and pad spacing to the custom rule.

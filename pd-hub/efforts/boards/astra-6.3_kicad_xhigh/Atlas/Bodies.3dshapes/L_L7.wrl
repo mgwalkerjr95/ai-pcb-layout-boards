@@ -1,0 +1,7 @@
+#VRML V2.0 utf8
+# Atlas nominal package envelope only
+Transform { children [
+Transform { translation -1.0039 0.0000 0.0354  children [ Shape { appearance Appearance { material Material { diffuseColor .68 .72 .76 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.737007874015748 0.9980314960629921 0.06299212598425197 } } ] }
+Transform { translation 1.0039 0.0000 0.0354  children [ Shape { appearance Appearance { material Material { diffuseColor .68 .72 .76 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.737007874015748 0.9980314960629921 0.06299212598425197 } } ] }
+Transform { translation 0.0000 0.0000 1.3583  children [ Shape { appearance Appearance { material Material { diffuseColor .22 .25 .27 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 2.8149606299212597 2.7480314960629917 2.6377952755905514 } } ] }
+]}

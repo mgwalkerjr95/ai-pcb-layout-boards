@@ -1,0 +1,25 @@
+ATLAS A0    |    Connectivity and fabrication file checks    |    2026-12-18
+
+302 schematic and PCB references agree. This includes four M3 hole footprints.
+298 placements and 64 BOM items checked against the schematic and catalog. 2 shortages for one board.
+PC_VBUS has no local supply or port-source connection. U4 PORT is grounded for UFP mode.
+  PC_VBUS     C21.1 D5.1 J2.A4 J2.A9 J2.B4 J2.B9 R11.1 R12.1
+  PC_DET     R11.2 U4.5
+  PC_VALID     R12.2 R13.1 U5.37
+  C1_BUS     C86.1 D8.1 J5.A4 J5.A9 J5.B4 J5.B9 R31.1 R33.2 U12.8
+  A1_5V     C74.1 C75.1 D6.1 J3.1 U9.1
+  C2_BUS     C105.1 D9.1 J6.A4 J6.A9 J6.B4 J6.B9 R41.1 R43.2 U15.8
+  A2_5V     C78.1 C79.1 D7.1 J4.1 U10.1
+All seven USB 2.0 links have straight D+ and D- polarity. The four external VBUS supplies are distinct.
+18 transmitter coupling capacitors C123 through C140 connect nine P/N pairs in series.
+Saved layout contains 3870 straight copper segments and 687 filled and capped vias specified at 0.20 mm drill.
+35 SuperSpeed paired sections including nine transmitter launches. Equal P/N via counts in each section.
+Maximum SuperSpeed section mismatch is 0.2061 mm. Lengths are track centerlines, excluding components and via barrels.
+Intentional SuperSpeed section polarity reversals are C1R1, C1RX, C1T1, C1TX, C2R1, C2RX, C2T1, C2TX, CASRX, CASTX, PCR1, PCRX, PCT1, PCTX.
+USB 2.0 trace lengths count all copper branches. They are not flight times. See USB-pairs.csv for via asymmetries.
+Approximate minimum clearances in mm from geometry before pour fill
+  component holes 0.450, component hole to via drill 0.450, different-net SMD pads 0.150.
+  PTH to different-net outer track 0.281 and to inner track or via copper 0.305.
+Eleven metric Gerbers match the job file and include end markers. The closed profile measures 100 x 80 mm on the route centerline.
+Drill exports specify four 3.2 mm unplated M3 holes on a 92 x 72 mm rectangle. 24 plated slots and zero unplated slots.
+These static checks do not establish fabrication acceptance, connector fit, isolation under faults, or electrical or thermal performance.

@@ -1,0 +1,65 @@
+﻿Designator,Quantity,Value,Footprint,Manufacturer,Manufacturer part number,LCSC Part #,JLCPCB count 2026-12-18,Status for 1 PCB,Catalog package,Catalog link
+"J2, J5, J6",3,12401548E4#2A,Amphenol_USB_C_24,Amphenol ICC,12401548E4#2A,C5189618,0,SOURCE SEPARATELY,SMD,https://jlcpcb.com/partdetail/C5189618
+"U12, U15",2,TCPP02-M18,QFN18,STMicroelectronics,TCPP02-M18,C3662929,0,SOURCE SEPARATELY,QFN-18(3.5x3.5),https://jlcpcb.com/partdetail/C3662929
+C1,1,47u 35V,Al_6x6,PANASONIC,EEEFK1V470P,C178565,28870,In stock,SMD,https://jlcpcb.com/partdetail/C178565
+"C2, C9, C13, C17, C18, C19, C21, C24, C25, C26, C27, C28, C29, C30, C31, C32, C33, C34, C35, C41, C42, C43, C44, C45, C46, C47, C48, C49, C50, C51, C52, C58, C59, C60, C61, C62, C63, C70, C72, C75, C76, C79, C80, C87, C88, C99, C106, C107, C118, C119, C120, C122, C123, C124, C125, C126, C127, C128, C129, C130, C131, C132, C133, C134, C135, C136, C137, C138, C139, C140",70,100n 16V,C_0402,Samsung Electro-Mechanics,CL05B104KO5NNNC,C1525,29814720,In stock,0402,https://jlcpcb.com/partdetail/C1525
+"C3, C4, C14, C91, C92, C110, C111",7,10u 50V,C_1206,Samsung Electro-Mechanics,CL31A106KBHNNNE,C13585,3392080,In stock,1206,https://jlcpcb.com/partdetail/C13585
+"C5, C81, C90, C100, C109",5,100n 50V,C_0603,Samsung Electro-Mechanics,CL10B104KB8NNNC,C1591,1990703,In stock,0603,https://jlcpcb.com/partdetail/C1591
+"C6, C7, C8, C11, C12, C15, C16",7,22u 10V,C_1206,FH (Guangdong Fenghua Advanced Tech),1206X226K100NT,C1859,66075,In stock,1206,https://jlcpcb.com/partdetail/C1859
+"C10, C69, C71, C73, C77, C89, C108",7,10u 10V,C_0805,Samsung Electro-Mechanics,CL21A106KPFNNNE,C17024,963739,In stock,0805,https://jlcpcb.com/partdetail/C17024
+"C20, C36, C37, C53, C54, C64, C65, C66, C67, C68, C121",11,4.7u 10V,C_0603,Samsung Electro-Mechanics,CL10A475KP8NNNC,C1705,776289,In stock,0603,https://jlcpcb.com/partdetail/C1705
+"C22, C23, C39, C40, C56, C57",6,18p,C_0402,FH (Guangdong Fenghua Advanced Tech),0402CG180J500NT,C1549,955057,In stock,0402,https://jlcpcb.com/partdetail/C1549
+"C38, C55, C82, C101",4,1u,C_0402,Samsung Electro-Mechanics,CL05A105KP5NNNC,C14445,5468124,In stock,0402,https://jlcpcb.com/partdetail/C14445
+"C74, C78",2,150u 10V,Al_6x6,PANASONIC,EEEFK1A151P,C264054,1786,In stock,"SMD,D6.3xL5.8mm",https://jlcpcb.com/partdetail/C264054
+"C83, C84, C102, C103",4,330p 50V,C_0402,FH (Guangdong Fenghua Advanced Tech),0402B331K500NT,C1535,124580,In stock,0402,https://jlcpcb.com/partdetail/C1535
+"C85, C104",2,1n,C_0402,FH (Guangdong Fenghua Advanced Tech),0402B102K500NT,C1523,3430877,In stock,0402,https://jlcpcb.com/partdetail/C1523
+"C86, C105",2,4.7u 35V,C_1206,TDK,CGA5L1X7R1V475KT0Y0E,C76716,2703,In stock,1206,https://jlcpcb.com/partdetail/C76716
+"C93, C94, C95, C96, C112, C113, C114, C115",8,22u 35V,C_1206,TDK,C3216X5R1V226MTJ00E,C342620,100538,In stock,1206,https://jlcpcb.com/partdetail/C342620
+"C97, C116",2,10n,C_0402,FH (Guangdong Fenghua Advanced Tech),0402B103K500NT,C1524,2595574,In stock,0402,https://jlcpcb.com/partdetail/C1524
+"C98, C117",2,47p,C_0402,FH (Guangdong Fenghua Advanced Tech),0402CG470J500NT,C1567,828767,In stock,0402,https://jlcpcb.com/partdetail/C1567
+D1,1,12V,D_0603,MDD(Microdiode Semiconductor),BZT52C12T,C2993013,5210,In stock,SOD-523,https://jlcpcb.com/partdetail/C2993013
+D2,1,SMBJ24A,D_SMB,Brightking,SMBJ24A,C87268,22985,In stock,SMB(DO-214AA),https://jlcpcb.com/partdetail/C87268
+"D3, D4, D5, D6, D7",5,ESD5V,D_0402,Nexperia,"PESD5V0S1BL,315",C84374,55954,In stock,DFN1006-2,https://jlcpcb.com/partdetail/C84374
+"D8, D9",2,SMAJ20A,D_SMA,RUILON(Shenzhen Ruilongyuan Elec),SMAJ20A,C10763,667,In stock,DO-214AC(SMA),https://jlcpcb.com/partdetail/C10763
+"D10, D12, D13, D14, D15, D17",6,GN,LED_0603,Hubei KENTO Elec,KT-0603G,C12624,379806,In stock,0603,https://jlcpcb.com/partdetail/C12624
+D11,1,RD,LED_0603,Hubei KENTO Elec,KT-0603R,C2286,9588548,In stock,0603,https://jlcpcb.com/partdetail/C2286
+"D16, D18",2,BL,LED_0603,Hubei KENTO Elec,KT-0603B,C2288,293886,In stock,0603,https://jlcpcb.com/partdetail/C2288
+"D19, D20, D21, D22, D23, D24, D25, D26, D27, D28, D29, D30, D31, D32, D33, D34, D35, D36, D37, D38, D39, D40, D41, D42, D43, D44, D45, D46, D47, D48, D49, D50, D51, D52, D53, D54, D55, D56, D57, D58, D59, D60",42,0.2p,X1SON_DPY,Texas Instruments,TPD1E01B04DPYRQ1,C3705129,5733,In stock,X1-SON-2(0.6x1),https://jlcpcb.com/partdetail/C3705129
+F1,1,7A,F_2410,Littelfuse,0451007.MRL,C99548,5933,In stock,2410,https://jlcpcb.com/partdetail/C99548
+J1,1,PJ-063AH,CUI_PJ063AH,Same Sky/CUl,PJ-063AH,C22434582,212,In stock,Plugin,https://jlcpcb.com/partdetail/C22434582
+"J3, J4",2,483930003,USB3_Molex_A,MOLEX,483930003,C3197928,11,In stock,Plugin,https://jlcpcb.com/partdetail/C3197928
+J7,1,DM1AA-SF-PEJ(82),SD_Hirose,HRS(Hirose),DM1AA-SF-PEJ(82),C506790,301,In stock,SMD,https://jlcpcb.com/partdetail/C506790
+J8,1,PZ2.54-1X5P-H25,SWD_1x05,JXTCONN,PZ2.54-1X5P-H25,C42431812,3563,In stock,"Plugin,P=2.54mm",https://jlcpcb.com/partdetail/C42431812
+L1,1,6.8uH,L_L7,Coilcraft,XAL7070-682MEC,C3911753,143,In stock,SMD,https://jlcpcb.com/partdetail/C3911753
+L2,1,2.2uH 3A,L_L5,Coilcraft,XAL5030-222MEC,C920280,1410,In stock,"SMD,5.4x5.2mm",https://jlcpcb.com/partdetail/C920280
+L3,1,10uH 3A,L_L5,cjiang (Changjiang Microelectronics Tech),FAUL0530-100MT,C5298168,2230,In stock,"SMD,5.4x5.2mm",https://jlcpcb.com/partdetail/C5298168
+"L4, L5",2,4.7uH 9A,L_L7,Coilcraft,XAL7070-472MEC,C3911513,1499,In stock,SMD,https://jlcpcb.com/partdetail/C3911513
+Q1,1,AOD409,TO252,Alpha & Omega Semicon,AOD409,C36220,335546,In stock,TO-252-2(DPAK),https://jlcpcb.com/partdetail/C36220
+"Q2, Q3, Q4, Q5",4,AO4406A,SO8,"UMW(Youtai Semiconductor Co., Ltd.)",AO4406A,C2944312,4783,In stock,SOP-8,https://jlcpcb.com/partdetail/C2944312
+R1,1,47k,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF4702TCE,C25792,3985447,In stock,0402,https://jlcpcb.com/partdetail/C25792
+"R2, R9, R10, R13, R28, R30, R31, R38, R40, R41",10,100k,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF1003TCE,C25741,12347220,In stock,0402,https://jlcpcb.com/partdetail/C25741
+R3,1,18.7k,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF1872TCE,C11476,20589,In stock,0402,https://jlcpcb.com/partdetail/C11476
+"R4, R6, R8, R15, R18, R19, R21, R23, R24, R25, R29, R39, R48",13,10k,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF1002TCE,C25744,31150410,In stock,0402,https://jlcpcb.com/partdetail/C25744
+R5,1,10.2k,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF1022TCE,C11660,622906,In stock,0402,https://jlcpcb.com/partdetail/C11660
+R7,1,45.3k,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF4532TCE,C26980,54556,In stock,0402,https://jlcpcb.com/partdetail/C26980
+R11,1,900k,R_0603,Guangdong Hottech,RI0603L9003FT,C55585693,4256,In stock,0603,https://jlcpcb.com/partdetail/C55585693
+"R12, R36, R46",3,49.9k,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF4992TCE,C25897,619625,In stock,0402,https://jlcpcb.com/partdetail/C25897
+"R14, R17, R22",3,200k,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF2003TCE,C25764,2519664,In stock,0402,https://jlcpcb.com/partdetail/C25764
+"R16, R20",2,12k,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF1202TCE,C25752,936047,In stock,0402,https://jlcpcb.com/partdetail/C25752
+"R26, R51, R52, R53, R54, R55, R56, R58",8,680,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF6800TCE,C25130,668660,In stock,0402,https://jlcpcb.com/partdetail/C25130
+R27,1,22,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF220JTCE,C25092,7228875,In stock,0402,https://jlcpcb.com/partdetail/C25092
+"R32, R37, R42, R47",4,15k,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF1502TCE,C25756,1382625,In stock,0402,https://jlcpcb.com/partdetail/C25756
+"R33, R35, R43, R45",4,10m 1%,R_1206,Vishay Intertech,WSL1206R0100FEA,C844894,4877,In stock,1206,https://jlcpcb.com/partdetail/C844894
+"R34, R44",2,1M,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF1004TCE,C26083,2796581,In stock,0402,https://jlcpcb.com/partdetail/C26083
+"R49, R50",2,2.2k,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF2201TCE,C25879,3239393,In stock,0402,https://jlcpcb.com/partdetail/C25879
+"R57, R59",2,330,R_0402,UNI-ROYAL(Uniroyal Elec),0402WGF3300TCE,C25104,2283629,In stock,0402,https://jlcpcb.com/partdetail/C25104
+U1,1,LMR51450SDRRR,DRR12,Texas Instruments,LMR51450SDRRR,C6890985,17564,In stock,WSON-12(3x3),https://jlcpcb.com/partdetail/C6890985
+"U2, U3",2,TPS54202DDCR,SOT23_6,Texas Instruments,TPS54202DDCR,C191884,106198,In stock,SOT-23-6,https://jlcpcb.com/partdetail/C191884
+U4,1,HD3SS3220RNHR,RNH30,Texas Instruments,HD3SS3220RNHR,C165155,137,In stock,WQFN-30-EP(2.5x4.5),https://jlcpcb.com/partdetail/C165155
+"U5, U6",2,USB5744-I/2G,VQFN56,Microchip Tech,USB5744-I/2G,C633621,413,In stock,HVQFN-56-EP(7x7),https://jlcpcb.com/partdetail/C633621
+U7,1,GL3224-OIY04,QFN32,Genesys Logic,GL3224-OIY04,C157357,3380,In stock,QFN-32-EP(5x5),https://jlcpcb.com/partdetail/C157357
+"U8, U9, U10",3,TPS2069CDBVR,SOT23_5,Texas Instruments,TPS2069CDBVR,C181752,169,In stock,SOT-23-5,https://jlcpcb.com/partdetail/C181752
+"U11, U14",2,HD3SS3212IRKSR,RKS20,Texas Instruments,HD3SS3212IRKSR,C544517,5937,In stock,DHVQFN-20-EP(2.5x4.5),https://jlcpcb.com/partdetail/C544517
+"U13, U16",2,TPS55289RYQR,RYQ21,Texas Instruments,TPS55289RYQR,C5942077,3065,In stock,VQFN-HR-21(3x5),https://jlcpcb.com/partdetail/C5942077
+U17,1,STM32G0B1CBT6,LQFP48,STMicroelectronics,STM32G0B1CBT6,C2847904,1497,In stock,LQFP-48(7x7),https://jlcpcb.com/partdetail/C2847904
+"Y1, Y2, Y3",3,25MHz CL12p,Crystal_3225,YXC Crystal Oscillators,X322525MOB4SI,C9006,291850,In stock,SMD3225-4P,https://jlcpcb.com/partdetail/C9006

@@ -1,0 +1,31 @@
+{
+ "name": "KiCad, USB-C PD hub, effort extra high",
+ "root": "../../boards/astra-6.3_kicad_xhigh/Fabrication",
+ "copper": {
+  "L1": "Atlas-F_Cu.gtl",
+  "L2": "Atlas-GND and VBUS.g1",
+  "L3": "Atlas-Power and return.g2",
+  "L4": "Atlas-B_Cu.gbl"
+ },
+ "plated_drills": [
+  "Atlas-PTH.drl"
+ ],
+ "nonplated_drills": [
+  "Atlas-NPTH.drl"
+ ],
+ "profile": "Atlas-Edge_Cuts.gm1",
+ "mask": {
+  "top": "Atlas-F_Mask.gts",
+  "bottom": "Atlas-B_Mask.gbs"
+ },
+ "paste": {
+  "top": "Atlas-F_Paste.gtp",
+  "bottom": "Atlas-B_Paste.gbp"
+ },
+ "netlist": "netlists/xhigh.json",
+ "special_handling": [
+  "Gerbers unzipped from the delivered Atlas-Gerbers.zip (identical to the folder's own copy in Fabrication/).",
+  "KiCad Y negated to match its Gerber export.",
+  "The run renamed the inner layers: In1 = 'GND and VBUS', In2 = 'Power and return'."
+ ]
+}

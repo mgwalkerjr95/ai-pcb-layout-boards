@@ -1,0 +1,1008 @@
+[
+{
+"i": 2,
+"phase": "research",
+"why": "ls workspace, which kicad-cli, tool folders"
+},
+{
+"i": 3,
+"phase": "research",
+"why": "lists symbol libs, downloads TPS55289 datasheet, pip list"
+},
+{
+"i": 4,
+"phase": "research",
+"why": "greps KiCad symbol libs, probes supplier APIs, kicad-cli version"
+},
+{
+"i": 5,
+"phase": "research",
+"why": "downloads TI datasheets and converts with pdftotext"
+},
+{
+"i": 6,
+"phase": "research",
+"why": "web search: pin tables, JLC stack-up"
+},
+{
+"i": 7,
+"phase": "research",
+"why": "web search USB5744 datasheet"
+},
+{
+"i": 8,
+"phase": "research",
+"why": "greps pin functions in datasheet text"
+},
+{
+"i": 9,
+"phase": "research",
+"why": "downloads hub and GL3224 datasheets, reads pin tables"
+},
+{
+"i": 11,
+"phase": "research",
+"why": "tests pcbnew import, reads hub pin assignments in datasheets"
+},
+{
+"i": 13,
+"phase": "research",
+"why": "lists KiCad connector and QFN footprints, datasheet greps"
+},
+{
+"i": 15,
+"phase": "research",
+"why": "web search LCSC part, JLC prepreg"
+},
+{
+"i": 16,
+"phase": "research",
+"why": "greps datasheets and footprint library names"
+},
+{
+"i": 19,
+"phase": "research",
+"why": "reads datasheet example board layouts, fetches GL3224 pdf"
+},
+{
+"i": 20,
+"phase": "research",
+"why": "web search GL3224 QFN32"
+},
+{
+"i": 21,
+"phase": "research",
+"why": "writes inspectfp.py to print library footprint pads; datasheet greps"
+},
+{
+"i": 23,
+"phase": "research",
+"why": "renders datasheet land-pattern pages, greps library symbols"
+},
+{
+"i": 24,
+"phase": "research",
+"why": "views TPS55289 datasheet page picture"
+},
+{
+"i": 25,
+"phase": "research",
+"why": "views HD3SS3212 datasheet page picture"
+},
+{
+"i": 27,
+"phase": "research",
+"why": "prints library symbol pin lists, datasheet greps"
+},
+{
+"i": 28,
+"phase": "research",
+"why": "web find-in-page RTERM"
+},
+{
+"i": 29,
+"phase": "research",
+"why": "web find-in-page Prepreg"
+},
+{
+"i": 30,
+"phase": "research",
+"why": "web page action"
+},
+{
+"i": 32,
+"phase": "research",
+"why": "web page action"
+},
+{
+"i": 33,
+"phase": "research",
+"why": "greps datasheets and library footprint edge notes"
+},
+{
+"i": 35,
+"phase": "research",
+"why": "downloads TPS25947, TPS6216x, STM32 datasheets"
+},
+{
+"i": 36,
+"phase": "research",
+"why": "lists library package footprints, datasheet greps"
+},
+{
+"i": 38,
+"phase": "research",
+"why": "greps STM32, TPS25947, TPS2561 datasheets"
+},
+{
+"i": 40,
+"phase": "research",
+"why": "datasheet tables, downloads TCPP02 datasheet"
+},
+{
+"i": 42,
+"phase": "research",
+"why": "reads TCPP02 pin table, lists QFN footprints"
+},
+{
+"i": 43,
+"phase": "research",
+"why": "renders TCPP02 datasheet pages, datasheet greps"
+},
+{
+"i": 44,
+"phase": "research",
+"why": "views TCPP02 datasheet page picture"
+},
+{
+"i": 45,
+"phase": "research",
+"why": "views TCPP02 datasheet layout picture"
+},
+{
+"i": 48,
+"phase": "research",
+"why": "lists inductor, crystal, LQFP footprints; datasheet greps"
+},
+{
+"i": 50,
+"phase": "research",
+"why": "reads library connector footprints and datasheets"
+},
+{
+"i": 52,
+"phase": "research",
+"why": "barrel jack footprint descriptions, TPS55289 datasheet greps"
+},
+{
+"i": 54,
+"phase": "research",
+"why": "reads barrel jack footprint pads, datasheet greps"
+},
+{
+"i": 56,
+"phase": "circuit",
+"also": "placement",
+"why": "writes design.py: parts, pin nets, values, with coordinates"
+},
+{
+"i": 58,
+"phase": "circuit",
+"why": "footprint lookups then sed swaps fuse footprint in design.py"
+},
+{
+"i": 61,
+"phase": "research",
+"why": "reads TPS55289 and hub datasheets, footprint names"
+},
+{
+"i": 63,
+"phase": "research",
+"why": "reads TPS55289 pin section, SOT-23 footprint names"
+},
+{
+"i": 65,
+"phase": "circuit",
+"also": "placement",
+"why": "appends design.py: power, PD, MCU parts, nets; auto-placement, outline"
+},
+{
+"i": 67,
+"phase": "checking",
+"why": "kicad-cli pcb drc on base board, reads report"
+},
+{
+"i": 69,
+"phase": "checking",
+"why": "reads courtyard and edge violations in DRC report"
+},
+{
+"i": 71,
+"phase": "placement",
+"why": "sed moves parts and keepout boxes in design.py after DRC"
+},
+{
+"i": 73,
+"phase": "placement",
+"why": "greps pad positions of U13, U1, J3, U3"
+},
+{
+"i": 75,
+"phase": "placement",
+"why": "greps pad positions of J3, U11, U12 before rotation fix"
+},
+{
+"i": 77,
+"phase": "placement",
+"why": "sed rotates part, writes board design rules, rebuilds, DRC"
+},
+{
+"i": 81,
+"phase": "routing",
+"why": "writes r.cpp router, compiles and runs it"
+},
+{
+"i": 83,
+"phase": "checking",
+"why": "tails router log, checks tracks file"
+},
+{
+"i": 85,
+"phase": "checking",
+"why": "tails router log, greps failed nets' pads"
+},
+{
+"i": 87,
+"phase": "checking",
+"why": "tails router log, tracks size"
+},
+{
+"i": 89,
+"phase": "checking",
+"why": "tails router log, head of tracks"
+},
+{
+"i": 91,
+"phase": "routing",
+"why": "sed tunes router costs, recompiles, runs in rev"
+},
+{
+"i": 93,
+"phase": "circuit",
+"why": "audits parts.json nets and pins before schematic; sch export help"
+},
+{
+"i": 95,
+"phase": "research",
+"why": "web search AP63200 pins, ESD diode parts"
+},
+{
+"i": 96,
+"phase": "checking",
+"why": "tails both router logs"
+},
+{
+"i": 98,
+"phase": "research",
+"why": "greps LMR51450 and hub datasheets; router log tail"
+},
+{
+"i": 100,
+"phase": "research",
+"why": "web search Nexperia ESD diode"
+},
+{
+"i": 101,
+"phase": "research",
+"why": "web search TI 24V ESD diode"
+},
+{
+"i": 102,
+"phase": "research",
+"why": "web search JLCPCB multilayer capabilities"
+},
+{
+"i": 104,
+"phase": "research",
+"why": "web search SOD-523 ESD diode"
+},
+{
+"i": 105,
+"phase": "checking",
+"why": "tails router logs, one datasheet grep"
+},
+{
+"i": 107,
+"phase": "research",
+"why": "web search ESD9L5.0 capacitance"
+},
+{
+"i": 109,
+"phase": "research",
+"why": "web search SOD-523 low-capacitance ESD"
+},
+{
+"i": 111,
+"phase": "circuit",
+"why": "prints U13 and U1 pin nets from parts.json; log tails"
+},
+{
+"i": 113,
+"phase": "circuit",
+"why": "writes sch.py: generates schematic symbols and labels, small BOM; ERC"
+},
+{
+"i": 115,
+"phase": "checking",
+"why": "tails router logs, lists Hub, board footprint grep"
+},
+{
+"i": 118,
+"phase": "checking",
+"why": "tails router log, failed nets, BOM head, drc help"
+},
+{
+"i": 120,
+"phase": "routing",
+"why": "restart.py patches router with seed, recompiles, runs 284 s"
+},
+{
+"i": 122,
+"phase": "checking",
+"why": "tails router logs, greps board net, pads"
+},
+{
+"i": 124,
+"phase": "routing",
+"why": "writes wide.cpp to widen power tracks, runs it"
+},
+{
+"i": 126,
+"phase": "checking",
+"why": "tails router logs"
+},
+{
+"i": 128,
+"phase": "checking",
+"why": "tails router log, counts failed nets"
+},
+{
+"i": 130,
+"phase": "routing",
+"why": "sed retunes router, recompiles, runs finalroute"
+},
+{
+"i": 132,
+"phase": "routing",
+"why": "writes finish.py: zones, tracks, vias into board; check script"
+},
+{
+"i": 134,
+"phase": "routing",
+"why": "fixes check script, builds board from end/tracks, DRC"
+},
+{
+"i": 136,
+"phase": "checking",
+"why": "reads DRC report, router logs, pair review"
+},
+{
+"i": 138,
+"phase": "checking",
+"why": "counts DRC violation types, reads keepout items"
+},
+{
+"i": 140,
+"phase": "checking",
+"why": "reads keepout areas and unconnected items in DRC"
+},
+{
+"i": 142,
+"phase": "checking",
+"why": "greps keepout pad, pads, logs, zone in board"
+},
+{
+"i": 144,
+"phase": "routing",
+"why": "vip.py patches router clearances and keepouts, recompiles, runs"
+},
+{
+"i": 146,
+"phase": "checking",
+"why": "tails three router logs, project file head"
+},
+{
+"i": 148,
+"phase": "checking",
+"why": "tails vip log, lists vip folder"
+},
+{
+"i": 150,
+"phase": "routing",
+"why": "sed fixes vip r.cpp, recompiles, runs router"
+},
+{
+"i": 152,
+"phase": "routing",
+"why": "patches router to start from seed tracks, runs seeded"
+},
+{
+"i": 154,
+"phase": "research",
+"why": "greps TCPP02 VCONN and hub PRT_CTL datasheets; log tails"
+},
+{
+"i": 156,
+"phase": "routing",
+"why": "sed track widths and via size, rebuilds with check"
+},
+{
+"i": 158,
+"phase": "checking",
+"why": "tails router logs, counts DRC types"
+},
+{
+"i": 160,
+"phase": "checking",
+"why": "reads DRC report head and tail"
+},
+{
+"i": 162,
+"phase": "checking",
+"why": "router log, plane via positions, pair review"
+},
+{
+"i": 164,
+"phase": "checking",
+"why": "bash check vip/tracks: build and DRC, no edit"
+},
+{
+"i": 166,
+"phase": "checking",
+"why": "reads Pair-review.csv and DRC"
+},
+{
+"i": 168,
+"phase": "checking",
+"why": "python scan of tracks near two unconnected pads"
+},
+{
+"i": 171,
+"phase": "routing",
+"why": "improve.py adds pair-coupling cost to router, runs"
+},
+{
+"i": 173,
+"phase": "routing",
+"why": "sed adds plane vias to tracks, rebuilds, DRC"
+},
+{
+"i": 175,
+"phase": "checking",
+"why": "crops schematic PDF to picture, DRC head, export help"
+},
+{
+"i": 176,
+"phase": "checking",
+"why": "views schematic crop picture"
+},
+{
+"i": 178,
+"phase": "routing",
+"why": "sed fixes pair router LED case, recompiles, runs"
+},
+{
+"i": 180,
+"phase": "placement",
+"why": "reads ESD diode pad positions before moving them"
+},
+{
+"i": 182,
+"phase": "placement",
+"why": "pcbnew Flip API and connector pad positions"
+},
+{
+"i": 184,
+"phase": "placement",
+"also": "routing",
+"why": "change.py flips and moves ESD diodes; patches router, reroutes"
+},
+{
+"i": 186,
+"phase": "research",
+"why": "greps hub and TPS55289 datasheets; log tails"
+},
+{
+"i": 188,
+"phase": "research",
+"why": "greps hub PRT_CTL, GANG_PWR and TPS55289 datasheets"
+},
+{
+"i": 190,
+"phase": "research",
+"why": "downloads INA180 datasheet, reads pin table"
+},
+{
+"i": 192,
+"phase": "research",
+"why": "web find-in-page Pin Descriptions"
+},
+{
+"i": 193,
+"phase": "research",
+"why": "reads INA180 pinout against U5, U6 pads"
+},
+{
+"i": 195,
+"phase": "research",
+"why": "web page action"
+},
+{
+"i": 196,
+"phase": "circuit",
+"why": "greps U5, U6 pin nets before pin fix"
+},
+{
+"i": 198,
+"phase": "circuit",
+"why": "correct.py swaps INA180 pin nets, then reroutes"
+},
+{
+"i": 200,
+"phase": "checking",
+"why": "bash check back/tracks, DRC head, worst pairs"
+},
+{
+"i": 202,
+"phase": "checking",
+"why": "tails logs, DRC report, lists part refs"
+},
+{
+"i": 204,
+"phase": "circuit",
+"why": "patches sch.py to group schematic into titled blocks"
+},
+{
+"i": 206,
+"phase": "circuit",
+"why": "sed fixes sch.py grouping, regenerates schematic"
+},
+{
+"i": 208,
+"phase": "circuit",
+"why": "sed sch.py groups, regenerates schematic, PDF, ERC, check"
+},
+{
+"i": 210,
+"phase": "checking",
+"why": "reads router log, DRC, ERC counts, pair review"
+},
+{
+"i": 212,
+"phase": "checking",
+"why": "reads ERC and DRC messages, export help"
+},
+{
+"i": 214,
+"phase": "circuit",
+"why": "sch.py grid snap, writes symbol library and lib tables"
+},
+{
+"i": 216,
+"phase": "checking",
+"why": "reads ERC, DRC, lib table, BOM lines"
+},
+{
+"i": 218,
+"phase": "checking",
+"why": "reads symbol lib head, DRC and ERC counts"
+},
+{
+"i": 220,
+"phase": "research",
+"why": "reads KiCad template lib tables and pcbnew API names"
+},
+{
+"i": 222,
+"phase": "circuit",
+"why": "fixes footprint save, reformats lib tables, reruns ERC"
+},
+{
+"i": 225,
+"phase": "checking",
+"why": "full-severity DRC with parity, counts, pair review"
+},
+{
+"i": 227,
+"phase": "checking",
+"why": "cats Pair-review.csv, counts pair track segments"
+},
+{
+"i": 229,
+"phase": "checking",
+"why": "reads DRC-all violations, exports netlist to inspect"
+},
+{
+"i": 231,
+"phase": "checking",
+"why": "reads silk-edge, isolated copper DRC items"
+},
+{
+"i": 233,
+"phase": "routing",
+"why": "reads power-net via positions and pads before stitching"
+},
+{
+"i": 235,
+"phase": "routing",
+"why": "adds stitching vias script to finish.py; unused-pad nets"
+},
+{
+"i": 237,
+"phase": "research",
+"why": "web search JLCPCB part USB5744"
+},
+{
+"i": 238,
+"phase": "research",
+"why": "web search JLCPCB part HD3SS3212"
+},
+{
+"i": 239,
+"phase": "research",
+"why": "web search JLCPCB part TPS55289"
+},
+{
+"i": 240,
+"phase": "research",
+"why": "web search JLCPCB part TCPP02"
+},
+{
+"i": 241,
+"phase": "research",
+"why": "web search JLCPCB part LMR51450"
+},
+{
+"i": 242,
+"phase": "research",
+"why": "web search JLCPCB part STM32G0B1"
+},
+{
+"i": 243,
+"phase": "checking",
+"why": "reads DRC-all tail and unconnected item"
+},
+{
+"i": 245,
+"phase": "checking",
+"why": "reads dangling vias in DRC, J1 pads, nearby lines"
+},
+{
+"i": 247,
+"phase": "placement",
+"also": "routing",
+"why": "trims connector silkscreen lines; skips dangling vias, adds tab track"
+},
+{
+"i": 249,
+"phase": "research",
+"why": "web search LCSC HD3SS3220"
+},
+{
+"i": 250,
+"phase": "research",
+"why": "web search LCSC TPS2561"
+},
+{
+"i": 251,
+"phase": "research",
+"why": "web search LCSC INA180"
+},
+{
+"i": 252,
+"phase": "research",
+"why": "web search LCSC AP63200"
+},
+{
+"i": 253,
+"phase": "research",
+"why": "web search LCSC HD3SS3212"
+},
+{
+"i": 255,
+"phase": "checking",
+"why": "reads lib_footprint_mismatch DRC items"
+},
+{
+"i": 257,
+"phase": "checking",
+"why": "python measures pair track length by width"
+},
+{
+"i": 259,
+"phase": "routing",
+"why": "cats r.cpp and wide.cpp before writing optimizer"
+},
+{
+"i": 261,
+"phase": "routing",
+"why": "optimize.py builds opt.cpp length-matching reroute, runs"
+},
+{
+"i": 263,
+"phase": "checking",
+"why": "tails optimizer log, mixed file reads"
+},
+{
+"i": 265,
+"phase": "research",
+"why": "reads STM32 datasheet PC13-PC15 limit"
+},
+{
+"i": 267,
+"phase": "research",
+"why": "reads STM32 PC13 note, LED pads"
+},
+{
+"i": 269,
+"phase": "circuit",
+"also": "routing",
+"why": "move.py moves LED nets to other MCU pins; seeded reroute"
+},
+{
+"i": 271,
+"phase": "checking",
+"why": "tails swap log, checks LED pads on U17"
+},
+{
+"i": 273,
+"phase": "routing",
+"why": "reruns router from other seed in alt"
+},
+{
+"i": 275,
+"phase": "checking",
+"why": "tails swap and alt router logs"
+},
+{
+"i": 278,
+"phase": "circuit",
+"why": "connectors.py points four connectors to Hub library; full refresh"
+},
+{
+"i": 280,
+"phase": "checking",
+"why": "reads ERC, err, pair review after refresh"
+},
+{
+"i": 283,
+"phase": "checking",
+"why": "reads Pair-review tail, series cap pads"
+},
+{
+"i": 285,
+"phase": "routing",
+"why": "writes tune.cpp pair length tuning, runs, rebuilds"
+},
+{
+"i": 287,
+"phase": "checking",
+"why": "reads tuning result and DRC head"
+},
+{
+"i": 289,
+"phase": "checking",
+"why": "python prints endpoints and vias of mismatched pairs"
+},
+{
+"i": 291,
+"phase": "checking",
+"why": "python prints step runs of tuned pair paths"
+},
+{
+"i": 293,
+"phase": "routing",
+"why": "target.cpp reroutes mismatched pairs, tune2, rebuild"
+},
+{
+"i": 295,
+"phase": "checking",
+"why": "reads target log, tuning result, DRC"
+},
+{
+"i": 297,
+"phase": "checking",
+"why": "reads pair review rows, DRC tail"
+},
+{
+"i": 299,
+"phase": "routing",
+"why": "forced.py reroutes four nets for skew, runs"
+},
+{
+"i": 301,
+"phase": "checking",
+"why": "tails forced reroute result"
+},
+{
+"i": 303,
+"phase": "routing",
+"why": "finer forced reroute, copies tracks, tune2, wide, test"
+},
+{
+"i": 305,
+"phase": "checking",
+"why": "reads reroute result and DRC head"
+},
+{
+"i": 307,
+"phase": "checking",
+"why": "reads pair review, tuned, BOM, rule values"
+},
+{
+"i": 309,
+"phase": "routing",
+"why": "writes field.cpp: pair width and gap for 90 ohm"
+},
+{
+"i": 311,
+"phase": "routing",
+"why": "reads impedance table Z for pair geometry"
+},
+{
+"i": 313,
+"phase": "routing",
+"why": "reads impedance table and U1T, U2R track lines"
+},
+{
+"i": 315,
+"phase": "routing",
+"why": "reads impedance table tail; DRC head"
+},
+{
+"i": 317,
+"phase": "routing",
+"why": "impedance.py sets pair widths by spacing, rebuilds"
+},
+{
+"i": 319,
+"phase": "checking",
+"why": "reads DRC head, render help, tuning result"
+},
+{
+"i": 321,
+"phase": "checking",
+"why": "reads DRC counts, pair rule lines"
+},
+{
+"i": 323,
+"phase": "research",
+"why": "web search JLCPCB filled capped via capability"
+},
+{
+"i": 324,
+"phase": "checking",
+"why": "reads pair rules, pair review rows, tuning result"
+},
+{
+"i": 326,
+"phase": "checking",
+"why": "python sums link skew from Pair-review.csv"
+},
+{
+"i": 328,
+"phase": "checking",
+"why": "python measures narrow length on power nets"
+},
+{
+"i": 330,
+"phase": "routing",
+"why": "reads power-net pad positions before adding zones"
+},
+{
+"i": 332,
+"phase": "routing",
+"why": "adds power zones and vias to finish.py, rebuilds"
+},
+{
+"i": 334,
+"phase": "checking",
+"why": "reads dangling vias in DRC, BOM lines"
+},
+{
+"i": 336,
+"phase": "outputs",
+"also": "routing",
+"why": "writes export script: gerbers, drill, pos, render; sed via fix"
+},
+{
+"i": 338,
+"phase": "outputs",
+"why": "lists gerber folder, board stats, plot log"
+},
+{
+"i": 340,
+"phase": "checking",
+"why": "views rendered board preview picture"
+},
+{
+"i": 342,
+"phase": "placement",
+"why": "reads LED and header pad positions before silk legends"
+},
+{
+"i": 344,
+"phase": "outputs",
+"why": "checks drill report, via count, Placement.csv"
+},
+{
+"i": 346,
+"phase": "placement",
+"why": "adds front silkscreen legend text to finish.py"
+},
+{
+"i": 348,
+"phase": "research",
+"why": "web page action"
+},
+{
+"i": 349,
+"phase": "checking",
+"why": "reads DRC head, confirms silk text in board"
+},
+{
+"i": 351,
+"phase": "outputs",
+"why": "reruns export script, drill report check"
+},
+{
+"i": 353,
+"phase": "research",
+"why": "web search LCSC code TCPP02"
+},
+{
+"i": 354,
+"phase": "research",
+"why": "web search LCSC LMR51450"
+},
+{
+"i": 355,
+"phase": "research",
+"why": "web search LCSC HD3SS3212"
+},
+{
+"i": 356,
+"phase": "research",
+"why": "web search LCSC TPS2561"
+},
+{
+"i": 358,
+"phase": "outputs",
+"why": "reads export log, drill report, board stats"
+},
+{
+"i": 361,
+"phase": "outputs",
+"why": "reads gerber head, drill report, pair review for report"
+},
+{
+"i": 363,
+"phase": "outputs",
+"why": "report.py: BOM order codes, Link-review.csv, gerber file checks"
+},
+{
+"i": 365,
+"phase": "outputs",
+"why": "copies deliverables to Hub, final ERC and DRC"
+},
+{
+"i": 367,
+"phase": "outputs",
+"why": "lists final Hub folder, checks output files"
+},
+{
+"i": 369,
+"phase": "outputs",
+"why": "writes Review.md and ZIPs, tests ZIPs"
+}
+]

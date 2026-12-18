@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "filename": "Quay.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.1,
+        "min_track_width": 0.1,
+        "min_via_diameter": 0.35,
+        "min_via_annular_width": 0.1,
+        "min_through_hole_diameter": 0.15,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.2,
+        "min_copper_edge_clearance": 0.3,
+        "min_silk_clearance": 0.12,
+        "min_text_height": 0.65,
+        "min_text_thickness": 0.1,
+        "min_connection": 0.09,
+        "solder_mask_to_copper_clearance": 0.0
+      },
+      "track_widths": [
+        0,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.4,
+        0.6,
+        1,
+        1.5,
+        2
+      ],
+      "diff_pair_dimensions": [
+        {
+          "width": 0,
+          "gap": 0,
+          "via_gap": 0
+        },
+        {
+          "width": 0.245,
+          "gap": 0.155,
+          "via_gap": 0.15
+        }
+      ]
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.1,
+        "track_width": 0.15,
+        "via_diameter": 0.42,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.245,
+        "diff_pair_gap": 0.155,
+        "diff_pair_via_gap": 0.15
+      },
+      {
+        "name": "USB90",
+        "clearance": 0.1,
+        "track_width": 0.25,
+        "via_diameter": 0.42,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.245,
+        "diff_pair_gap": 0.155,
+        "diff_pair_via_gap": 0.15
+      },
+      {
+        "name": "Power",
+        "clearance": 0.1,
+        "track_width": 0.6,
+        "via_diameter": 0.42,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.245,
+        "diff_pair_gap": 0.155,
+        "diff_pair_via_gap": 0.15
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "USB90",
+        "pattern": "*_P"
+      },
+      {
+        "netclass": "USB90",
+        "pattern": "*_N"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VIN24"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "V5"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "V1V2"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "V3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*VB"
+      }
+    ],
+    "meta": {
+      "version": 3
+    }
+  }
+}

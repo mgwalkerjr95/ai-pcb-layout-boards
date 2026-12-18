@@ -1,0 +1,5 @@
+﻿Designators,Qty,Value,Manufacturer part number,Footprint,JLCPCB part,Library,JLC listed quantity,Overseas count,Status for one board,Part page,Assembly note
+J1,1,KLDHCX-8-0202-B,KLDHCX-8-0202-B,Kycon_8A,C19842569,Extended,0,0,Zero listed,https://jlcpcb.com/partdetail/C19842569,"Center positive, 2.5 mm center pin. Source externally. Through-hole"
+"J3, J4",2,483930003,483930003,Molex_48393,C3197928,Extended,9,11,Low quantity,https://jlcpcb.com/partdetail/C3197928,"Low quantity, Molex NRND. Confirm allocation before release. Through-hole"
+U12,1,AP63203WU-7,AP63203WU-7,TSOT26,C780769,Extended,0,0,Zero listed,https://jlcpcb.com/partdetail/C780769,
+"U15, U16",2,TCPP02-M18,TCPP02-M18,QFN18_TCPP,C3662929,Extended,0,0,Zero listed,https://jlcpcb.com/partdetail/C3662929,

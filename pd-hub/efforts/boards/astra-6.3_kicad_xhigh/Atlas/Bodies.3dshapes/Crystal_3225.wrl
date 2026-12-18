@@ -1,0 +1,10 @@
+#VRML V2.0 utf8
+# Atlas nominal package envelope only
+Transform { children [
+Transform { translation -0.4724 -0.3543 0.0354  children [ Shape { appearance Appearance { material Material { diffuseColor .68 .72 .76 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.39921259842519685 0.3377952755905512 0.06299212598425197 } } ] }
+Transform { translation 0.4724 -0.3543 0.0354  children [ Shape { appearance Appearance { material Material { diffuseColor .68 .72 .76 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.39921259842519685 0.3377952755905512 0.06299212598425197 } } ] }
+Transform { translation 0.4724 0.3543 0.0354  children [ Shape { appearance Appearance { material Material { diffuseColor .68 .72 .76 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.39921259842519685 0.3377952755905512 0.06299212598425197 } } ] }
+Transform { translation -0.4724 0.3543 0.0354  children [ Shape { appearance Appearance { material Material { diffuseColor .68 .72 .76 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.39921259842519685 0.3377952755905512 0.06299212598425197 } } ] }
+Transform { translation 0.0000 0.0000 0.2008  children [ Shape { appearance Appearance { material Material { diffuseColor .42 .47 .5 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 1.2598425196850394 0.984251968503937 0.28346456692913385 } } ] }
+Transform { translation 0.0000 0.0000 0.3583  children [ Shape { appearance Appearance { material Material { diffuseColor .68 .72 .76 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 1.1692913385826773 0.8976377952755905 0.031496062992125984 } } ] }
+]}

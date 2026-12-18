@@ -1,0 +1,106 @@
+{
+  "board": {
+    "design_settings": {
+      "defaults": {},
+      "diff_pair_dimensions": [],
+      "drc_exclusions": [],
+      "rules": {
+        "min_clearance": 0.1,
+        "min_track_width": 0.1,
+        "min_via_diameter": 0.45,
+        "min_through_hole_diameter": 0.2,
+        "min_via_annular_width": 0.125,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_copper_edge_clearance": 0.25
+      },
+      "track_widths": [],
+      "via_dimensions": []
+    }
+  },
+  "boards": [],
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "meta": {
+    "filename": "Delta.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "meta": {
+      "version": 3
+    },
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.1,
+        "track_width": 0.15,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.26,
+        "diff_pair_gap": 0.16,
+        "diff_pair_via_gap": 0.3
+      },
+      {
+        "name": "USB",
+        "clearance": 0.1,
+        "track_width": 0.25,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.26,
+        "diff_pair_gap": 0.16,
+        "diff_pair_via_gap": 0.3
+      },
+      {
+        "name": "Supply",
+        "clearance": 0.1,
+        "track_width": 0.8,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.26,
+        "diff_pair_gap": 0.16,
+        "diff_pair_via_gap": 0.3
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "USB",
+        "pattern": "*_P"
+      },
+      {
+        "netclass": "USB",
+        "pattern": "*_N"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "24V"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "1V2"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "5V1"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "VBUS1"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "VBUS2"
+      }
+    ]
+  },
+  "pcbnew": {
+    "page_layout_descr_file": ""
+  },
+  "sheets": [],
+  "text_variables": {}
+}

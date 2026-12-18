@@ -1,0 +1,3 @@
+﻿Designator,Quantity,Value,Footprint,Manufacturer,Manufacturer part number,LCSC Part #,JLCPCB count 2026-12-18,Status for 1 PCB,Catalog package,Catalog link
+"J2, J5, J6",3,12401548E4#2A,Amphenol_USB_C_24,Amphenol ICC,12401548E4#2A,C5189618,0,SOURCE SEPARATELY,SMD,https://jlcpcb.com/partdetail/C5189618
+"U12, U15",2,TCPP02-M18,QFN18,STMicroelectronics,TCPP02-M18,C3662929,0,SOURCE SEPARATELY,QFN-18(3.5x3.5),https://jlcpcb.com/partdetail/C3662929

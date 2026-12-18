@@ -1,0 +1,15 @@
+#VRML V2.0 utf8
+# Atlas nominal package envelope only
+Transform { children [
+Transform { translation -2.0000 0.0000 -0.3051  children [ Shape { appearance Appearance { material Material { diffuseColor .42 .47 .5 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.17716535433070865 0.1732283464566929 0.9645669291338583 } } ] }
+Transform { translation -1.0000 0.0000 -0.3051  children [ Shape { appearance Appearance { material Material { diffuseColor .42 .47 .5 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.17716535433070865 0.1732283464566929 0.9645669291338583 } } ] }
+Transform { translation 0.0000 0.0000 -0.3051  children [ Shape { appearance Appearance { material Material { diffuseColor .42 .47 .5 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.17716535433070865 0.1732283464566929 0.9645669291338583 } } ] }
+Transform { translation 1.0000 0.0000 -0.3051  children [ Shape { appearance Appearance { material Material { diffuseColor .42 .47 .5 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.17716535433070865 0.1732283464566929 0.9645669291338583 } } ] }
+Transform { translation 2.0000 0.0000 -0.3051  children [ Shape { appearance Appearance { material Material { diffuseColor .42 .47 .5 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.17716535433070865 0.1732283464566929 0.9645669291338583 } } ] }
+Transform { translation 0.0000 0.0000 0.4921  children [ Shape { appearance Appearance { material Material { diffuseColor .075 .085 .1 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 4.9921259842519685 0.984251968503937 0.9448818897637795 } } ] }
+Transform { translation -2.0000 0.0000 1.1024  children [ Shape { appearance Appearance { material Material { diffuseColor .77 .63 .34 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.24409448818897636 0.24409448818897636 4.409448818897637 } } ] }
+Transform { translation -1.0000 0.0000 1.1024  children [ Shape { appearance Appearance { material Material { diffuseColor .77 .63 .34 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.24409448818897636 0.24409448818897636 4.409448818897637 } } ] }
+Transform { translation 0.0000 0.0000 1.1024  children [ Shape { appearance Appearance { material Material { diffuseColor .77 .63 .34 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.24409448818897636 0.24409448818897636 4.409448818897637 } } ] }
+Transform { translation 1.0000 0.0000 1.1024  children [ Shape { appearance Appearance { material Material { diffuseColor .77 .63 .34 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.24409448818897636 0.24409448818897636 4.409448818897637 } } ] }
+Transform { translation 2.0000 0.0000 1.1024  children [ Shape { appearance Appearance { material Material { diffuseColor .77 .63 .34 specularColor .18 .18 .18 shininess .32 } } geometry Box { size 0.24409448818897636 0.24409448818897636 4.409448818897637 } } ] }
+]}

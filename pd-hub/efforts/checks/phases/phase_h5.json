@@ -1,0 +1,1628 @@
+[
+{
+"i": 2,
+"phase": "research",
+"why": "lists workspace, KiCad tools, Python, installed binaries"
+},
+{
+"i": 3,
+"phase": "research",
+"why": "tool versions, DRC help; downloads TI datasheets"
+},
+{
+"i": 4,
+"phase": "research",
+"why": "web search: GL3224-OIY04 QFN pinout pdf reference schematic sd"
+},
+{
+"i": 5,
+"phase": "research",
+"why": "web search: GL3224-OIY04 pinout pdf reference schematic sd card"
+},
+{
+"i": 6,
+"phase": "research",
+"why": "web search: JLCPCB JLC04161H-7628 90 ohm width differential gap"
+},
+{
+"i": 7,
+"phase": "research",
+"why": "web search: TCPP02-M20 ST source vconn schematic stm32g0b1 dual"
+},
+{
+"i": 8,
+"phase": "research",
+"why": "web search: USB5744 datasheet pin descriptions schematic charging port"
+},
+{
+"i": 9,
+"phase": "research",
+"why": "get.sh downloads datasheets, pdftotext; lists USB footprints"
+},
+{
+"i": 11,
+"phase": "research",
+"why": "pip installs helper libraries sexpdata, numpy, shapely"
+},
+{
+"i": 12,
+"phase": "research",
+"why": "reads hub and TCPP02 datasheet text"
+},
+{
+"i": 13,
+"phase": "research",
+"why": "reads datasheet pin functions, STM32 UCPD pins"
+},
+{
+"i": 15,
+"phase": "research",
+"why": "web search: site:microchip.com USB5744 downstream port status register device"
+},
+{
+"i": 16,
+"phase": "research",
+"why": "web search: site:jlcpcb.com capabilities minimum hole track spacing 4"
+},
+{
+"i": 17,
+"phase": "research",
+"why": "web search: GL3224-OIY04 LCSC QFN-32 QFN-48 GL3224 1.2v internal"
+},
+{
+"i": 19,
+"phase": "research",
+"why": "jlcsearch, EasyEDA GL3224 symbol fetch, datasheet reads"
+},
+{
+"i": 22,
+"phase": "research",
+"why": "parses EasyEDA GL3224 pins; reads datasheets, SD footprints"
+},
+{
+"i": 24,
+"phase": "research",
+"why": "web search: barrel jack 24V 8A 2.5 mm DC"
+},
+{
+"i": 25,
+"phase": "research",
+"why": "web search: site:jlcpcb.com/partdetail USB5744 TPS55289 LMR51450 HD3SS3220 HD3SS3212"
+},
+{
+"i": 26,
+"phase": "research",
+"why": "downloads AN1903; greps land patterns in datasheets"
+},
+{
+"i": 28,
+"phase": "research",
+"why": "datasheet greps; renders package pages, jack drawing"
+},
+{
+"i": 29,
+"phase": "research",
+"why": "datasheet page picture tcpp"
+},
+{
+"i": 30,
+"phase": "research",
+"why": "datasheet page picture tcpp"
+},
+{
+"i": 31,
+"phase": "research",
+"why": "jack drawing picture dc.png"
+},
+{
+"i": 32,
+"phase": "research",
+"why": "datasheet page picture hd3ss3220"
+},
+{
+"i": 33,
+"phase": "research",
+"why": "datasheet page picture tps55289"
+},
+{
+"i": 34,
+"phase": "research",
+"why": "datasheet page picture lmr51450"
+},
+{
+"i": 36,
+"phase": "research",
+"why": "reads land pattern sections of datasheets"
+},
+{
+"i": 37,
+"phase": "research",
+"why": "datasheet page picture tcpp"
+},
+{
+"i": 39,
+"phase": "research",
+"why": "writes libread.py to read KiCad library footprint pads"
+},
+{
+"i": 40,
+"phase": "research",
+"why": "datasheet page picture tcpp"
+},
+{
+"i": 42,
+"phase": "research",
+"why": "reads KiCad connector footprint pads; datasheet values"
+},
+{
+"i": 44,
+"phase": "research",
+"why": "hub package drawing pages; more KiCad footprints"
+},
+{
+"i": 45,
+"phase": "research",
+"why": "hub package drawing picture"
+},
+{
+"i": 46,
+"phase": "research",
+"why": "hub package drawing picture"
+},
+{
+"i": 48,
+"phase": "research",
+"why": "datasheet reads, library footprint outlines, compiler test"
+},
+{
+"i": 50,
+"phase": "research",
+"why": "reads hub port control, reset, mux datasheets"
+},
+{
+"i": 53,
+"phase": "research",
+"why": "datasheet power sequencing and enable pin limits"
+},
+{
+"i": 55,
+"phase": "research",
+"why": "web search: site:jlcpcb.com/partdetail TPS2561A"
+},
+{
+"i": 56,
+"phase": "research",
+"why": "web search: site:jlcpcb.com/partdetail HD3SS3220"
+},
+{
+"i": 57,
+"phase": "research",
+"why": "web search: site:jlcpcb.com/partdetail GL3224-OIY04"
+},
+{
+"i": 58,
+"phase": "research",
+"why": "web search: site:jlcpcb.com/partdetail TCPP02-M18"
+},
+{
+"i": 59,
+"phase": "research",
+"why": "web search: site:jlcpcb.com/partdetail LMR51450"
+},
+{
+"i": 60,
+"phase": "research",
+"why": "web search: site:jlcpcb.com/partdetail USB5744"
+},
+{
+"i": 61,
+"phase": "research",
+"why": "web search: site:jlcpcb.com/partdetail TPS55289"
+},
+{
+"i": 62,
+"phase": "research",
+"why": "web search: site:jlcpcb.com/partdetail HD3SS3212"
+},
+{
+"i": 64,
+"phase": "research",
+"why": "web search: AP63200WU-7 LCSC part number C site:lcsc.com"
+},
+{
+"i": 65,
+"phase": "research",
+"why": "web search: LMR51450 LCSC part number C site:lcsc.com"
+},
+{
+"i": 66,
+"phase": "research",
+"why": "web search: AP63203WU-7 LCSC part number C site:lcsc.com"
+},
+{
+"i": 67,
+"phase": "research",
+"why": "web search: 105450-0101 LCSC part number C site:lcsc.com"
+},
+{
+"i": 68,
+"phase": "research",
+"why": "web search: TCPP02-M18 LCSC part number C site:lcsc.com"
+},
+{
+"i": 69,
+"phase": "research",
+"why": "web search: TPS55289RYQR LCSC part number C site:lcsc.com"
+},
+{
+"i": 70,
+"phase": "research",
+"why": "web search: TPS2561ADRCR LCSC part number C site:lcsc.com"
+},
+{
+"i": 71,
+"phase": "research",
+"why": "web search: DM1AA-SF-PEJ LCSC part number C site:lcsc.com"
+},
+{
+"i": 72,
+"phase": "research",
+"why": "web search: 48393-0003 LCSC part number C site:lcsc.com"
+},
+{
+"i": 73,
+"phase": "research",
+"why": "web search: HD3SS3220RNHR LCSC part number C site:lcsc.com"
+},
+{
+"i": 74,
+"phase": "research",
+"why": "web search: AO3400A LCSC part number C site:lcsc.com"
+},
+{
+"i": 75,
+"phase": "research",
+"why": "web search: HD3SS3212RKSR LCSC part number C site:lcsc.com"
+},
+{
+"i": 76,
+"phase": "research",
+"why": "web search: TPD1E05U06DPYR LCSC part number C site:lcsc.com"
+},
+{
+"i": 78,
+"phase": "research",
+"why": "downloads ESD datasheet; fetches JLCPCB part page"
+},
+{
+"i": 80,
+"phase": "research",
+"why": "greps JLC page stock fields; datasheet reads"
+},
+{
+"i": 83,
+"phase": "routing",
+"also": "research",
+"why": "impedance.py field solver for pair width, gap; datasheet reads"
+},
+{
+"i": 85,
+"phase": "research",
+"why": "impedance log, JLC page stock fields, datasheets"
+},
+{
+"i": 87,
+"phase": "research",
+"why": "writes stock.py; scrapes JLCPCB stock for part numbers"
+},
+{
+"i": 90,
+"phase": "circuit",
+"also": "placement",
+"why": "writes core.py: part, pad, net and track helper library"
+},
+{
+"i": 92,
+"phase": "research",
+"why": "stock results; hub, TCPP, AP632 datasheet reads"
+},
+{
+"i": 94,
+"phase": "research",
+"why": "downloads TPS2051B datasheet, pin functions"
+},
+{
+"i": 96,
+"phase": "circuit",
+"also": "placement",
+"why": "writes design.py: hubs, connectors, muxes, nets with coordinates"
+},
+{
+"i": 98,
+"phase": "checking",
+"why": "writes inspectbrd.py overlap check and plot; runs it"
+},
+{
+"i": 100,
+"phase": "placement",
+"why": "fix script shifts caps, fanout vias, part positions"
+},
+{
+"i": 101,
+"phase": "checking",
+"why": "board plot picture l0.png"
+},
+{
+"i": 103,
+"phase": "routing",
+"why": "appends SuperSpeed pair paths, vias, ESD to design.py"
+},
+{
+"i": 105,
+"phase": "routing",
+"why": "prints pad coordinates where pair tracks collide"
+},
+{
+"i": 107,
+"phase": "routing",
+"why": "adj.py rewrites pair path coordinates, mux pin order"
+},
+{
+"i": 109,
+"phase": "routing",
+"why": "swaps via coordinates; prints pair lengths and swaps"
+},
+{
+"i": 111,
+"phase": "checking",
+"why": "board plot picture l0.png"
+},
+{
+"i": 112,
+"phase": "checking",
+"why": "board plot picture l1.png"
+},
+{
+"i": 116,
+"phase": "research",
+"why": "web search: LCSC 10uF 50V X7R 1210 CL32 C"
+},
+{
+"i": 117,
+"phase": "research",
+"why": "web search: LCSC 22uF 35V 1210 part number capacitor"
+},
+{
+"i": 118,
+"phase": "research",
+"why": "web search: TPS55289EVM schematic RC compensator 4.7µH Rcomp ccomp"
+},
+{
+"i": 119,
+"phase": "research",
+"why": "web search: site:lcsc.com TPS2051BDBVR SN74LVC1G17DBVR AP63200WU-7"
+},
+{
+"i": 120,
+"phase": "research",
+"why": "web search: DMP4015SK3-13 p-channel mosfet DPAK pinout LCSC"
+},
+{
+"i": 121,
+"phase": "research",
+"why": "web search: site:lcsc.com 4.7uH 10A 7x7 inductor 744373 7070"
+},
+{
+"i": 122,
+"phase": "research",
+"why": "EVM guide download, DPAK footprint, stock lookups"
+},
+{
+"i": 124,
+"phase": "research",
+"why": "EVM text, stock status, KiCad footprint listing"
+},
+{
+"i": 126,
+"phase": "research",
+"why": "library footprints for DPAK, inductors; datasheet"
+},
+{
+"i": 128,
+"phase": "research",
+"why": "inductor footprints, TPS55289 datasheet, stock file"
+},
+{
+"i": 130,
+"phase": "research",
+"why": "inductor footprint pads, EVM BOM, STM32 pins"
+},
+{
+"i": 132,
+"phase": "circuit",
+"also": "placement",
+"why": "appends power input, bucks, PD stage parts, nets, tracks"
+},
+{
+"i": 134,
+"phase": "placement",
+"why": "prints pad positions of overlapping power parts"
+},
+{
+"i": 136,
+"phase": "placement",
+"also": "routing",
+"why": "fixpower moves power parts and reroutes power tracks"
+},
+{
+"i": 137,
+"phase": "routing",
+"why": "fixes parenthesis in a track line of design.py"
+},
+{
+"i": 138,
+"phase": "routing",
+"why": "fixes parenthesis in VBUS track line of design.py"
+},
+{
+"i": 140,
+"phase": "placement",
+"why": "prints pad positions of overlapping parts"
+},
+{
+"i": 142,
+"phase": "placement",
+"also": "routing",
+"why": "sed moves parts, caps, regulators and power tracks"
+},
+{
+"i": 144,
+"phase": "placement",
+"why": "sed nudges part positions, one track path"
+},
+{
+"i": 146,
+"phase": "research",
+"why": "greps STM32 datasheet I2C, UCPD pins; stock"
+},
+{
+"i": 150,
+"phase": "circuit",
+"also": "placement",
+"why": "appends STM32, SWD header, LEDs, resistors with nets"
+},
+{
+"i": 153,
+"phase": "routing",
+"why": "moves ground return vias in design.py"
+},
+{
+"i": 154,
+"phase": "checking",
+"why": "board plot picture l1.png"
+},
+{
+"i": 156,
+"phase": "routing",
+"why": "appends USB2 pair trunks, VBUS tracks, zones, ground planes"
+},
+{
+"i": 158,
+"phase": "routing",
+"why": "sed shifts tracks, vias, track width; inspect"
+},
+{
+"i": 160,
+"phase": "routing",
+"why": "sed moves vias, via size; inspect"
+},
+{
+"i": 162,
+"phase": "routing",
+"why": "replaces VBUS via with track path"
+},
+{
+"i": 164,
+"phase": "routing",
+"why": "appends 1.2 V zone, USB-A VBUS tracks, vias"
+},
+{
+"i": 166,
+"phase": "routing",
+"also": "placement",
+"why": "reroutes VBUS track; moves ILIM resistor"
+},
+{
+"i": 169,
+"phase": "routing",
+"why": "writes routes.py: router input, connections, net widths"
+},
+{
+"i": 171,
+"phase": "routing",
+"why": "writes router.cpp grid router, compiles, runs"
+},
+{
+"i": 173,
+"phase": "checking",
+"why": "reads router failure log, result size"
+},
+{
+"i": 175,
+"phase": "routing",
+"why": "tunes router.cpp clearances, net widths; reruns router"
+},
+{
+"i": 177,
+"phase": "routing",
+"why": "adds route priority to routes.py; reruns router"
+},
+{
+"i": 179,
+"phase": "checking",
+"why": "router log; testresult.py checks routed result clearances"
+},
+{
+"i": 181,
+"phase": "checking",
+"why": "tails router error log"
+},
+{
+"i": 183,
+"phase": "routing",
+"why": "writes iterate.py reordering failed nets; runs router passes"
+},
+{
+"i": 185,
+"phase": "checking",
+"why": "iteration log, failures; clearance check of result"
+},
+{
+"i": 187,
+"phase": "placement",
+"why": "writes board.py: footprints, outline, stackup, board file; DRC"
+},
+{
+"i": 189,
+"phase": "checking",
+"why": "DRC violation counts and error items"
+},
+{
+"i": 191,
+"phase": "checking",
+"why": "reads DRC hole, dangling track items"
+},
+{
+"i": 193,
+"phase": "placement",
+"also": "routing",
+"why": "fix2 moves connectors, fuse, parts; reroutes 5 V, VBUS"
+},
+{
+"i": 195,
+"phase": "routing",
+"why": "edits router.cpp limits, compiles router2, reruns"
+},
+{
+"i": 197,
+"phase": "routing",
+"why": "moves ground vias, one part; reads router log"
+},
+{
+"i": 199,
+"phase": "checking",
+"why": "router log, DRC dangling via list"
+},
+{
+"i": 201,
+"phase": "checking",
+"why": "router log, route data, V3V3 result"
+},
+{
+"i": 203,
+"phase": "checking",
+"why": "router log tails, result size"
+},
+{
+"i": 205,
+"phase": "routing",
+"why": "adds stitching vias; solve.py reruns router with priorities"
+},
+{
+"i": 207,
+"phase": "routing",
+"why": "nudges stitching vias; writes check script"
+},
+{
+"i": 209,
+"phase": "checking",
+"why": "design tail, router logs, inspect run"
+},
+{
+"i": 212,
+"phase": "routing",
+"why": "nudges stitching via position"
+},
+{
+"i": 214,
+"phase": "routing",
+"why": "nudges stitching via position and size"
+},
+{
+"i": 217,
+"phase": "checking",
+"why": "router iteration log, failures; stock file"
+},
+{
+"i": 219,
+"phase": "checking",
+"why": "adopts router result, builds board, DRC"
+},
+{
+"i": 221,
+"phase": "checking",
+"why": "DRC counts; courtyard, short, clearance items"
+},
+{
+"i": 223,
+"phase": "checking",
+"why": "DRC courtyard and dangling item locations"
+},
+{
+"i": 225,
+"phase": "routing",
+"also": "placement",
+"why": "sed track widths, via arrays; fuse, regulator positions"
+},
+{
+"i": 227,
+"phase": "routing",
+"why": "patches router isolation test, compiles router3, reruns solve"
+},
+{
+"i": 229,
+"phase": "circuit",
+"why": "lists parts per schematic page stage"
+},
+{
+"i": 231,
+"phase": "checking",
+"why": "router log and failure list"
+},
+{
+"i": 233,
+"phase": "checking",
+"why": "adopts router result, builds board, DRC"
+},
+{
+"i": 235,
+"phase": "circuit",
+"why": "writes schematic.py: 11 sheets, symbols, labels; runs ERC"
+},
+{
+"i": 237,
+"phase": "checking",
+"why": "ERC, DRC results; renders schematic PDF pages to view"
+},
+{
+"i": 239,
+"phase": "checking",
+"why": "schematic PDF page picture"
+},
+{
+"i": 240,
+"phase": "checking",
+"why": "schematic PDF page picture"
+},
+{
+"i": 241,
+"phase": "checking",
+"why": "schematic PDF page picture"
+},
+{
+"i": 243,
+"phase": "checking",
+"why": "ERC off-grid items; builds board, DRC"
+},
+{
+"i": 246,
+"phase": "circuit",
+"why": "fixes symbol grid in schematic.py; ERC, parity"
+},
+{
+"i": 248,
+"phase": "checking",
+"why": "parity net conflicts; J7, C95 courtyards"
+},
+{
+"i": 251,
+"phase": "checking",
+"why": "parity conflicts; result tracks near connectors"
+},
+{
+"i": 254,
+"phase": "routing",
+"also": "circuit",
+"why": "LED repin router probe, track kinks; board NC nets, fields"
+},
+{
+"i": 256,
+"phase": "routing",
+"why": "lists tracks, vias near Type-C connectors"
+},
+{
+"i": 258,
+"phase": "routing",
+"why": "reads LED route, D+/D- tracks in result"
+},
+{
+"i": 260,
+"phase": "routing",
+"why": "patch.py reroutes Type-C D+/D- without stubs; LED repin"
+},
+{
+"i": 262,
+"phase": "routing",
+"why": "sed breakout track coordinates; rebuild, DRC"
+},
+{
+"i": 264,
+"phase": "checking",
+"why": "DRC result; regenerates schematic, ERC, parity"
+},
+{
+"i": 266,
+"phase": "checking",
+"why": "parity counts, ERC report, C2CC1 tracks"
+},
+{
+"i": 268,
+"phase": "checking",
+"why": "parity report, C2CC1 inner tracks"
+},
+{
+"i": 270,
+"phase": "routing",
+"why": "shifts D+/D- patch tracks; writes length audit"
+},
+{
+"i": 272,
+"phase": "checking",
+"why": "DRC shorts; reads power and PCD tracks"
+},
+{
+"i": 274,
+"phase": "routing",
+"why": "reads GND, PCD tracks at short location"
+},
+{
+"i": 276,
+"phase": "routing",
+"why": "patch removes GND track, adds via; dp.py"
+},
+{
+"i": 278,
+"phase": "routing",
+"why": "routes single PCD_P net with router3"
+},
+{
+"i": 280,
+"phase": "routing",
+"why": "reads tracks; moves patch ground via"
+},
+{
+"i": 282,
+"phase": "routing",
+"why": "patch adds GND via, track; reroute prep, DRC"
+},
+{
+"i": 284,
+"phase": "routing",
+"why": "routes PCD_P in two legs with router3"
+},
+{
+"i": 286,
+"phase": "routing",
+"why": "patch.py hand-routes PCD_P with via"
+},
+{
+"i": 288,
+"phase": "routing",
+"why": "reads SCL tracks near PCD_P"
+},
+{
+"i": 290,
+"phase": "routing",
+"why": "patch reroutes SCL, moves ground via; DRC"
+},
+{
+"i": 292,
+"phase": "routing",
+"why": "moves SCL via; rebuild, DRC"
+},
+{
+"i": 294,
+"phase": "routing",
+"why": "drops SCL patch, autoroutes SCL, DRC"
+},
+{
+"i": 296,
+"phase": "checking",
+"why": "reads patch tail, check log, DRC, scripts"
+},
+{
+"i": 298,
+"phase": "checking",
+"why": "rereads audit, check scripts; runs plot and audit"
+},
+{
+"i": 299,
+"phase": "circuit",
+"why": "greps part definitions in design.py; reads scripts"
+},
+{
+"i": 300,
+"phase": "checking",
+"why": "board plot picture l0.png"
+},
+{
+"i": 302,
+"phase": "circuit",
+"why": "greps LEDs, fuse, parts in design.py, core.py"
+},
+{
+"i": 304,
+"phase": "circuit",
+"why": "reads design.py part sections, STM32 pins"
+},
+{
+"i": 306,
+"phase": "circuit",
+"why": "reads PD stage section of design.py, stock list"
+},
+{
+"i": 308,
+"phase": "research",
+"why": "lists work files; greps datasheets; patch head"
+},
+{
+"i": 310,
+"phase": "research",
+"why": "downloads jlcparts catalogue index"
+},
+{
+"i": 311,
+"phase": "research",
+"why": "web search: UWT1H101MNL1GS size nichicon"
+},
+{
+"i": 312,
+"phase": "research",
+"why": "web search: 150uF 10V tantalum polymer 3528 B case"
+},
+{
+"i": 313,
+"phase": "research",
+"why": "web search: ABM8-25.000MHZ-10-1-U-T 10pF oscillator availability"
+},
+{
+"i": 314,
+"phase": "research",
+"why": "web search: 0451007.MRL Littelfuse 7A physical dimensions voltage SMD"
+},
+{
+"i": 315,
+"phase": "research",
+"why": "catalogue index; reads design.py section"
+},
+{
+"i": 317,
+"phase": "research",
+"why": "lists catalogue files; datasheet greps"
+},
+{
+"i": 320,
+"phase": "research",
+"why": "catalogue categories; datasheet greps"
+},
+{
+"i": 321,
+"phase": "research",
+"why": "catalogueget.py downloads JLC catalogue part files"
+},
+{
+"i": 323,
+"phase": "research",
+"why": "catalogue files; datasheet, design, board greps"
+},
+{
+"i": 325,
+"phase": "research",
+"why": "findcat.py searches catalogue for parts"
+},
+{
+"i": 327,
+"phase": "research",
+"why": "more catalogue files; stock lookups"
+},
+{
+"i": 329,
+"phase": "research",
+"why": "select.py picks stocked passives from catalogue; stock"
+},
+{
+"i": 332,
+"phase": "research",
+"why": "selected parts, stock, catalogue greps"
+},
+{
+"i": 334,
+"phase": "research",
+"why": "stock results; catalogue greps for resistor, header"
+},
+{
+"i": 336,
+"phase": "research",
+"why": "stock files, catalogue header search, datasheet"
+},
+{
+"i": 338,
+"phase": "research",
+"why": "stock.py price and stock lookups"
+},
+{
+"i": 340,
+"phase": "checking",
+"why": "writes ref.py: reference plane check under SuperSpeed pairs"
+},
+{
+"i": 342,
+"phase": "routing",
+"why": "reads router scripts, CC and power inner tracks"
+},
+{
+"i": 344,
+"phase": "routing",
+"why": "reads V3V3, V1V2, CC tracks; router code"
+},
+{
+"i": 346,
+"phase": "routing",
+"why": "reads inner tracks to remove under pairs"
+},
+{
+"i": 348,
+"phase": "routing",
+"why": "reads result track lines to cut"
+},
+{
+"i": 350,
+"phase": "routing",
+"why": "ri.py removes tracks under pairs, reroutes with keepout"
+},
+{
+"i": 352,
+"phase": "routing",
+"why": "merges rerouted tracks into result; ref check, DRC"
+},
+{
+"i": 354,
+"phase": "checking",
+"why": "DRC report; greps scripts, datasheets, audit"
+},
+{
+"i": 356,
+"phase": "research",
+"why": "web search: JLCPCB JLC04161H-7628 impedance 4 layers 0.2104 1.6"
+},
+{
+"i": 357,
+"phase": "research",
+"why": "web search: Molex 483930003 USB A receptacle LCSC 48393-0003"
+},
+{
+"i": 358,
+"phase": "research",
+"why": "web search: JLCPCB 4 layer min plated hole diameter"
+},
+{
+"i": 359,
+"phase": "research",
+"why": "web search: 900kohm 0402 900k 1% 0402 Vishay 900k"
+},
+{
+"i": 361,
+"phase": "checking",
+"why": "reads filled zones in board, audit; jack image"
+},
+{
+"i": 363,
+"phase": "research",
+"why": "renders jack datasheet page; reads zone settings"
+},
+{
+"i": 365,
+"phase": "research",
+"why": "jack datasheet drawing picture"
+},
+{
+"i": 366,
+"phase": "circuit",
+"why": "reads PC_DET, V5 tracks and design around VBUS detector"
+},
+{
+"i": 368,
+"phase": "checking",
+"also": "research",
+"why": "impedance run at three Dk; catalogue grep 887k"
+},
+{
+"i": 370,
+"phase": "research",
+"why": "impedance log; datasheet reads; catalogue grep"
+},
+{
+"i": 373,
+"phase": "research",
+"why": "stock lookup 887k; datasheet reads"
+},
+{
+"i": 375,
+"phase": "research",
+"why": "datasheet greps; catalogue inductors"
+},
+{
+"i": 377,
+"phase": "research",
+"why": "hub pins, port control datasheet; stock"
+},
+{
+"i": 379,
+"phase": "research",
+"why": "datasheets port power, TCPP gate; stock"
+},
+{
+"i": 381,
+"phase": "circuit",
+"why": "reads schematic.py symbols, mux datasheet, board head"
+},
+{
+"i": 383,
+"phase": "research",
+"why": "web search: site:lcsc.com DM1AA-SF-PEJ(82) SD slot Hirose full size"
+},
+{
+"i": 384,
+"phase": "research",
+"why": "web search: site:lcsc.com USB-A 483930003 molex C USB3.0 48393"
+},
+{
+"i": 385,
+"phase": "research",
+"why": "web search: site:lcsc.com XAL4030-222MEB XAL4030-222MEC coilcraft 2.2uH"
+},
+{
+"i": 386,
+"phase": "research",
+"why": "web search: TCPP02-M18 X-NUCLEO-SRC1M1 schematic gate capacitors ST C6"
+},
+{
+"i": 388,
+"phase": "circuit",
+"why": "catalog.py: VBUS divider, bleed resistor, LCSC ids, fuse"
+},
+{
+"i": 391,
+"phase": "research",
+"why": "stock lookups; downloads ST nucleo brief; DRC tail"
+},
+{
+"i": 393,
+"phase": "research",
+"why": "stock files, nucleo doc; DRC courtyard items"
+},
+{
+"i": 395,
+"phase": "circuit",
+"why": "reads PC_DET tracks, nucleo gate parts, catalog.py"
+},
+{
+"i": 397,
+"phase": "placement",
+"also": "routing",
+"why": "moves divider resistor to bottom, reroutes; fuse pads, ids"
+},
+{
+"i": 399,
+"phase": "checking",
+"why": "writes planes.py: filled-zone ground under pairs"
+},
+{
+"i": 401,
+"phase": "placement",
+"why": "nudges fuse footprint pads; prints part positions"
+},
+{
+"i": 403,
+"phase": "checking",
+"why": "plane gap check variant; reads segpair, datasheet"
+},
+{
+"i": 405,
+"phase": "placement",
+"why": "writes silk.py: silkscreen labels, markings"
+},
+{
+"i": 407,
+"phase": "checking",
+"why": "DRC silk errors; render and PDF help"
+},
+{
+"i": 409,
+"phase": "placement",
+"why": "moves silk texts; ERC, DRC, render front"
+},
+{
+"i": 411,
+"phase": "checking",
+"why": "ERC, DRC result, render file; datasheet greps"
+},
+{
+"i": 413,
+"phase": "checking",
+"why": "DRC result, render log; drill help"
+},
+{
+"i": 414,
+"phase": "checking",
+"why": "board render picture front.png"
+},
+{
+"i": 416,
+"phase": "checking",
+"why": "runs DRC schematic parity; nucleo page, stock"
+},
+{
+"i": 418,
+"phase": "research",
+"why": "ST nucleo brief page picture"
+},
+{
+"i": 420,
+"phase": "checking",
+"why": "parity report; prints power net members, tracks"
+},
+{
+"i": 424,
+"phase": "research",
+"why": "hub supply current datasheet; power net tracks"
+},
+{
+"i": 426,
+"phase": "research",
+"why": "hub power table, TPS55289 sense accuracy; tracks"
+},
+{
+"i": 428,
+"phase": "checking",
+"why": "writes power.py copper IR-drop solver; runs"
+},
+{
+"i": 430,
+"phase": "checking",
+"why": "IR-drop results; datasheet greps"
+},
+{
+"i": 432,
+"phase": "research",
+"why": "datasheets power, Rds(on), current limit; V5 tracks"
+},
+{
+"i": 434,
+"phase": "research",
+"why": "datasheet characteristics; tracks; catalogue shunts"
+},
+{
+"i": 436,
+"phase": "checking",
+"why": "adds sense nodes to power.py, reruns; stock"
+},
+{
+"i": 438,
+"phase": "research",
+"why": "catalogue 0.1% resistors; design zones; datasheet"
+},
+{
+"i": 440,
+"phase": "routing",
+"why": "dcadjust.py: sense taps, V5 zones, vias; stock"
+},
+{
+"i": 442,
+"phase": "checking",
+"why": "DRC, IR-drop rerun, stock files"
+},
+{
+"i": 445,
+"phase": "checking",
+"why": "DRC unconnected C2_SH; tracks; IR-drop"
+},
+{
+"i": 447,
+"phase": "routing",
+"why": "fixes sense tap tracks in dcadjust; DRC"
+},
+{
+"i": 449,
+"phase": "checking",
+"why": "DRC clearance, drop results; datasheets"
+},
+{
+"i": 451,
+"phase": "circuit",
+"why": "catalog: 0.1% divider, 9 mΩ shunts; schematic notes"
+},
+{
+"i": 453,
+"phase": "research",
+"why": "mux, hub datasheet reads; DRC head, schematic.py"
+},
+{
+"i": 455,
+"phase": "routing",
+"why": "nudges sense via; DRC clean"
+},
+{
+"i": 459,
+"phase": "research",
+"why": "datasheet truth table, registers; DRC, stock"
+},
+{
+"i": 461,
+"phase": "research",
+"why": "mux, hub, AN datasheet reads"
+},
+{
+"i": 463,
+"phase": "research",
+"why": "hub strap tables, AN registers"
+},
+{
+"i": 465,
+"phase": "research",
+"why": "web search: site:lcsc.com Kycon KLDHCX-8-0202-B power jacks LCSC Part"
+},
+{
+"i": 466,
+"phase": "research",
+"why": "web search: site:lcsc.com \"TCPP02-M18\" part # ST"
+},
+{
+"i": 467,
+"phase": "research",
+"why": "web search: GL3224-OIY04 SD reader GL3224 RTERM 680 XTAL"
+},
+{
+"i": 468,
+"phase": "research",
+"why": "web search: site:lcsc.com \"HD3SS3212IRKSR\" LCSC Part #"
+},
+{
+"i": 469,
+"phase": "research",
+"why": "web search: site:lcsc.com \"HD3SS3220\" RNHR RNHT LCSC Part #"
+},
+{
+"i": 471,
+"phase": "research",
+"why": "land patterns, registers; export help"
+},
+{
+"i": 474,
+"phase": "research",
+"why": "stock lookups for jack, muxes; datasheets"
+},
+{
+"i": 476,
+"phase": "research",
+"why": "catalogue AP63203; stock; datasheets"
+},
+{
+"i": 478,
+"phase": "research",
+"why": "web search: site:lcsc.com 5.5mm KLDHCX-8-0202-B DC jack 8A plug"
+},
+{
+"i": 479,
+"phase": "research",
+"why": "web search: site:lcsc.com AP63203QWU-7 AP63203Q LCSC part"
+},
+{
+"i": 480,
+"phase": "research",
+"why": "web search: site:lcsc.com TCPP02 M18 STM STMicroelectronics PD controller"
+},
+{
+"i": 482,
+"phase": "circuit",
+"why": "catalog: stocked order codes for jack, muxes"
+},
+{
+"i": 485,
+"phase": "research",
+"why": "stock AP63203Q; datasheets; ERC report"
+},
+{
+"i": 489,
+"phase": "checking",
+"why": "prints drills, via sizes, min track; export help"
+},
+{
+"i": 492,
+"phase": "routing",
+"why": "impedance solver over pair widths at Dk 4.6"
+},
+{
+"i": 494,
+"phase": "checking",
+"why": "reads impedance log, field.py, datasheet"
+},
+{
+"i": 496,
+"phase": "research",
+"why": "impedance log; datasheet address, ESD package"
+},
+{
+"i": 498,
+"phase": "checking",
+"why": "writes dfm.py spacing and hole measurements"
+},
+{
+"i": 501,
+"phase": "research",
+"why": "web page find: https://jlcpcb.com/capabilities/pcb-capabilities Hole to Hole"
+},
+{
+"i": 503,
+"phase": "checking",
+"why": "measures pad gaps under 0.15 mm"
+},
+{
+"i": 505,
+"phase": "checking",
+"why": "lists same-part pad gaps"
+},
+{
+"i": 507,
+"phase": "placement",
+"also": "routing",
+"why": "pads.py widens fine-pitch lands; pair width, stackup Dk"
+},
+{
+"i": 509,
+"phase": "checking",
+"why": "DRC clearance counts after pad change"
+},
+{
+"i": 511,
+"phase": "placement",
+"why": "oval pads, separate paste apertures in board.py"
+},
+{
+"i": 513,
+"phase": "checking",
+"why": "DRC track-to-pad clearances, clearance list"
+},
+{
+"i": 515,
+"phase": "routing",
+"why": "reads track segments near widened pads"
+},
+{
+"i": 517,
+"phase": "routing",
+"why": "narrows track ends near pads in patch.py"
+},
+{
+"i": 519,
+"phase": "checking",
+"why": "DRC clean, DFM results"
+},
+{
+"i": 521,
+"phase": "checking",
+"why": "hole-to-hole and hole-to-via distances"
+},
+{
+"i": 523,
+"phase": "routing",
+"why": "reads GND vias near J5 holes"
+},
+{
+"i": 526,
+"phase": "routing",
+"why": "moves GND vias; writes finalcheck script, runs"
+},
+{
+"i": 528,
+"phase": "checking",
+"why": "ERC, DRC, parity results; project settings"
+},
+{
+"i": 530,
+"phase": "checking",
+"why": "DRC short, LED_C2 tracks, clearance check"
+},
+{
+"i": 532,
+"phase": "routing",
+"why": "moves GND vias again; adds pad spacing rule"
+},
+{
+"i": 534,
+"phase": "checking",
+"why": "final check log, DRC, netlist file"
+},
+{
+"i": 536,
+"phase": "checking",
+"why": "check log, DRC head"
+},
+{
+"i": 538,
+"phase": "outputs",
+"why": "export script: Gerbers, drill, positions, PDFs, render"
+},
+{
+"i": 540,
+"phase": "outputs",
+"why": "Gerber list, positions CSV, drill report"
+},
+{
+"i": 542,
+"phase": "outputs",
+"why": "edge Gerber, drill, mask, positions checks"
+},
+{
+"i": 544,
+"phase": "outputs",
+"also": "checking",
+"why": "auditfinal.py: BOM, stock exceptions, lane CSVs; netlist asserts"
+},
+{
+"i": 546,
+"phase": "outputs",
+"why": "stock exceptions, paths CSV, PDF pages, job file"
+},
+{
+"i": 548,
+"phase": "outputs",
+"why": "delivered schematic PDF page picture"
+},
+{
+"i": 549,
+"phase": "outputs",
+"why": "assembly drawing PDF picture"
+},
+{
+"i": 551,
+"phase": "outputs",
+"why": "BOM rows, Gerber job file, board stackup section"
+},
+{
+"i": 553,
+"phase": "outputs",
+"why": "via fill settings in board, BOM library column"
+},
+{
+"i": 555,
+"phase": "research",
+"why": "KiCad SD footprint, 3D models, datasheets, stock"
+},
+{
+"i": 557,
+"phase": "outputs",
+"also": "routing",
+"why": "BOM text fixes; via capping, filling; DRC, re-export"
+},
+{
+"i": 561,
+"phase": "outputs",
+"why": "DRC log, drill file, BOM rows; installs reportlab"
+},
+{
+"i": 563,
+"phase": "outputs",
+"why": "drill file checks, export log, fonts"
+},
+{
+"i": 565,
+"phase": "outputs",
+"why": "Gerber job file, pin map; datasheet registers"
+},
+{
+"i": 567,
+"phase": "outputs",
+"why": "verify.py checks Gerbers, drill against CAD; zips"
+},
+{
+"i": 569,
+"phase": "research",
+"why": "AN, TPS55289, HD3SS3220 datasheet reads; BOM greps"
+},
+{
+"i": 571,
+"phase": "research",
+"why": "datasheet reads for report notes"
+},
+{
+"i": 573,
+"phase": "outputs",
+"why": "BOM rows, SuperSpeed CSV, project file list"
+},
+{
+"i": 575,
+"phase": "outputs",
+"why": "report.py one-page PDF report"
+},
+{
+"i": 577,
+"phase": "outputs",
+"why": "report PDF page picture"
+},
+{
+"i": 581,
+"phase": "research",
+"why": "web search: \"KLDHCX-8-0202-B\" plug OD \"5.5mm\" barrel 8A Kycon"
+},
+{
+"i": 583,
+"phase": "outputs",
+"why": "pin map, verification file; AN text"
+},
+{
+"i": 585,
+"phase": "outputs",
+"why": "writes Engineering.md notes"
+},
+{
+"i": 587,
+"phase": "outputs",
+"why": "Gerber zip, verification text, pin map"
+},
+{
+"i": 589,
+"phase": "outputs",
+"why": "checks links in Engineering.md"
+},
+{
+"i": 591,
+"phase": "outputs",
+"why": "impedance log, checks and assembly file lists"
+},
+{
+"i": 593,
+"phase": "outputs",
+"why": "writes Fabrication.md, impedance method, copper-loss files"
+},
+{
+"i": 597,
+"phase": "outputs",
+"why": "appends Engineering.md, packages zip, rechecks clean copy"
+},
+{
+"i": 599,
+"phase": "outputs",
+"why": "zip sizes, clean-copy ERC and DRC results"
+},
+{
+"i": 602,
+"phase": "outputs",
+"why": "SHA256, links, zip contents verified"
+},
+{
+"i": 604,
+"phase": "outputs",
+"why": "moves work folder; checks files against archive"
+}
+]

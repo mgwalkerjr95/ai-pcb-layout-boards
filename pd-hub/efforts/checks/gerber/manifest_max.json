@@ -1,0 +1,30 @@
+{
+ "name": "KiCad, USB-C PD hub, effort max",
+ "root": "../../boards/astra-6.3_kicad_max/build/Gerbers",
+ "copper": {
+  "L1": "Quay-F_Cu.gbr",
+  "L2": "Quay-In1_Cu.gbr",
+  "L3": "Quay-In2_Cu.gbr",
+  "L4": "Quay-B_Cu.gbr"
+ },
+ "plated_drills": [
+  "Quay-PTH.drl"
+ ],
+ "nonplated_drills": [
+  "Quay-NPTH.drl"
+ ],
+ "profile": "Quay-Edge_Cuts.gbr",
+ "mask": {
+  "top": "Quay-F_Mask.gbr",
+  "bottom": "Quay-B_Mask.gbr"
+ },
+ "paste": {
+  "top": "Quay-F_Paste.gbr",
+  "bottom": "Quay-B_Paste.gbr"
+ },
+ "netlist": "netlists/max.json",
+ "special_handling": [
+  "Gerbers unzipped from the delivered Quay-A-Gerbers.zip (compared with the folder's own copy in build/Gerbers/).",
+  "KiCad Y negated to match its Gerber export."
+ ]
+}

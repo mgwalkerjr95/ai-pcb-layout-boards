@@ -1,0 +1,30 @@
+{
+ "name": "KiCad, USB-C PD hub, effort medium",
+ "root": "../../boards/astra-6.3_kicad_medium/fab",
+ "copper": {
+  "L1": "Delta-F_Cu.gtl",
+  "L2": "Delta-In1_Cu.g1",
+  "L3": "Delta-In2_Cu.g2",
+  "L4": "Delta-B_Cu.gbl"
+ },
+ "plated_drills": [
+  "Delta-PTH.drl"
+ ],
+ "nonplated_drills": [
+  "Delta-NPTH.drl"
+ ],
+ "profile": "Delta-Edge_Cuts.gm1",
+ "mask": {
+  "top": "Delta-F_Mask.gts",
+  "bottom": "Delta-B_Mask.gbs"
+ },
+ "paste": {
+  "top": "Delta-F_Paste.gtp"
+ },
+ "netlist": "netlists/medium.json",
+ "special_handling": [
+  "Gerbers unzipped from the delivered Delta-D01-fab-review.zip (identical to the folder's own copy).",
+  "KiCad Y negated to match its Gerber export.",
+  "The delivery holds no bottom paste file."
+ ]
+}

@@ -21,9 +21,11 @@ third board made in tscircuit, not KiCad, and two tests that start from a prompt
 - **`pd-hub/`**: a USB-C hub with USB Power Delivery, designed from one prompt in an empty folder by Astra 6.3, once
   in tscircuit and once in KiCad. About 300 parts, 100 x 80 mm, 4 layers, two 45 W USB-C outputs, 5 Gb/s on every
   port. 2 boards, each with its own schematic.
+- **`pd-hub/efforts/`**: the same hub prompt in KiCad at five effort settings of Astra 6.3 (low, medium, high, extra
+  high, max), one run each. 4 more boards; the high run is the KiCad board of `pd-hub/`.
 
 Every layout in the first five passes its board's judge with 0 DRC violations and 0 unconnected items. Passing the
-judge does not prove a board works. The three boards of `nvme/prompt-start/` and the two of `pd-hub/` have no starting
+judge does not prove a board works. The three boards of `nvme/prompt-start/`, the two of `pd-hub/` and the four of `pd-hub/efforts/` have no starting
 kit to be judged against; they were checked from their Gerber files (see below).
 
 ## What is in each folder
@@ -208,6 +210,26 @@ track 0.11 mm wide and 13 mm long; calculated from the copper, the chips get 0.9
 ports busy, against a minimum of 1.08 V. On the KiCad board the same calculation gives 1.20 V. Neither board has
 been built. `pd-hub/RESULTS.md` has the prompt, the pictures, the checks and an AI review of each circuit.
 
+### USB-C PD hub in KiCad at five effort settings
+
+The KiCad prompt of `pd-hub/` again, once at each reasoning-effort setting of Astra 6.3 in the Codex CLI. Same prompt,
+empty folder and tools every time; one run per setting. The high row is the KiCad board above.
+
+| Effort | Board | Time | Cost (estimate) | Parts | Vias | Opens / shorts | JLCPCB limits not met | Worst fault in the AI review |
+|---|---|---|---|---|---|---|---|---|
+| low | [astra-6.3_kicad_low](pd-hub/efforts/boards/astra-6.3_kicad_low) | 26.0 min | $9.90 | 281 | 841 | 0 / 0 | 0 | fatal: both USB-A ports get no power |
+| medium | [astra-6.3_kicad_medium](pd-hub/efforts/boards/astra-6.3_kicad_medium) | 24.9 min | $9.00 | 246 | 657 | 0 / 0 | 3 | 2 serious |
+| high | [astra-6.3_kicad](pd-hub/boards/astra-6.3_kicad) | 35.4 min | $13.19 | 305 | 841 | 0 / 0 | 2 | 1 serious |
+| extra high | [astra-6.3_kicad_xhigh](pd-hub/efforts/boards/astra-6.3_kicad_xhigh) | 47.2 min | $18.65 | 302 | 687 | 0 / 0 | 1 | 1 serious |
+| max | [astra-6.3_kicad_max](pd-hub/efforts/boards/astra-6.3_kicad_max) | 53.9 min | $23.69 | 318 | 868 | 0 / 0 | 0 | none serious |
+
+Every run wrote its own router in C++. The worst length difference inside a 5 Gb/s pair was 1.90 mm at low, 6.02 mm
+at medium, 0.56 mm at high, 0.22 mm at extra high and 0.02 mm at max. Calculated from the copper, the low board's
+1.2 V supply reaches the hub chips at 1.06 V at the lowest pin, against a minimum of 1.08 V; the other four stay at
+1.17 V or more. None of the five has been built, and with one run per setting a difference between neighbouring
+settings can be chance. `pd-hub/efforts/RESULTS.md` has the checks, the reviews, the placement figures and the time
+each run spent in each design phase.
+
 ## How the boards were judged
 
 The scripts are in each board's `start/judge/` and need Python 3 and KiCad 10.0 (`kicad-cli`).
@@ -247,5 +269,5 @@ python3 ../../start/judge/score.py --kicad iox32.kicad_pcb
 ## What is not here
 
 Only the boards, the starting kit, the judge and the agents' reports are in this repository. The agents' own
-scripts, the session logs and the time-lapse recordings are not. `nvme/prompt-start/` and `pd-hub/` are the
-exceptions for scripts: there the agents' scripts are how the boards were written, so they are included.
+scripts, the session logs and the time-lapse recordings are not. `nvme/prompt-start/`, `pd-hub/` and `pd-hub/efforts/` are
+the exceptions for scripts: there the agents' scripts are how the boards were written, so they are included.

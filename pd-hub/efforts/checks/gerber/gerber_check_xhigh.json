@@ -1,0 +1,1167 @@
+{
+ "board": "KiCad, USB-C PD hub, effort extra high",
+ "checked_on": "2026-12-16",
+ "checker": "judge_gerber/judge.py",
+ "limits_source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+ "measurement_tolerance_mm": 0.001,
+ "inputs": {
+  "root": "../../boards/astra-6.3_kicad_xhigh/Fabrication",
+  "files": {
+   "L1": {
+    "file": "Atlas-F_Cu.gtl",
+    "sha256_16": "7e66d58837f91cd1",
+    "objects": {
+     "draw_dark": 2245,
+     "flash_dark": 1643
+    },
+    "notes": [
+     "format FSLAX46Y46: leading zero omission, 4.6"
+    ],
+    "unit": "MM"
+   },
+   "L2": {
+    "file": "Atlas-GND and VBUS.g1",
+    "sha256_16": "f789fa0c1d6ec7ac",
+    "objects": {
+     "draw_dark": 16,
+     "flash_dark": 770,
+     "region_dark": 1
+    },
+    "notes": [
+     "format FSLAX46Y46: leading zero omission, 4.6"
+    ],
+    "unit": "MM"
+   },
+   "L3": {
+    "file": "Atlas-Power and return.g2",
+    "sha256_16": "7c86ca9ec6545c17",
+    "objects": {
+     "draw_dark": 577,
+     "flash_dark": 770,
+     "region_dark": 16
+    },
+    "notes": [
+     "format FSLAX46Y46: leading zero omission, 4.6"
+    ],
+    "unit": "MM"
+   },
+   "L4": {
+    "file": "Atlas-B_Cu.gbl",
+    "sha256_16": "289dcfe33e43fc3c",
+    "objects": {
+     "draw_dark": 1032,
+     "flash_dark": 914
+    },
+    "notes": [
+     "format FSLAX46Y46: leading zero omission, 4.6"
+    ],
+    "unit": "MM"
+   },
+   "Atlas-PTH.drl": {
+    "sha256_16": "ddf37f2908e0ee7b",
+    "notes": [
+     "units: METRIC"
+    ]
+   },
+   "Atlas-NPTH.drl": {
+    "sha256_16": "5648e2f5d8e04cf0",
+    "notes": [
+     "units: METRIC"
+    ]
+   },
+   "profile": {
+    "file": "Atlas-Edge_Cuts.gm1",
+    "sha256_16": "a7db55f8be8df4fb"
+   }
+  },
+  "netlist": "netlists/xhigh.json",
+  "netlist_coordinate_note": "KiCad board x kept, y negated, to match KiCad's Gerber export",
+  "special_handling": [
+   "Gerbers unzipped from the delivered Atlas-Gerbers.zip (identical to the folder's own copy in Fabrication/).",
+   "KiCad Y negated to match its Gerber export.",
+   "The run renamed the inner layers: In1 = 'GND and VBUS', In2 = 'Power and return'."
+  ]
+ },
+ "connectivity": {
+  "intended_nets": 259,
+  "intended_nets_with_two_or_more_pads": 219,
+  "pads_checked": 1100,
+  "opens": [],
+  "open_count": 0,
+  "shorts": [],
+  "short_count": 0,
+  "copper_pieces_with_no_pad": 0,
+  "through_hole_pads_with_no_plated_hole_in_drill_file": [],
+  "nonplated_holes_expected_but_missing": [],
+  "net_ties_declared_by_design": [],
+  "after_removing_copper_narrower_than_min_width": {
+   "limit": 0.09,
+   "nets_that_open": [],
+   "ok": true,
+   "detail": [],
+   "note": "nets listed here are joined only through copper narrower than the minimum track width"
+  }
+ },
+ "facts": {
+  "outline": {
+   "width_mm": 100.0,
+   "height_mm": 80.0,
+   "area_mm2": 8000.0,
+   "measured_on": "centre line of the profile stroke",
+   "profile_pen_mm": [
+    0.05
+   ],
+   "file_origin_of_lower_left_corner": [
+    50.0,
+    -125.0
+   ]
+  },
+  "copper_area": {
+   "L1": {
+    "mm2": 1392.18,
+    "percent_of_board": 17.4,
+    "islands": 764
+   },
+   "L2": {
+    "mm2": 7673.96,
+    "percent_of_board": 95.9,
+    "islands": 512
+   },
+   "L3": {
+    "mm2": 7298.61,
+    "percent_of_board": 91.2,
+    "islands": 388
+   },
+   "L4": {
+    "mm2": 666.05,
+    "percent_of_board": 8.3,
+    "islands": 582
+   }
+  },
+  "plated_holes_by_size": {
+   "0.2": 687,
+   "0.35": 36,
+   "0.5 slot": 12,
+   "0.6 slot": 8,
+   "0.7": 18,
+   "1": 5,
+   "1 slot": 4
+  },
+  "nonplated_holes_by_size": {
+   "0.65": 3,
+   "0.77": 3,
+   "1.3": 2,
+   "1.6": 1,
+   "3.2": 4
+  },
+  "plated_holes": 770,
+  "vias": 687,
+  "component_plated_holes": 83,
+  "vias_in_design_file": 687,
+  "via_in_pad": {
+   "hole_centre_inside_smd_pad": 178,
+   "hole_overlapping_pad_edge": 18,
+   "by_pad": {
+    "U6.57": 9,
+    "U5.57": 9,
+    "C7.1": 6,
+    "J7.SH": 4,
+    "U13.9": 4,
+    "Q1.3": 4,
+    "U16.9": 4,
+    "U13.7": 3,
+    "U13.11": 3,
+    "C1.1": 3,
+    "U16.7": 3,
+    "U16.11": 3,
+    "U9.5": 2,
+    "C3.1": 2,
+    "U10.5": 2,
+    "U7.33": 2,
+    "U11.21": 2,
+    "C92.1": 2,
+    "C91.1": 2,
+    "C86.1": 2,
+    "C93.1": 2,
+    "R33.2": 2,
+    "R35.1": 2,
+    "U14.21": 2,
+    "C111.1": 2,
+    "C110.1": 2,
+    "C105.1": 2,
+    "C112.1": 2,
+    "R43.2": 2,
+    "R45.1": 2,
+    "C8.1": 2,
+    "C11.1": 2,
+    "C74.2": 1,
+    "C73.2": 1,
+    "C6.2": 1,
+    "U9.2": 1,
+    "C8.2": 1,
+    "J7.CP": 1,
+    "U1.13": 1,
+    "R3.2": 1
+   },
+   "vias_whose_hole_is_under_a_paste_opening": 191,
+   "needs_filled_and_capped_vias": true,
+   "examples": [
+    {
+     "pad": "C74.2",
+     "net": "GND",
+     "hole_d": 0.2,
+     "file_xy": [
+      52.4,
+      -99.8
+     ],
+     "from_lower_left": [
+      2.4,
+      25.2
+     ],
+     "layer": "L1"
+    },
+    {
+     "pad": "J7.SH",
+     "net": "GND",
+     "hole_d": 0.2,
+     "file_xy": [
+      53.6,
+      -65.2
+     ],
+     "from_lower_left": [
+      3.6,
+      59.8
+     ],
+     "layer": "L1"
+    },
+    {
+     "pad": "J7.SH",
+     "net": "GND",
+     "hole_d": 0.2,
+     "file_xy": [
+      53.6,
+      -94.2
+     ],
+     "from_lower_left": [
+      3.6,
+      30.8
+     ],
+     "layer": "L1"
+    },
+    {
+     "pad": "C73.2",
+     "net": "GND",
+     "hole_d": 0.2,
+     "file_xy": [
+      53.9,
+      -104.0
+     ],
+     "from_lower_left": [
+      3.9,
+      21.0
+     ],
+     "layer": "L1"
+    },
+    {
+     "pad": "U9.5",
+     "net": "V5",
+     "hole_d": 0.2,
+     "file_xy": [
+      55.865,
+      -105.95
+     ],
+     "from_lower_left": [
+      5.865,
+      19.05
+     ],
+     "layer": "L1"
+    },
+    {
+     "pad": "C6.2",
+     "net": "GND",
+     "hole_d": 0.2,
+     "file_xy": [
+      56.6,
+      -61.4
+     ],
+     "from_lower_left": [
+      6.6,
+      63.6
+     ],
+     "layer": "L1"
+    },
+    {
+     "pad": "U9.2",
+     "net": "GND",
+     "hole_d": 0.2,
+     "file_xy": [
+      58.2,
+      -105.0
+     ],
+     "from_lower_left": [
+      8.2,
+      20.0
+     ],
+     "layer": "L1"
+    },
+    {
+     "pad": "C7.1",
+     "net": "V5",
+     "hole_d": 0.2,
+     "file_xy": [
+      58.635,
+      -58.65
+     ],
+     "from_lower_left": [
+      8.635,
+      66.35
+     ],
+     "layer": "L1"
+    }
+   ]
+  },
+  "via_holes_with_mask_opening": {
+   "top": 187,
+   "bottom": 15,
+   "note": "0 means every via is tented on that side; vias in pads are open by nature"
+  },
+  "parts": {
+   "top": 230,
+   "bottom": 72,
+   "total": 302,
+   "not_fitted_or_mechanical": []
+  },
+  "pads_in_netlist": {
+   "smd": 1017,
+   "npth": 13,
+   "pth": 83
+  },
+  "smd_pads_without_identified_land": 0,
+  "smd_land_identified_from": {
+   "flash centred on pad": 1017
+  }
+ },
+ "geometry": {
+  "copper_spacing_different_nets": {
+   "L1": {
+    "limit": 0.09,
+    "value": 0.1,
+    "ok": true,
+    "between": [
+     "H1XO",
+     "GND"
+    ],
+    "objects": [
+     "draw C,0.15 (file line 6576)",
+     "flash R,0.25x0.75 (file line 505)"
+    ],
+    "file_xy": [
+     98.825,
+     -70.975
+    ],
+    "from_lower_left": [
+     48.825,
+     54.025
+    ],
+    "layer": "L1",
+    "violations": 0,
+    "violation_list": []
+   },
+   "L2": {
+    "limit": 0.09,
+    "value": 0.1,
+    "ok": true,
+    "between": [
+     "PCD_N",
+     "PCD_P"
+    ],
+    "objects": [
+     "flash C,0.4 (file line 674)",
+     "flash C,0.4 (file line 672)"
+    ],
+    "file_xy": [
+     100.0,
+     -54.52
+    ],
+    "from_lower_left": [
+     50.0,
+     70.48
+    ],
+    "layer": "L2",
+    "violations": 0,
+    "violation_list": []
+   },
+   "L3": {
+    "limit": 0.09,
+    "value": 0.1,
+    "ok": true,
+    "between": [
+     "PCD_N",
+     "PCD_P"
+    ],
+    "objects": [
+     "flash C,0.4 (file line 740)",
+     "flash C,0.4 (file line 738)"
+    ],
+    "file_xy": [
+     100.0,
+     -54.52
+    ],
+    "from_lower_left": [
+     50.0,
+     70.48
+    ],
+    "layer": "L3",
+    "violations": 0,
+    "violation_list": []
+   },
+   "L4": {
+    "limit": 0.09,
+    "value": 0.1,
+    "ok": true,
+    "between": [
+     "PCD_N",
+     "PCD_P"
+    ],
+    "objects": [
+     "flash C,0.4 (file line 1359)",
+     "flash C,0.4 (file line 1357)"
+    ],
+    "file_xy": [
+     100.0,
+     -54.52
+    ],
+    "from_lower_left": [
+     50.0,
+     70.48
+    ],
+    "layer": "L4",
+    "violations": 0,
+    "violation_list": []
+   }
+  },
+  "smd_pad_to_pad": {
+   "value": 0.15,
+   "limit": 0.15,
+   "ok": true,
+   "violations": 0,
+   "between": [
+    "U5.1",
+    "U5.2"
+   ],
+   "file_xy": [
+    96.975,
+    -71.6
+   ],
+   "from_lower_left": [
+    46.975,
+    53.4
+   ],
+   "layer": "L1",
+   "violation_list": []
+  },
+  "smd_pad_to_other_copper": {
+   "value": 0.1,
+   "limit": 0.1,
+   "ok": true,
+   "violations": 0,
+   "between": [
+    "U5.27",
+    "V1V2"
+   ],
+   "file_xy": [
+    102.375,
+    -77.5
+   ],
+   "from_lower_left": [
+    52.375,
+    47.5
+   ],
+   "layer": "L1"
+  },
+  "track_width": {
+   "L1": {
+    "limit": 0.09,
+    "stroke_widths_used": {
+     "0.1": 54,
+     "0.11": 4,
+     "0.12": 1,
+     "0.125": 15,
+     "0.13": 49,
+     "0.14": 4,
+     "0.15": 763,
+     "0.16": 58,
+     "0.17": 4,
+     "0.19": 90,
+     "0.2": 109,
+     "0.21": 1,
+     "0.22": 56,
+     "0.23": 49,
+     "0.24": 104,
+     "0.246": 191,
+     "0.25": 72,
+     "0.29": 4,
+     "0.31": 8,
+     "0.32": 348,
+     "0.36": 35,
+     "0.4": 34,
+     "0.5": 29,
+     "0.55": 12,
+     "0.58": 5,
+     "0.65": 22,
+     "0.7": 8,
+     "0.78": 1,
+     "0.8": 68,
+     "0.88": 8,
+     "0.95": 2,
+     "1.03": 1,
+     "1.1": 1,
+     "1.15": 2,
+     "1.2": 1,
+     "1.28": 1,
+     "1.3": 8,
+     "1.32": 8,
+     "1.38": 2,
+     "1.42": 2,
+     "1.58": 4,
+     "1.6": 1,
+     "1.65": 1,
+     "1.75": 1,
+     "2": 1,
+     "2.1": 3
+    },
+    "value": 0.1,
+    "ok": true,
+    "count_at_this_width": 46,
+    "object": "draw C,0.1 (file line 5136)",
+    "file_xy": [
+     120.0,
+     -114.9
+    ],
+    "from_lower_left": [
+     70.0,
+     10.1
+    ],
+    "layer": "L1",
+    "tracks_below_limit": 0,
+    "copper_narrower_than_limit": {
+     "count": 0,
+     "note": "pieces of copper that vanish when everything narrower than the limit is removed (larger than limit x limit in area, so sharp corners are not counted)",
+     "largest": []
+    }
+   },
+   "L2": {
+    "limit": 0.09,
+    "stroke_widths_used": {
+     "0.15": 4,
+     "0.64": 2,
+     "0.67": 6,
+     "0.97": 4
+    },
+    "value": 0.15,
+    "ok": true,
+    "count_at_this_width": 4,
+    "object": "draw C,0.15 (file line 1185)",
+    "file_xy": [
+     135.8,
+     -113.1
+    ],
+    "from_lower_left": [
+     85.8,
+     11.9
+    ],
+    "layer": "L2",
+    "tracks_below_limit": 0,
+    "copper_narrower_than_limit": {
+     "count": 0,
+     "note": "pieces of copper that vanish when everything narrower than the limit is removed (larger than limit x limit in area, so sharp corners are not counted)",
+     "largest": []
+    }
+   },
+   "L3": {
+    "limit": 0.09,
+    "stroke_widths_used": {
+     "0.1": 26,
+     "0.112": 10,
+     "0.13": 4,
+     "0.15": 228,
+     "0.16": 14,
+     "0.2": 32,
+     "0.22": 8,
+     "0.24": 55,
+     "0.25": 20,
+     "0.32": 61,
+     "0.36": 5,
+     "0.4": 20,
+     "0.5": 13,
+     "0.55": 10,
+     "0.65": 11,
+     "0.72": 1,
+     "0.8": 26,
+     "1.1": 8,
+     "1.24": 3,
+     "1.25": 3,
+     "1.4": 1,
+     "1.42": 3,
+     "1.8": 6,
+     "2": 2,
+     "2.55": 3,
+     "3": 4
+    },
+    "value": 0.1,
+    "ok": true,
+    "count_at_this_width": 26,
+    "object": "draw C,0.1 (file line 1567)",
+    "file_xy": [
+     101.8,
+     -118.4
+    ],
+    "from_lower_left": [
+     51.8,
+     6.6
+    ],
+    "layer": "L3",
+    "tracks_below_limit": 0,
+    "copper_narrower_than_limit": {
+     "count": 0,
+     "note": "pieces of copper that vanish when everything narrower than the limit is removed (larger than limit x limit in area, so sharp corners are not counted)",
+     "largest": []
+    }
+   },
+   "L4": {
+    "limit": 0.09,
+    "stroke_widths_used": {
+     "0.1": 12,
+     "0.125": 22,
+     "0.13": 14,
+     "0.15": 437,
+     "0.16": 13,
+     "0.19": 12,
+     "0.2": 37,
+     "0.22": 39,
+     "0.24": 47,
+     "0.246": 70,
+     "0.25": 38,
+     "0.32": 161,
+     "0.36": 28,
+     "0.4": 16,
+     "0.5": 6,
+     "0.55": 50,
+     "0.65": 2,
+     "0.8": 13,
+     "1.25": 12,
+     "1.7": 3
+    },
+    "value": 0.1,
+    "ok": true,
+    "count_at_this_width": 10,
+    "object": "draw C,0.1 (file line 2121)",
+    "file_xy": [
+     104.4,
+     -76.4
+    ],
+    "from_lower_left": [
+     54.4,
+     48.6
+    ],
+    "layer": "L4",
+    "tracks_below_limit": 0,
+    "copper_narrower_than_limit": {
+     "count": 0,
+     "note": "pieces of copper that vanish when everything narrower than the limit is removed (larger than limit x limit in area, so sharp corners are not counted)",
+     "largest": []
+    }
+   }
+  },
+  "annular_ring_via": {
+   "L1": {
+    "value": 0.0999,
+    "limit": 0.05,
+    "recommended": 0.075,
+    "ok": true,
+    "below_recommended": false,
+    "hole_d": 0.2,
+    "file_xy": [
+     134.6,
+     -116.0
+    ],
+    "from_lower_left": [
+     84.6,
+     9.0
+    ],
+    "layer": "L1"
+   },
+   "L2": {
+    "value": 0.0999,
+    "limit": 0.05,
+    "recommended": 0.075,
+    "ok": true,
+    "below_recommended": false,
+    "hole_d": 0.2,
+    "file_xy": [
+     128.0,
+     -112.74
+    ],
+    "from_lower_left": [
+     78.0,
+     12.26
+    ],
+    "layer": "L2"
+   },
+   "L3": {
+    "value": 0.0999,
+    "limit": 0.05,
+    "recommended": 0.075,
+    "ok": true,
+    "below_recommended": false,
+    "hole_d": 0.2,
+    "file_xy": [
+     140.5,
+     -77.6
+    ],
+    "from_lower_left": [
+     90.5,
+     47.4
+    ],
+    "layer": "L3"
+   },
+   "L4": {
+    "value": 0.0999,
+    "limit": 0.05,
+    "recommended": 0.075,
+    "ok": true,
+    "below_recommended": false,
+    "hole_d": 0.2,
+    "file_xy": [
+     128.0,
+     -107.1
+    ],
+    "from_lower_left": [
+     78.0,
+     17.9
+    ],
+    "layer": "L4"
+   }
+  },
+  "annular_ring_via_holes_below_limit": {
+   "count": 0,
+   "by_size_and_ring": {}
+  },
+  "annular_ring_component": {
+   "L1": {
+    "value": 0.1498,
+    "limit": 0.15,
+    "recommended": 0.2,
+    "ok": true,
+    "below_recommended": true,
+    "hole_d": 0.5,
+    "file_xy": [
+     95.87,
+     -52.86
+    ],
+    "from_lower_left": [
+     45.87,
+     72.14
+    ],
+    "layer": "L1"
+   },
+   "L2": {
+    "value": 0.1498,
+    "limit": 0.15,
+    "recommended": 0.2,
+    "ok": true,
+    "below_recommended": true,
+    "hole_d": 0.35,
+    "file_xy": [
+     128.4,
+     -116.84
+    ],
+    "from_lower_left": [
+     78.4,
+     8.16
+    ],
+    "layer": "L2"
+   },
+   "L3": {
+    "value": 0.1498,
+    "limit": 0.15,
+    "recommended": 0.2,
+    "ok": true,
+    "below_recommended": true,
+    "hole_d": 0.35,
+    "file_xy": [
+     128.4,
+     -116.84
+    ],
+    "from_lower_left": [
+     78.4,
+     8.16
+    ],
+    "layer": "L3"
+   },
+   "L4": {
+    "value": 0.1498,
+    "limit": 0.15,
+    "recommended": 0.2,
+    "ok": true,
+    "below_recommended": true,
+    "hole_d": 0.5,
+    "file_xy": [
+     95.87,
+     -52.86
+    ],
+    "from_lower_left": [
+     45.87,
+     72.14
+    ],
+    "layer": "L4"
+   }
+  },
+  "annular_ring_component_holes_below_limit": {
+   "count": 0,
+   "by_size_and_ring": {}
+  },
+  "hole_wall_to_other_copper": {
+   "component_inner": {
+    "value": 0.3,
+    "limit": 0.3,
+    "ok": true,
+    "hole_d": 0.35,
+    "holes_below_limit": 0,
+    "other_copper": "PCCC2",
+    "file_xy": [
+     98.4,
+     -52.46
+    ],
+    "from_lower_left": [
+     48.4,
+     72.54
+    ],
+    "layer": "L2"
+   },
+   "component_outer": {
+    "value": 0.2614,
+    "limit": 0.28,
+    "ok": false,
+    "hole_d": 0.35,
+    "holes_below_limit": 2,
+    "other_copper": "GND",
+    "file_xy": [
+     129.2,
+     -116.84
+    ],
+    "from_lower_left": [
+     79.2,
+     8.16
+    ],
+    "layer": "L4"
+   },
+   "npth_inner": {
+    "value": 0.2005,
+    "limit": 0.2,
+    "ok": true,
+    "hole_d": 3.2,
+    "holes_below_limit": 0,
+    "other_copper": "GND",
+    "file_xy": [
+     146.0,
+     -49.0
+    ],
+    "from_lower_left": [
+     96.0,
+     76.0
+    ],
+    "layer": "L2"
+   },
+   "npth_outer": {
+    "value": 0.225,
+    "limit": 0.2,
+    "ok": true,
+    "hole_d": 0.65,
+    "holes_below_limit": 0,
+    "other_copper": "GND",
+    "file_xy": [
+     100.4,
+     -116.19
+    ],
+    "from_lower_left": [
+     50.4,
+     8.81
+    ],
+    "layer": "L4"
+   },
+   "via_inner": {
+    "value": 0.2,
+    "limit": 0.2,
+    "ok": true,
+    "hole_d": 0.2,
+    "holes_below_limit": 0,
+    "other_copper": "PCD_P",
+    "file_xy": [
+     99.75,
+     -54.52
+    ],
+    "from_lower_left": [
+     49.75,
+     70.48
+    ],
+    "layer": "L2"
+   },
+   "via_outer": {
+    "value": 0.2,
+    "limit": 0.2,
+    "ok": true,
+    "hole_d": 0.2,
+    "holes_below_limit": 0,
+    "other_copper": "PCD_P",
+    "file_xy": [
+     99.75,
+     -54.52
+    ],
+    "from_lower_left": [
+     49.75,
+     70.48
+    ],
+    "layer": "L1"
+   }
+  },
+  "plated_holes_without_land_on_outer_layer": [],
+  "via_sizes_measured_hole/pad": {
+   "0.2/0.40": 581,
+   "0.2/0.45": 48,
+   "0.2/0.46": 4,
+   "0.2/0.55": 54
+  },
+  "via_pad_diameter": {
+   "value": 0.3998,
+   "limit": 0.25,
+   "ok": true,
+   "hole_d": 0.2,
+   "file_xy": [
+    140.5,
+    -77.6
+   ],
+   "from_lower_left": [
+    90.5,
+    47.4
+   ]
+  },
+  "vias_in_extra_cost_size_class": {
+   "count": 585,
+   "rule": "hole under 0.2 mm with any pad, or hole 0.2-0.25 mm with via pad diameter under 0.45 mm",
+   "sizes": {
+    "0.2/0.40": 581,
+    "0.2/0.45": 4
+   }
+  },
+  "smallest_via_drill": {
+   "value": 0.2,
+   "limit": 0.15,
+   "ok": true,
+   "largest": 0.2,
+   "max_limit": 6.3,
+   "file_xy": [
+    52.4,
+    -99.8
+   ],
+   "from_lower_left": [
+    2.4,
+    25.2
+   ]
+  },
+  "smallest_component_plated_drill": {
+   "value": 0.35,
+   "limit": 0.15,
+   "ok": true,
+   "largest": 1.0,
+   "max_limit": 6.3,
+   "file_xy": [
+    97.2,
+    -53.16
+   ],
+   "from_lower_left": [
+    47.2,
+    71.84
+   ]
+  },
+  "smallest_nonplated_drill": {
+   "value": 0.65,
+   "limit": 0.5,
+   "ok": true,
+   "largest": 3.2,
+   "max_limit": 6.3,
+   "file_xy": [
+    100.4,
+    -116.19
+   ],
+   "from_lower_left": [
+    50.4,
+    8.81
+   ]
+  },
+  "plated_slot_width": {
+   "value": 0.5,
+   "limit": 0.35,
+   "ok": true,
+   "count": 24,
+   "lengths": [
+    1.1,
+    1.4,
+    1.7,
+    2.3,
+    2.5,
+    3.0
+   ],
+   "slots_shorter_than_2x_width": 0,
+   "file_xy": [
+    95.51,
+    -46.91
+   ],
+   "from_lower_left": [
+    45.51,
+    78.09
+   ]
+  },
+  "hole_to_hole": {
+   "via_to_via": {
+    "value": 0.3,
+    "limit": 0.2,
+    "ok": true,
+    "violations": 0,
+    "holes": [
+     "via 0.2",
+     "via 0.2"
+    ],
+    "file_xy": [
+     100.0,
+     -54.52
+    ],
+    "from_lower_left": [
+     50.0,
+     70.48
+    ],
+    "hole_centres": [
+     [
+      49.75,
+      70.48
+     ],
+     [
+      50.25,
+      70.48
+     ]
+    ],
+    "violation_list": []
+   },
+   "pad_hole_involved": {
+    "value": 0.45,
+    "limit": 0.45,
+    "ok": true,
+    "violations": 0,
+    "holes": [
+     "component 0.35",
+     "component 0.35"
+    ],
+    "file_xy": [
+     128.8,
+     -116.84
+    ],
+    "from_lower_left": [
+     78.8,
+     8.16
+    ],
+    "hole_centres": [
+     [
+      78.4,
+      8.16
+     ],
+     [
+      79.2,
+      8.16
+     ]
+    ],
+    "violation_list": []
+   }
+  },
+  "hole_wall_to_board_edge": {
+   "value": 1.06,
+   "limit": null,
+   "file_xy": [
+    95.51,
+    -46.91
+   ],
+   "from_lower_left": [
+    45.51,
+    78.09
+   ]
+  },
+  "copper_to_board_edge": {
+   "L1": {
+    "value": 0.6,
+    "limit": 0.2,
+    "ok": true,
+    "file_xy": [
+     50.6,
+     -100.65
+    ],
+    "from_lower_left": [
+     0.6,
+     24.35
+    ],
+    "layer": "L1"
+   },
+   "L2": {
+    "value": 0.2505,
+    "limit": 0.2,
+    "ok": true,
+    "file_xy": [
+     149.7495,
+     -45.3245
+    ],
+    "from_lower_left": [
+     99.75,
+     79.675
+    ],
+    "layer": "L2"
+   },
+   "L3": {
+    "value": 0.2505,
+    "limit": 0.2,
+    "ok": true,
+    "file_xy": [
+     149.7495,
+     -45.3245
+    ],
+    "from_lower_left": [
+     99.75,
+     79.675
+    ],
+    "layer": "L3"
+   },
+   "L4": {
+    "value": 0.91,
+    "limit": 0.2,
+    "ok": true,
+    "file_xy": [
+     95.51,
+     -45.91
+    ],
+    "from_lower_left": [
+     45.51,
+     79.09
+    ],
+    "layer": "L4"
+   }
+  }
+ },
+ "verdict": {
+  "connectivity_ok": true,
+  "opens": 0,
+  "shorts": 0,
+  "geometry_failures": [
+   "hole_wall_to_other_copper.component_outer"
+  ],
+  "geometry_ok": false,
+  "robust_connectivity_ok": true
+ },
+ "seconds": 7.9
+}

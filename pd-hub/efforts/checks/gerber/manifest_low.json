@@ -1,0 +1,30 @@
+{
+ "name": "KiCad, USB-C PD hub, effort low",
+ "root": "../../boards/astra-6.3_kicad_low/Hub/Draft-fabrication",
+ "copper": {
+  "L1": "Hub-F_Cu.gtl",
+  "L2": "Hub-In1_Cu.g1",
+  "L3": "Hub-In2_Cu.g2",
+  "L4": "Hub-B_Cu.gbl"
+ },
+ "plated_drills": [
+  "Hub-PTH.drl"
+ ],
+ "nonplated_drills": [
+  "Hub-NPTH.drl"
+ ],
+ "profile": "Hub-Edge_Cuts.gm1",
+ "mask": {
+  "top": "Hub-F_Mask.gts",
+  "bottom": "Hub-B_Mask.gbs"
+ },
+ "paste": {
+  "top": "Hub-F_Paste.gtp",
+  "bottom": "Hub-B_Paste.gbp"
+ },
+ "netlist": "netlists/low.json",
+ "special_handling": [
+  "Gerbers unzipped from the delivered Gerbers-and-drills-DRAFT.zip (identical to the folder's own copy).",
+  "KiCad Y negated to match its Gerber export."
+ ]
+}
