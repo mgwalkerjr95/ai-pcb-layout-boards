@@ -1,0 +1,22 @@
+293 components 1204 pads 289 nets
+Pad hole to pad hole (np.float64(0.45), ('J400.B10', 46.65, 7.22, 0.35, 0.35), ('J400.B8', 45.85, 7.22, 0.35, 0.35)) mm
+Via drill to via drill (np.float64(0.365685), ('A2_DP', 58.3, 52.1, 0.2, 0.2), ('A2_DM', 58.7, 52.5, 0.2, 0.2)) mm
+Via drill to component or mounting hole (np.float64(0.506601), ('GND', 88.8, 71.3, 0.2, 0.2), ('J510.B1', 88.85, 72.08, 0.35, 0.35)) mm
+Via drill counts Counter({0.2: 730, 0.3: 2})
+Schematic, parts list, stock list and placement reference sets match 293
+All 230 connected nets agree between design pin map and exported netlist
+Host VBUS connections [('C402', '1'), ('D403', '1'), ('J400', 'A4'), ('J400', 'A9'), ('J400', 'B4'), ('J400', 'B9'), ('R401', '1'), ('R403', '1')]
+Orbit-B_Cu.gbr Copper,L4,Bot
+Orbit-B_Mask.gbr Soldermask,Bot
+Orbit-B_Paste.gbr Paste,Bot
+Orbit-B_Silkscreen.gbr Legend,Bot
+Orbit-Edge_Cuts.gbr Profile,NP
+Orbit-F_Cu.gbr Copper,L1,Top
+Orbit-F_Mask.gbr Soldermask,Top
+Orbit-F_Paste.gbr Paste,Top
+Orbit-F_Silkscreen.gbr Legend,Top
+Orbit-In1_Cu.gbr Copper,L2,Inr
+Orbit-In2_Cu.gbr Copper,L3,Inr
+100 x 80 mm outline, 4 x 3.2 mm corner holes, 2 drill files
+KiCad reports checked
+Maximum pair length difference (mm) 0.497

@@ -1,0 +1,23 @@
+U400 J400 CC 1 TX/RX normal inverted
+U400 J400 CC 2 TX/RX normal inverted
+U500 J500 CC 1 TX/RX normal inverted
+U500 J500 CC 2 TX/RX normal inverted
+U510 J510 CC 1 TX/RX normal inverted
+U510 J510 CC 2 TX/RX normal inverted
+5 ports, orientations, host VBUS network and ESD pin continuity passed
+Polarity reversal U200 47 U400 6
+Polarity reversal U200 50 U400 9
+PASS U200 U400
+Polarity reversal U200 10 U500 7
+Polarity reversal U200 13 U500 3
+PASS U200 U500
+Polarity reversal U200 19 U250 50
+Polarity reversal U200 22 U250 47
+PASS U200 U250
+PASS U200 U300
+PASS U250 J520
+PASS U250 J530
+Polarity reversal U250 19 U510 7
+Polarity reversal U250 22 U510 3
+PASS U250 U510
+PASS control, CDP strap, spare-port disable, SD connector

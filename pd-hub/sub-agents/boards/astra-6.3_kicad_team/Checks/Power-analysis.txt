@@ -1,0 +1,80 @@
++5V
+mesh 558615 cells, sense drop 7.5 mV, heat 0.21 W
+  U104.6 26.6 mV
+  U105.6 48.1 mV
+  U102.3 20.0 mV
+  U103.3 15.5 mV
+  U301.5 75.2 mV
+  U400.30 17.3 mV
+  U600.18 4.1 mV
+  U700.18 76.4 mV
+  U601.3 10.9 mV
+  U701.3 77.5 mV
+ vias (A, x, y) [(1.98, 39.58, 69.7), (1.67, 38.9, 69.7), (0.42, 64.8, 38.4), (0.42, 64.8, 38.4), (0.42, 17.5, 31.98)]
+VIN
+mesh 435433 cells, sense drop 0 mV, heat 0.294 W
+  U600.7 24.2 mV
+  U700.7 108.9 mV
+  U101 7.0 mV
+ vias (A, x, y) [(1.31, 51, 43.1), (1.31, 51, 43.1), (1.19, 36.1, 46), (0.78, 18.045, 22.16), (0.75, 18.045, 23.06)]
++1V2
+mesh 334301 cells, sense drop 2.2 mV, heat 0.011 W
+  U200 4.6 mV
+  U250 6.4 mV
+ vias (A, x, y) [(0.22, 23.015, 5.825), (0.22, 23.015, 4.975), (0.22, 22.73, 11.1), (0.2, 23.015, 4.125), (0.19, 42.3, 28.3)]
++3V3
+mesh 52455 cells, sense drop 5.5 mV, heat 0.009 W
+  U200 11.5 mV
+  U250 23.2 mV
+  U800 23.0 mV
+ vias (A, x, y) [(0.35, 28.8, 22.8), (0.35, 23.6, 22.6), (0.28, 37.8, 27.1), (0.16, 54.3, 11.8), (0.16, 50.3, 16.1)]
+A1_VBUS
+mesh 12987 cells, sense drop 0 mV, heat 0.01 W
+  J520.1 6.6 mV
+ vias (A, x, y) [(1.5, 36.2, 68.3)]
+A2_VBUS
+mesh 22113 cells, sense drop 0 mV, heat 0.01 W
+  J530.1 6.6 mV
+ vias (A, x, y) [(1.5, 58.2, 68.3), (0.0, 58.48, 74.9), (0.0, 57.8, 74.9)]
+C1_VBUS
+mesh 45881 cells, sense drop 0 mV, heat 0.099 W
+  J500 32.9 mV
+ vias (A, x, y) [(3.0, 11.24, 69.5), (1.58, 15, 59.4), (1.5, 15.25, 72.08), (1.5, 12.85, 72.08), (1.42, 15.48, 59.88)]
+C2_VBUS
+mesh 37836 cells, sense drop 0 mV, heat 0.088 W
+  J510 29.2 mV
+ vias (A, x, y) [(3.0, 90.1, 69.6), (1.5, 87.25, 72.08), (1.5, 84.85, 72.08), (0.18, 89.5, 57.7), (0.17, 89.5, 57)]
+C1_RAW
+mesh 20730 cells, sense drop 0 mV, heat 0.032 W
+  R602.1 10.6 mV
+ vias (A, x, y) []
+C1_PRE
+mesh 8230 cells, sense drop 0 mV, heat 0.008 W
+  Q600.5 2.8 mV
+  Q600.6 2.8 mV
+ vias (A, x, y) [(0.14, 17.9, 50.4), (0.12, 16.3, 49.8), (0.05, 16.98, 49.8), (0.02, 17.22, 50.4), (0.0, 12.7, 48.9)]
+C1_SRC
+mesh 5362 cells, sense drop 0 mV, heat 0.027 W
+  Q600.1 9.1 mV
+ vias (A, x, y) [(0.0, 21.1, 55.3), (0.0, 18.1, 57.6)]
+C1_OUT
+mesh 6782 cells, sense drop 0 mV, heat 0.013 W
+  R604.1 4.2 mV
+ vias (A, x, y) [(0.0, 18.1, 58.6), (0.0, 15.4, 56), (0.0, 14.72, 56)]
+C2_RAW
+mesh 21207 cells, sense drop 0 mV, heat 0.031 W
+  R702.1 10.3 mV
+ vias (A, x, y) []
+C2_PRE
+mesh 5942 cells, sense drop 0 mV, heat 0.008 W
+  Q700.5 2.8 mV
+  Q700.6 2.8 mV
+ vias (A, x, y) []
+C2_SRC
+mesh 6486 cells, sense drop 0 mV, heat 0.022 W
+  Q700.1 7.2 mV
+ vias (A, x, y) []
+C2_OUT
+mesh 8135 cells, sense drop 0 mV, heat 0.011 W
+  R704.1 3.6 mV
+ vias (A, x, y) [(0.0, 92.1, 58.7), (0.0, 91.62, 59.18), (0.0, 90.8, 57.9)]

@@ -1,0 +1,7 @@
+# Differential routing measurements
+
+Pairs.csv groups the host, two PD and two CDP ports, the hub cascade (CAS) and the card reader (SDU). The suffixes 1 and 2 distinguish reversible connector lanes. Unsuffixed TX or RX names refer to the common side of a switch or the direct path. The connector and common-side sections of passive muxes are measured separately.
+
+The values sum the routed copper centreline of each net and budget 1.55 mm per layer transition. Each P/N section has equal via count. Where an onboard transmitter has AC coupling, the row includes both copper sections, respecting polarity swaps. The % column considers the main pair after the coupling capacitors. The calculation omits the electrical length inside components and pads, differences in bend and via delay, dispersion and cross-coupling. The board-wide width percentage in the report includes short AC coupling segments.
+
+Field.py solves a quasi-static odd-mode half section on a nonuniform 2D grid. It computes capacitance with and without dielectric loading for the JLC04161H-7628 outer layer, with 0.2104 mm FR-4 at relative permittivity 4.4, 35 µm copper and 15.2 µm mask over the conductor. The etch setback of 12 µm per side at the top is an assumption. The model uses an ideal continuous return plane and omits nearby ground pours, connectors and discontinuities. Field.txt columns give trace width and edge gap in mm, then estimated differential impedance in ohms. Confirm final geometry and coupons with the fabricator.

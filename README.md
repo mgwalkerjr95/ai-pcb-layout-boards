@@ -24,9 +24,11 @@ third board made in tscircuit, not KiCad, and two tests that start from a prompt
 - **`pd-hub/efforts/`**: the same hub prompt in KiCad at five effort settings of Astra 6.3 (low, medium, high, extra
   high, max), one run each. 4 more boards; the high run is the KiCad board of `pd-hub/`.
 - **`pd-hub/opus-5.6/`**: the same hub prompt in KiCad by Claude Opus 5.6 at high effort. 1 board, compared with Astra's.
+- **`pd-hub/sub-agents/`**: the same hub prompt in KiCad by an Astra 6.3 lead with five Astra 6.3 sub-agents, all at high effort.
+  1 board, compared with one Astra agent at high and at max.
 
 Every layout in the first five passes its board's judge with 0 DRC violations and 0 unconnected items. Passing the
-judge does not prove a board works. The three boards of `nvme/prompt-start/`, the two of `pd-hub/`, the four of `pd-hub/efforts/` and the one of `pd-hub/opus-5.6/` have no starting
+judge does not prove a board works. The three boards of `nvme/prompt-start/`, the two of `pd-hub/`, the four of `pd-hub/efforts/`, the one of `pd-hub/opus-5.6/` and the one of `pd-hub/sub-agents/` have no starting
 kit to be judged against; they were checked from their Gerber files (see below).
 
 ## What is in each folder
@@ -243,6 +245,20 @@ The KiCad prompt of `pd-hub/` again, given to Claude Opus 5.6 at high effort. On
 Neither has been built. `pd-hub/opus-5.6/RESULTS.md` has the pictures, the checks, a circuit review of each board by the same
 reviewer and where the time went.
 
+## The same hub by one Astra agent, or by six
+
+The KiCad prompt of `pd-hub/` with one line added: use up to five sub-agents. The lead started five. All six were Astra 6.3 at
+high effort. One run each. The serious faults are from one AI review of each circuit, with the same reviewer and brief.
+
+| Run | Time | Cost (estimate) | Parts | Vias | Opens / shorts | JLCPCB limits not met | Serious faults |
+|---|---|---|---|---|---|---|---|
+| [lead and five sub-agents, high](pd-hub/sub-agents/boards/astra-6.3_kicad_team) | 28.6 min | $42.78 | 297 | 732 | 0 / 0 | 3 | 3 |
+| [one agent, high](pd-hub/boards/astra-6.3_kicad) | 35.4 min | $13.19 | 305 | 841 | 0 / 0 | 2 | 7 |
+| [one agent, max](pd-hub/efforts/boards/astra-6.3_kicad_max) | 53.9 min | $23.69 | 318 | 868 | 0 / 0 | 0 | 4 |
+
+The effort table above counts fewer serious faults for high and max. Another model wrote those reviews, so the two sets do not
+compare. None of the three boards has been built. `pd-hub/sub-agents/RESULTS.md` has the pictures, the split of the work, the checks and the three reviews.
+
 ## How the boards were judged
 
 The scripts are in each board's `start/judge/` and need Python 3 and KiCad 10.0 (`kicad-cli`).
@@ -282,5 +298,5 @@ python3 ../../start/judge/score.py --kicad iox32.kicad_pcb
 ## What is not here
 
 Only the boards, the starting kit, the judge and the agents' reports are in this repository. The agents' own
-scripts, the session logs and the time-lapse recordings are not. `nvme/prompt-start/`, `pd-hub/`, `pd-hub/efforts/` and `pd-hub/opus-5.6/` are
+scripts, the session logs and the time-lapse recordings are not. `nvme/prompt-start/`, `pd-hub/`, `pd-hub/efforts/`, `pd-hub/opus-5.6/` and `pd-hub/sub-agents/` are
 the exceptions for scripts: there the agents' scripts are how the boards were written, so they are included.

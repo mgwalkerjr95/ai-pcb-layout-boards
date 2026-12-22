@@ -663,5 +663,25 @@
    "vias": 1394,
    "jlcpcb_limits_not_met": 2
   }
+ ],
+ "pd-hub-sub-agents": [
+  {
+   "tool": "KiCad 10.0.8",
+   "cost_approx": true,
+   "opens": 0,
+   "shorts": 0,
+   "note": "the pd-hub KiCad prompt plus one line allowing up to five sub-agents, one run",
+   "slug": "astra-6.3_kicad_team",
+   "folder": "pd-hub/sub-agents/boards",
+   "model": "GPT-6.3 Astra (high) with five GPT-6.3 Astra (high) sub-agents, in Codex CLI 0.177.1",
+   "date": "2026-12-21",
+   "time_min": 28.6,
+   "cost_usd": 42.78,
+   "new_tokens": 1118317,
+   "output_tokens": 153568,
+   "parts": 297,
+   "vias": 732,
+   "jlcpcb_limits_not_met": 3
+  }
  ]
 }

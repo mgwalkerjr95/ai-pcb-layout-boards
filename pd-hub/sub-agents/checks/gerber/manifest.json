@@ -1,0 +1,30 @@
+{
+ "name": "KiCad, USB-C PD hub, Astra high with up to five sub-agents",
+ "root": "../../boards/astra-6.3_kicad_team/Fabrication",
+ "copper": {
+  "L1": "Orbit-F_Cu.gbr",
+  "L2": "Orbit-In1_Cu.gbr",
+  "L3": "Orbit-In2_Cu.gbr",
+  "L4": "Orbit-B_Cu.gbr"
+ },
+ "plated_drills": [
+  "Orbit-PTH.drl"
+ ],
+ "nonplated_drills": [
+  "Orbit-NPTH.drl"
+ ],
+ "profile": "Orbit-Edge_Cuts.gbr",
+ "mask": {
+  "top": "Orbit-F_Mask.gbr",
+  "bottom": "Orbit-B_Mask.gbr"
+ },
+ "paste": {
+  "top": "Orbit-F_Paste.gbr",
+  "bottom": "Orbit-B_Paste.gbr"
+ },
+ "netlist": "netlists/team.json",
+ "special_handling": [
+  "Gerbers unzipped from the delivered Orbit-Gerbers-Drills.zip (identical to the folder's own copy in Fabrication/).",
+  "KiCad Y negated to match its Gerber export."
+ ]
+}
