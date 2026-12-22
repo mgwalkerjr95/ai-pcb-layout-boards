@@ -644,5 +644,24 @@
    "vias": 868,
    "jlcpcb_limits_not_met": 0
   }
+ ],
+ "pd-hub-opus": [
+  {
+   "tool": "KiCad 10.0.8",
+   "cost_approx": true,
+   "opens": 0,
+   "shorts": 0,
+   "note": "the pd-hub KiCad prompt, one run",
+   "slug": "opus-5.6_kicad",
+   "folder": "pd-hub/opus-5.6/boards",
+   "model": "Claude Opus 5.6 (high), in Claude Code 2.1.352",
+   "date": "2026-12-21",
+   "time_min": 210.4,
+   "cost_usd": 25.79,
+   "output_tokens": 449535,
+   "parts": 329,
+   "vias": 1394,
+   "jlcpcb_limits_not_met": 2
+  }
  ]
 }

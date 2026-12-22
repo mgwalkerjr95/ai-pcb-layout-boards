@@ -1,0 +1,9 @@
+(version 1)
+(rule "pour to 5G pair keeps 90 ohm"
+  (condition "A.NetClass == 'USB3_90R' && B.Type == 'Zone'")
+  (constraint clearance (min 0.25mm)))
+(rule "neck-down at fine pitch pins"
+  (condition "A.Type == 'Pad' || B.Type == 'Pad' || A.Type == 'Via' || B.Type == 'Via'")
+  (constraint clearance (min 0.1mm)))
+(rule "plated hole to track, JLCPCB"
+  (constraint hole_clearance (min 0.2mm)))

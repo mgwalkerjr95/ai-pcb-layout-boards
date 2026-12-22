@@ -1,0 +1,1238 @@
+{
+ "what": "Length of the two tracks of each 5 Gb/s pair, chip to connector, both ways the plug can go in, from the tracks, vias and pads. mm. diff_planar_mm is the difference along the board. 20 entries.",
+ "board": "KiCad, USB-C PD hub, Claude Opus 5.6",
+ "channels": [
+  {
+   "from": "U10 up_TX",
+   "to": "J30.A2 / J30.A3",
+   "plug": "A",
+   "path_a": [
+    "U10.47",
+    "C101.1",
+    "C101.2",
+    "U31.10",
+    "U31.14",
+    "J30.A2"
+   ],
+   "path_b": [
+    "U10.48",
+    "C102.1",
+    "C102.2",
+    "U31.9",
+    "U31.15",
+    "J30.A3"
+   ],
+   "a_mm": 20.598,
+   "b_mm": 20.597,
+   "diff_planar_mm": 0.001,
+   "diff_with_vias_mm": 0.001,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "Net-(U10-USB3UP_TXDP)",
+     [
+      2.419,
+      0,
+      0
+     ],
+     "Net-(U10-USB3UP_TXDM)",
+     [
+      2.336,
+      0,
+      0
+     ]
+    ],
+    [
+     "/HOST_TX_P",
+     [
+      6.236,
+      0,
+      0
+     ],
+     "/HOST_TX_N",
+     [
+      6.319,
+      0,
+      0
+     ]
+    ],
+    [
+     "/HOST/C_TX1_P",
+     [
+      11.944,
+      0,
+      0
+     ],
+     "/HOST/C_TX1_N",
+     [
+      11.943,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U10 up_TX",
+   "to": "J30.B3 / J30.B2",
+   "plug": "B",
+   "path_a": [
+    "U10.47",
+    "C101.1",
+    "C101.2",
+    "U31.10",
+    "U31.18",
+    "J30.B3"
+   ],
+   "path_b": [
+    "U10.48",
+    "C102.1",
+    "C102.2",
+    "U31.9",
+    "U31.19",
+    "J30.B2"
+   ],
+   "a_mm": 20.29,
+   "b_mm": 20.331,
+   "diff_planar_mm": 0.041,
+   "diff_with_vias_mm": 0.041,
+   "vias_a": 2,
+   "vias_b": 2,
+   "legs": [
+    [
+     "Net-(U10-USB3UP_TXDP)",
+     [
+      2.419,
+      0,
+      0
+     ],
+     "Net-(U10-USB3UP_TXDM)",
+     [
+      2.336,
+      0,
+      0
+     ]
+    ],
+    [
+     "/HOST_TX_P",
+     [
+      6.236,
+      0,
+      0
+     ],
+     "/HOST_TX_N",
+     [
+      6.319,
+      0,
+      0
+     ]
+    ],
+    [
+     "/HOST/C_TX2_N",
+     [
+      11.635,
+      3.112,
+      2
+     ],
+     "/HOST/C_TX2_P",
+     [
+      11.677,
+      3.112,
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U10 up_RX",
+   "to": "J30.B11 / J30.B10",
+   "plug": "A",
+   "path_a": [
+    "U10.50",
+    "U31.7",
+    "U31.16",
+    "J30.B11"
+   ],
+   "path_b": [
+    "U10.51",
+    "U31.6",
+    "U31.17",
+    "J30.B10"
+   ],
+   "a_mm": 21.185,
+   "b_mm": 21.098,
+   "diff_planar_mm": 0.088,
+   "diff_with_vias_mm": 0.088,
+   "vias_a": 2,
+   "vias_b": 2,
+   "legs": [
+    [
+     "/HOST_RX_P",
+     [
+      9.333,
+      0,
+      0
+     ],
+     "/HOST_RX_N",
+     [
+      9.267,
+      0,
+      0
+     ]
+    ],
+    [
+     "/HOST/C_RX1_P",
+     [
+      11.852,
+      3.112,
+      2
+     ],
+     "/HOST/C_RX1_N",
+     [
+      11.831,
+      3.112,
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U10 up_RX",
+   "to": "J30.A10 / J30.A11",
+   "plug": "B",
+   "path_a": [
+    "U10.50",
+    "U31.7",
+    "U31.20",
+    "J30.A10"
+   ],
+   "path_b": [
+    "U10.51",
+    "U31.6",
+    "U31.21",
+    "J30.A11"
+   ],
+   "a_mm": 19.597,
+   "b_mm": 19.53,
+   "diff_planar_mm": 0.066,
+   "diff_with_vias_mm": 0.066,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "/HOST_RX_P",
+     [
+      9.333,
+      0,
+      0
+     ],
+     "/HOST_RX_N",
+     [
+      9.267,
+      0,
+      0
+     ]
+    ],
+    [
+     "/HOST/C_RX2_N",
+     [
+      10.264,
+      0,
+      0
+     ],
+     "/HOST/C_RX2_P",
+     [
+      10.264,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U10 p2_TX",
+   "to": "U50.5 / U50.4",
+   "plug": "-",
+   "path_a": [
+    "U10.10",
+    "C105.1",
+    "C105.2",
+    "U50.5"
+   ],
+   "path_b": [
+    "U10.11",
+    "C106.1",
+    "C106.2",
+    "U50.4"
+   ],
+   "a_mm": 5.002,
+   "b_mm": 4.854,
+   "diff_planar_mm": 0.148,
+   "diff_with_vias_mm": 0.148,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "Net-(U10-USB3DN_TXDP2)",
+     [
+      1.666,
+      0,
+      0
+     ],
+     "Net-(U10-USB3DN_TXDM2)",
+     [
+      1.495,
+      0,
+      0
+     ]
+    ],
+    [
+     "/CARD_TX_P",
+     [
+      3.336,
+      0,
+      0
+     ],
+     "/CARD_TX_N",
+     [
+      3.36,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U10 p2_RX",
+   "to": "U50.2 / U50.1",
+   "plug": "-",
+   "path_a": [
+    "U10.13",
+    "C501.2",
+    "C501.1",
+    "U50.2"
+   ],
+   "path_b": [
+    "U10.14",
+    "C502.2",
+    "C502.1",
+    "U50.1"
+   ],
+   "a_mm": 4.856,
+   "b_mm": 5.022,
+   "diff_planar_mm": 0.166,
+   "diff_with_vias_mm": 0.166,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "/CARD_RX_P",
+     [
+      3.416,
+      0,
+      0
+     ],
+     "/CARD_RX_N",
+     [
+      3.499,
+      0,
+      0
+     ]
+    ],
+    [
+     "Net-(U50-TXP)",
+     [
+      1.44,
+      0,
+      0
+     ],
+     "Net-(U50-TXN)",
+     [
+      1.523,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U10 p3_TX",
+   "to": "U20.51 / U20.50",
+   "plug": "-",
+   "path_a": [
+    "U10.19",
+    "C107.1",
+    "C107.2",
+    "U20.51"
+   ],
+   "path_b": [
+    "U10.20",
+    "C108.1",
+    "C108.2",
+    "U20.50"
+   ],
+   "a_mm": 8.504,
+   "b_mm": 8.504,
+   "diff_planar_mm": 0.0,
+   "diff_with_vias_mm": 0.0,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "Net-(U10-USB3DN_TXDP3)",
+     [
+      2.252,
+      0,
+      0
+     ],
+     "Net-(U10-USB3DN_TXDM3)",
+     [
+      2.099,
+      0,
+      0
+     ]
+    ],
+    [
+     "/LINK_DN_P",
+     [
+      6.252,
+      0,
+      0
+     ],
+     "/LINK_DN_N",
+     [
+      6.405,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U10 p3_RX",
+   "to": "U20.48 / U20.47",
+   "plug": "-",
+   "path_a": [
+    "U10.22",
+    "C202.2",
+    "C202.1",
+    "U20.48"
+   ],
+   "path_b": [
+    "U10.23",
+    "C201.2",
+    "C201.1",
+    "U20.47"
+   ],
+   "a_mm": 8.52,
+   "b_mm": 8.52,
+   "diff_planar_mm": 0.0,
+   "diff_with_vias_mm": 0.0,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "/LINK_UP_P",
+     [
+      6.447,
+      0,
+      0
+     ],
+     "/LINK_UP_N",
+     [
+      6.26,
+      0,
+      0
+     ]
+    ],
+    [
+     "Net-(U20-USB3UP_TXDM)",
+     [
+      2.074,
+      0,
+      0
+     ],
+     "Net-(U20-USB3UP_TXDP)",
+     [
+      2.26,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U20 p1_TX",
+   "to": "J900.9 / J900.8",
+   "plug": "-",
+   "path_a": [
+    "U20.3",
+    "C205.1",
+    "C205.2",
+    "J900.9"
+   ],
+   "path_b": [
+    "U20.4",
+    "C206.1",
+    "C206.2",
+    "J900.8"
+   ],
+   "a_mm": 48.019,
+   "b_mm": 48.019,
+   "diff_planar_mm": 0.0,
+   "diff_with_vias_mm": 0.0,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "Net-(U20-USB3DN_TXDP1)",
+     [
+      1.777,
+      0,
+      0
+     ],
+     "Net-(U20-USB3DN_TXDM1)",
+     [
+      1.777,
+      0,
+      0
+     ]
+    ],
+    [
+     "/USBA2_TX_P",
+     [
+      46.241,
+      0,
+      0
+     ],
+     "/USBA2_TX_N",
+     [
+      46.242,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U20 p1_RX",
+   "to": "J900.6 / J900.5",
+   "plug": "-",
+   "path_a": [
+    "U20.6",
+    "J900.6"
+   ],
+   "path_b": [
+    "U20.7",
+    "J900.5"
+   ],
+   "a_mm": 45.467,
+   "b_mm": 45.467,
+   "diff_planar_mm": 0.0,
+   "diff_with_vias_mm": 0.0,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "/USBA2_RX_P",
+     [
+      45.467,
+      0,
+      0
+     ],
+     "/USBA2_RX_N",
+     [
+      45.467,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U20 p2_TX",
+   "to": "J800.9 / J800.8",
+   "plug": "-",
+   "path_a": [
+    "U20.10",
+    "C207.1",
+    "C207.2",
+    "J800.9"
+   ],
+   "path_b": [
+    "U20.11",
+    "C208.1",
+    "C208.2",
+    "J800.8"
+   ],
+   "a_mm": 25.922,
+   "b_mm": 25.922,
+   "diff_planar_mm": 0.0,
+   "diff_with_vias_mm": 0.0,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "Net-(U20-USB3DN_TXDP2)",
+     [
+      1.777,
+      0,
+      0
+     ],
+     "Net-(U20-USB3DN_TXDM2)",
+     [
+      1.777,
+      0,
+      0
+     ]
+    ],
+    [
+     "/USBA1_TX_P",
+     [
+      24.144,
+      0,
+      0
+     ],
+     "/USBA1_TX_N",
+     [
+      24.145,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U20 p2_RX",
+   "to": "J800.6 / J800.5",
+   "plug": "-",
+   "path_a": [
+    "U20.13",
+    "J800.6"
+   ],
+   "path_b": [
+    "U20.14",
+    "J800.5"
+   ],
+   "a_mm": 23.37,
+   "b_mm": 23.37,
+   "diff_planar_mm": 0.0,
+   "diff_with_vias_mm": 0.0,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "/USBA1_RX_P",
+     [
+      23.37,
+      0,
+      0
+     ],
+     "/USBA1_RX_N",
+     [
+      23.37,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U20 p3_TX",
+   "to": "J700.B3 / J700.B2",
+   "plug": "A",
+   "path_a": [
+    "U20.19",
+    "C209.1",
+    "C209.2",
+    "U705.8",
+    "U705.16",
+    "J700.B3"
+   ],
+   "path_b": [
+    "U20.20",
+    "C210.1",
+    "C210.2",
+    "U705.7",
+    "U705.17",
+    "J700.B2"
+   ],
+   "a_mm": 26.593,
+   "b_mm": 26.636,
+   "diff_planar_mm": 0.043,
+   "diff_with_vias_mm": 0.043,
+   "vias_a": 2,
+   "vias_b": 2,
+   "legs": [
+    [
+     "Net-(U20-USB3DN_TXDP3)",
+     [
+      1.908,
+      0,
+      0
+     ],
+     "Net-(U20-USB3DN_TXDM3)",
+     [
+      1.653,
+      0,
+      0
+     ]
+    ],
+    [
+     "/PD2_TX_P",
+     [
+      17.195,
+      0,
+      0
+     ],
+     "/PD2_TX_N",
+     [
+      17.451,
+      0,
+      0
+     ]
+    ],
+    [
+     "/PD2/C_TX2_N",
+     [
+      7.49,
+      3.112,
+      2
+     ],
+     "/PD2/C_TX2_P",
+     [
+      7.532,
+      3.112,
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U20 p3_TX",
+   "to": "J700.A2 / J700.A3",
+   "plug": "B",
+   "path_a": [
+    "U20.19",
+    "C209.1",
+    "C209.2",
+    "U705.8",
+    "U705.12",
+    "J700.A2"
+   ],
+   "path_b": [
+    "U20.20",
+    "C210.1",
+    "C210.2",
+    "U705.7",
+    "U705.13",
+    "J700.A3"
+   ],
+   "a_mm": 25.138,
+   "b_mm": 25.14,
+   "diff_planar_mm": 0.001,
+   "diff_with_vias_mm": 0.001,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "Net-(U20-USB3DN_TXDP3)",
+     [
+      1.908,
+      0,
+      0
+     ],
+     "Net-(U20-USB3DN_TXDM3)",
+     [
+      1.653,
+      0,
+      0
+     ]
+    ],
+    [
+     "/PD2_TX_P",
+     [
+      17.195,
+      0,
+      0
+     ],
+     "/PD2_TX_N",
+     [
+      17.451,
+      0,
+      0
+     ]
+    ],
+    [
+     "/PD2/C_TX1_P",
+     [
+      6.036,
+      0,
+      0
+     ],
+     "/PD2/C_TX1_N",
+     [
+      6.036,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U20 p3_RX",
+   "to": "J700.A10 / J700.A11",
+   "plug": "A",
+   "path_a": [
+    "U20.22",
+    "U705.4",
+    "U705.18",
+    "J700.A10"
+   ],
+   "path_b": [
+    "U20.23",
+    "U705.3",
+    "U705.19",
+    "J700.A11"
+   ],
+   "a_mm": 26.186,
+   "b_mm": 26.186,
+   "diff_planar_mm": 0.0,
+   "diff_with_vias_mm": 0.0,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "/PD2_RX_P",
+     [
+      20.151,
+      0,
+      0
+     ],
+     "/PD2_RX_N",
+     [
+      20.151,
+      0,
+      0
+     ]
+    ],
+    [
+     "/PD2/C_RX2_N",
+     [
+      6.036,
+      0,
+      0
+     ],
+     "/PD2/C_RX2_P",
+     [
+      6.036,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U20 p3_RX",
+   "to": "J700.B11 / J700.B10",
+   "plug": "B",
+   "path_a": [
+    "U20.22",
+    "U705.4",
+    "U705.14",
+    "J700.B11"
+   ],
+   "path_b": [
+    "U20.23",
+    "U705.3",
+    "U705.15",
+    "J700.B10"
+   ],
+   "a_mm": 27.858,
+   "b_mm": 27.837,
+   "diff_planar_mm": 0.021,
+   "diff_with_vias_mm": 0.021,
+   "vias_a": 2,
+   "vias_b": 2,
+   "legs": [
+    [
+     "/PD2_RX_P",
+     [
+      20.151,
+      0,
+      0
+     ],
+     "/PD2_RX_N",
+     [
+      20.151,
+      0,
+      0
+     ]
+    ],
+    [
+     "/PD2/C_RX1_P",
+     [
+      7.707,
+      3.112,
+      2
+     ],
+     "/PD2/C_RX1_N",
+     [
+      7.686,
+      3.112,
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U20 p4_TX",
+   "to": "J600.B3 / J600.B2",
+   "plug": "A",
+   "path_a": [
+    "U20.26",
+    "C211.1",
+    "C211.2",
+    "U605.8",
+    "U605.16",
+    "J600.B3"
+   ],
+   "path_b": [
+    "U20.27",
+    "C212.1",
+    "C212.2",
+    "U605.7",
+    "U605.17",
+    "J600.B2"
+   ],
+   "a_mm": 49.694,
+   "b_mm": 49.734,
+   "diff_planar_mm": 0.04,
+   "diff_with_vias_mm": 0.04,
+   "vias_a": 2,
+   "vias_b": 2,
+   "legs": [
+    [
+     "Net-(U20-USB3DN_TXDP4)",
+     [
+      1.653,
+      0,
+      0
+     ],
+     "Net-(U20-USB3DN_TXDM4)",
+     [
+      1.908,
+      0,
+      0
+     ]
+    ],
+    [
+     "/PD1_TX_P",
+     [
+      40.551,
+      0,
+      0
+     ],
+     "/PD1_TX_N",
+     [
+      40.295,
+      0,
+      0
+     ]
+    ],
+    [
+     "/PD1/C_TX2_N",
+     [
+      7.49,
+      3.112,
+      2
+     ],
+     "/PD1/C_TX2_P",
+     [
+      7.532,
+      3.112,
+      2
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U20 p4_TX",
+   "to": "J600.A2 / J600.A3",
+   "plug": "B",
+   "path_a": [
+    "U20.26",
+    "C211.1",
+    "C211.2",
+    "U605.8",
+    "U605.12",
+    "J600.A2"
+   ],
+   "path_b": [
+    "U20.27",
+    "C212.1",
+    "C212.2",
+    "U605.7",
+    "U605.13",
+    "J600.A3"
+   ],
+   "a_mm": 48.24,
+   "b_mm": 48.238,
+   "diff_planar_mm": 0.001,
+   "diff_with_vias_mm": 0.001,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "Net-(U20-USB3DN_TXDP4)",
+     [
+      1.653,
+      0,
+      0
+     ],
+     "Net-(U20-USB3DN_TXDM4)",
+     [
+      1.908,
+      0,
+      0
+     ]
+    ],
+    [
+     "/PD1_TX_P",
+     [
+      40.551,
+      0,
+      0
+     ],
+     "/PD1_TX_N",
+     [
+      40.295,
+      0,
+      0
+     ]
+    ],
+    [
+     "/PD1/C_TX1_P",
+     [
+      6.036,
+      0,
+      0
+     ],
+     "/PD1/C_TX1_N",
+     [
+      6.036,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U20 p4_RX",
+   "to": "J600.A10 / J600.A11",
+   "plug": "A",
+   "path_a": [
+    "U20.29",
+    "U605.4",
+    "U605.18",
+    "J600.A10"
+   ],
+   "path_b": [
+    "U20.30",
+    "U605.3",
+    "U605.19",
+    "J600.A11"
+   ],
+   "a_mm": 50.599,
+   "b_mm": 50.6,
+   "diff_planar_mm": 0.001,
+   "diff_with_vias_mm": 0.001,
+   "vias_a": 0,
+   "vias_b": 0,
+   "legs": [
+    [
+     "/PD1_RX_P",
+     [
+      44.563,
+      0,
+      0
+     ],
+     "/PD1_RX_N",
+     [
+      44.564,
+      0,
+      0
+     ]
+    ],
+    [
+     "/PD1/C_RX2_N",
+     [
+      6.036,
+      0,
+      0
+     ],
+     "/PD1/C_RX2_P",
+     [
+      6.036,
+      0,
+      0
+     ]
+    ]
+   ]
+  },
+  {
+   "from": "U20 p4_RX",
+   "to": "J600.B11 / J600.B10",
+   "plug": "B",
+   "path_a": [
+    "U20.29",
+    "U605.4",
+    "U605.14",
+    "J600.B11"
+   ],
+   "path_b": [
+    "U20.30",
+    "U605.3",
+    "U605.15",
+    "J600.B10"
+   ],
+   "a_mm": 52.27,
+   "b_mm": 52.25,
+   "diff_planar_mm": 0.02,
+   "diff_with_vias_mm": 0.02,
+   "vias_a": 2,
+   "vias_b": 2,
+   "legs": [
+    [
+     "/PD1_RX_P",
+     [
+      44.563,
+      0,
+      0
+     ],
+     "/PD1_RX_N",
+     [
+      44.564,
+      0,
+      0
+     ]
+    ],
+    [
+     "/PD1/C_RX1_P",
+     [
+      7.707,
+      3.112,
+      2
+     ],
+     "/PD1/C_RX1_N",
+     [
+      7.686,
+      3.112,
+      2
+     ]
+    ]
+   ]
+  }
+ ],
+ "power": [
+  {
+   "path": "24 V: fuse to Q1",
+   "net": "/POWER/VIN_FUSED",
+   "amps": 5.6,
+   "widest_single_path_mm": 3.0,
+   "next_tested_mm": null
+  },
+  {
+   "path": "24 V: Q1 to PD1 converter",
+   "net": "+24V",
+   "amps": 2.2,
+   "widest_single_path_mm": 0.5,
+   "next_tested_mm": 0.6
+  },
+  {
+   "path": "24 V: Q1 to PD2 converter",
+   "net": "+24V",
+   "amps": 2.2,
+   "widest_single_path_mm": 0.5,
+   "next_tested_mm": 0.6
+  },
+  {
+   "path": "24 V: Q1 to 5 V converter",
+   "net": "+24V",
+   "amps": 1.2,
+   "widest_single_path_mm": 1.0,
+   "next_tested_mm": 1.2
+  },
+  {
+   "path": "PD1: converter to R601",
+   "net": "/PD1/VPD_RAW",
+   "amps": 3,
+   "widest_single_path_mm": 0.4,
+   "next_tested_mm": 0.5
+  },
+  {
+   "path": "PD1: R601 to U601",
+   "net": "/PD1/VPD",
+   "amps": 3,
+   "widest_single_path_mm": 0.4,
+   "next_tested_mm": 0.5
+  },
+  {
+   "path": "PD1: U601 to connector",
+   "net": "/PD1/VBUS",
+   "amps": 3,
+   "widest_single_path_mm": 0.3,
+   "next_tested_mm": 0.4
+  },
+  {
+   "path": "PD2: converter to R701",
+   "net": "/PD2/VPD_RAW",
+   "amps": 3,
+   "widest_single_path_mm": 0.4,
+   "next_tested_mm": 0.5
+  },
+  {
+   "path": "PD2: R701 to U701",
+   "net": "/PD2/VPD",
+   "amps": 3,
+   "widest_single_path_mm": 0.15,
+   "next_tested_mm": 0.2
+  },
+  {
+   "path": "PD2: U701 to connector",
+   "net": "/PD2/VBUS",
+   "amps": 3,
+   "widest_single_path_mm": 0.3,
+   "next_tested_mm": 0.4
+  },
+  {
+   "path": "5 V: inductor to USB-A 1 switch",
+   "net": "+5V",
+   "amps": 1.5,
+   "widest_single_path_mm": 1.2,
+   "next_tested_mm": 1.5
+  },
+  {
+   "path": "USB-A 1: switch to connector",
+   "net": "/USBA1/VBUS",
+   "amps": 1.5,
+   "widest_single_path_mm": 0.8,
+   "next_tested_mm": 1.0
+  },
+  {
+   "path": "5 V: inductor to USB-A 2 switch",
+   "net": "+5V",
+   "amps": 1.5,
+   "widest_single_path_mm": 1.2,
+   "next_tested_mm": 1.5
+  },
+  {
+   "path": "USB-A 2: switch to connector",
+   "net": "/USBA2/VBUS",
+   "amps": 1.5,
+   "widest_single_path_mm": 0.8,
+   "next_tested_mm": 1.0
+  }
+ ]
+}

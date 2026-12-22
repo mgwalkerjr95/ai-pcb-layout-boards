@@ -23,9 +23,10 @@ third board made in tscircuit, not KiCad, and two tests that start from a prompt
   port. 2 boards, each with its own schematic.
 - **`pd-hub/efforts/`**: the same hub prompt in KiCad at five effort settings of Astra 6.3 (low, medium, high, extra
   high, max), one run each. 4 more boards; the high run is the KiCad board of `pd-hub/`.
+- **`pd-hub/opus-5.6/`**: the same hub prompt in KiCad by Claude Opus 5.6 at high effort. 1 board, compared with Astra's.
 
 Every layout in the first five passes its board's judge with 0 DRC violations and 0 unconnected items. Passing the
-judge does not prove a board works. The three boards of `nvme/prompt-start/`, the two of `pd-hub/` and the four of `pd-hub/efforts/` have no starting
+judge does not prove a board works. The three boards of `nvme/prompt-start/`, the two of `pd-hub/`, the four of `pd-hub/efforts/` and the one of `pd-hub/opus-5.6/` have no starting
 kit to be judged against; they were checked from their Gerber files (see below).
 
 ## What is in each folder
@@ -230,6 +231,18 @@ at medium, 0.56 mm at high, 0.22 mm at extra high and 0.02 mm at max. Calculated
 settings can be chance. `pd-hub/efforts/RESULTS.md` has the checks, the reviews, the placement figures and the time
 each run spent in each design phase.
 
+## The same hub by Claude Opus 5.6
+
+The KiCad prompt of `pd-hub/` again, given to Claude Opus 5.6 at high effort. One run each.
+
+| Run | Time | Cost (estimate) | Parts | Vias | Opens / shorts | JLCPCB limits not met | Worst 5 Gb/s pair mismatch |
+|---|---|---|---|---|---|---|---|
+| [opus-5.6_kicad](pd-hub/opus-5.6/boards/opus-5.6_kicad) | 210.4 min | $25.79 | 329 | 1,394 | 0 / 0 | 2 | 0.17 mm |
+| [astra-6.3_kicad](pd-hub/boards/astra-6.3_kicad) | 35.4 min | $13.19 | 305 | 841 | 0 / 0 | 2 | 0.56 mm |
+
+Neither has been built. `pd-hub/opus-5.6/RESULTS.md` has the pictures, the checks, a circuit review of each board by the same
+reviewer and where the time went.
+
 ## How the boards were judged
 
 The scripts are in each board's `start/judge/` and need Python 3 and KiCad 10.0 (`kicad-cli`).
@@ -269,5 +282,5 @@ python3 ../../start/judge/score.py --kicad iox32.kicad_pcb
 ## What is not here
 
 Only the boards, the starting kit, the judge and the agents' reports are in this repository. The agents' own
-scripts, the session logs and the time-lapse recordings are not. `nvme/prompt-start/`, `pd-hub/` and `pd-hub/efforts/` are
+scripts, the session logs and the time-lapse recordings are not. `nvme/prompt-start/`, `pd-hub/`, `pd-hub/efforts/` and `pd-hub/opus-5.6/` are
 the exceptions for scripts: there the agents' scripts are how the boards were written, so they are included.

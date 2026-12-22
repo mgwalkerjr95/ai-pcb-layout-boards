@@ -1,0 +1,632 @@
+{
+"C103182": {
+"mpn": "RTT029090FTH",
+"mfr": "RALEC",
+"pkg": "0402",
+"stk": 13528,
+"lib": "expand",
+"price": 0.0013,
+"desc": "-55\u2103~+155\u2103 50V 62.5mW 909\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C106206": {
+"mpn": "CC0402KRX7R9BB331",
+"mfr": "YAGEO",
+"pkg": "0402",
+"stk": 916999,
+"lib": "expand",
+"price": 0.0016,
+"desc": "330pF 50V X7R \u00b110% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C106861": {
+"mpn": "CC0402KRX7R9BB222",
+"mfr": "YAGEO",
+"pkg": "0402",
+"stk": 1118479,
+"lib": "expand",
+"price": 0.0017,
+"desc": "2.2nF 50V X7R \u00b110% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C11476": {
+"mpn": "0402WGF1872TCE",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "0402",
+"stk": 127432,
+"lib": "expand",
+"price": 0.0015,
+"desc": "-55\u2103~+155\u2103 18.7k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C11702": {
+"mpn": "0402WGF1001TCE",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "0402",
+"stk": 20888078,
+"lib": "base",
+"price": 0.001,
+"desc": "-55\u2103~+155\u2103 1k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C123790": {
+"mpn": "SMF6.0A",
+"mfr": "MDD(Microdiode Semiconductor)",
+"pkg": "SOD-123FL",
+"stk": 68172,
+"lib": "expand",
+"price": 0.0359,
+"desc": "-55\u2103~+150\u2103 10.3V 19.4A@10/1000us 200W@10/1000us 400uA 6V 7.37V TVS Unidirectional SOD-123FL ESD and Surge Prot"
+},
+"C125098": {
+"mpn": "LTST-C191KGKT",
+"mfr": "Lite-On",
+"pkg": "0603",
+"stk": 55911,
+"lib": "expand",
+"price": 0.0198,
+"desc": "-55\u2103~+85\u2103 130\u00b0 20mA 2V 35mcd 567.5nm~576.5nm 574nm 75mW Discrete Diode Water Clear Yellow Green 0603 LED Indic"
+},
+"C13740": {
+"mpn": "X322525MSB4SI",
+"mfr": "YXC Crystal Oscillators",
+"pkg": "SMD3225-4P",
+"stk": 260289,
+"lib": "expand",
+"price": 0.0942,
+"desc": "-40\u2103~+85\u2103 20pF 25MHz 50\u03a9 Crystal Oscillator \u00b110ppm \u00b120ppm SMD3225-4P Crystals ROHS"
+},
+"C137969": {
+"mpn": "RC0402FR-0749K9L",
+"mfr": "YAGEO",
+"pkg": "0402",
+"stk": 648169,
+"lib": "expand",
+"price": 0.001,
+"desc": "-55\u2103~+155\u2103 49.9k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C138057": {
+"mpn": "RC0402FR-0713KL",
+"mfr": "YAGEO",
+"pkg": "0402",
+"stk": 514434,
+"lib": "expand",
+"price": 0.0015,
+"desc": "-55\u2103~+155\u2103 13k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C138714": {
+"mpn": "TPD4E05U06DQAR",
+"mfr": "Texas Instruments",
+"pkg": "USON-10(1x2.5)",
+"stk": 50544,
+"lib": "expand",
+"price": 0.0989,
+"desc": "-40\u2103~+125\u2103 0.5pF 10nA 14V 2.5A@8/20us 40W@8/20us 5.5V 6.5V ESD Four channels IEC 61000-4-2\u3001IEC 61000-4-5\u3001IEC 6"
+},
+"C1511768": {
+"mpn": "AP22653AW6-7",
+"mfr": "Diodes Incorporated",
+"pkg": "SOT-26",
+"stk": 18345,
+"lib": "expand",
+"price": 0.1972,
+"desc": "-40\u2103~+85\u2103 1 2.1A 3V~5.5V 65m\u03a9 Active High High Side Switch Short-Circuit  Protection(SCP)\u3001Undervoltage Protect"
+},
+"C15195": {
+"mpn": "CL05B103KB5NNNC",
+"mfr": "Samsung Electro-Mechanics",
+"pkg": "0402",
+"stk": 4503981,
+"lib": "base",
+"price": 0.0036,
+"desc": "10nF 50V X7R \u00b110% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C1525": {
+"mpn": "CL05B104KO5NNNC",
+"mfr": "Samsung Electro-Mechanics",
+"pkg": "0402",
+"stk": 28183435,
+"lib": "base",
+"price": 0.0022,
+"desc": "100nF 16V X7R \u00b110% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C1530": {
+"mpn": "0402B221K500NT",
+"mfr": "FH (Guangdong Fenghua Advanced Tech)",
+"pkg": "0402",
+"stk": 797595,
+"lib": "base",
+"price": 0.0023,
+"desc": "220pF 50V X7R \u00b110% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C1532": {
+"mpn": "0402B223K500NT",
+"mfr": "FH (Guangdong Fenghua Advanced Tech)",
+"pkg": "0402",
+"stk": 509463,
+"lib": "base",
+"price": 0.0026,
+"desc": "22nF 50V X7R \u00b110% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C1562": {
+"mpn": "0402CG330J500NT",
+"mfr": "FH (Guangdong Fenghua Advanced Tech)",
+"pkg": "0402",
+"stk": 2335517,
+"lib": "base",
+"price": 0.0016,
+"desc": "33pF 50V C0G \u00b15% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C157357": {
+"mpn": "GL3224-OIY04",
+"mfr": "Genesys Logic",
+"pkg": "QFN-32-EP(5x5)",
+"stk": 3262,
+"lib": "expand",
+"price": 1.4086,
+"desc": "120mA 4.75V~5.25V 5Gbps 850uA USB 2.0\u3001USB 3.1 QFN-32-EP(5x5) USB Converters ROHS"
+},
+"C15849": {
+"mpn": "CL10A105KB8NNNC",
+"mfr": "Samsung Electro-Mechanics",
+"pkg": "0603",
+"stk": 12403620,
+"lib": "base",
+"price": 0.0087,
+"desc": "1uF 50V X5R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C163478": {
+"mpn": "RC0402FR-0722K1L",
+"mfr": "YAGEO",
+"pkg": "0402",
+"stk": 900909,
+"lib": "expand",
+"price": 0.001,
+"desc": "-55\u2103~+155\u2103 22.1k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C1705": {
+"mpn": "CL10A475KP8NNNC",
+"mfr": "Samsung Electro-Mechanics",
+"pkg": "0603",
+"stk": 718570,
+"lib": "expand",
+"price": 0.0081,
+"desc": "10V 4.7uF X5R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C173429": {
+"mpn": "BZT52C12",
+"mfr": "MDD(Microdiode Semiconductor)",
+"pkg": "SOD-123",
+"stk": 182367,
+"lib": "expand",
+"price": 0.0162,
+"desc": "1 Independent 100nA@9V 11.4V~12.6V 12V 35\u03a9 500mW SOD-123 Zener Diodes ROHS"
+},
+"C17700167": {
+"mpn": "MWSA0804S-4R7MT",
+"mfr": "Sunlord",
+"pkg": "SMD,8.8x8.2mm",
+"stk": 548,
+"lib": "expand",
+"price": 0.2713,
+"desc": "11.5A 26.5m\u03a9 4.7uH 9.5A Molded Inductor \u00b120% SMD,8.8x8.2mm Molding Power Inductors ROHS"
+},
+"C178995": {
+"mpn": "0453010.MR",
+"mfr": "Littelfuse",
+"pkg": "2410",
+"stk": 2506,
+"lib": "expand",
+"price": 0.2476,
+"desc": "-55\u2103~+125\u2103 10A 125V 125V 2.5mm 26.46 35A\u300150A 6.1mm Surface Mount Fuse 2410 Disposable fuses ROHS"
+},
+"C17948": {
+"mpn": "1206W4F2201T5E",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "1206",
+"stk": 165776,
+"lib": "expand",
+"price": 0.0046,
+"desc": "-55\u2103~+155\u2103 2.2k\u03a9 200V 250mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 1206 Chip Resistor - Surface Mount ROHS"
+},
+"C188070": {
+"mpn": "RLM12FTCMR010",
+"mfr": "TA-I Tech",
+"pkg": "1206",
+"stk": 287843,
+"lib": "expand",
+"price": 0.0404,
+"desc": "10m\u03a9 1W Current Sense Resistor SMD \u00b11% \u00b1100ppm/\u2103 1206 Current Sense Resistors / Shunt Resistors ROHS"
+},
+"C19702": {
+"mpn": "CL10A106KP8NNNC",
+"mfr": "Samsung Electro-Mechanics",
+"pkg": "0603",
+"stk": 8209474,
+"lib": "base",
+"price": 0.015,
+"desc": "10V 10uF X5R \u00b110% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C212682": {
+"mpn": "T520B157M006ATE035",
+"mfr": "KEMET",
+"pkg": "CASE-B-3528-21(mm)",
+"stk": 12828,
+"lib": "expand",
+"price": 0.4885,
+"desc": "-55\u2103~+125\u2103 150uF 35m\u03a9@100kHz 6.3V \u00b120% CASE-B-3528-21(mm) Tantalum Capacitors ROHS"
+},
+"C2155924": {
+"mpn": "HD3SS3220RNHT",
+"mfr": "Texas Instruments",
+"pkg": "WQFN-30-EP(2.5x4.5)",
+"stk": 137,
+"lib": "expand",
+"price": 3.0678,
+"desc": "-40\u2103~+85\u2103 2 8\u03a9 Active High\u3001Active Low Overcurrent Protection WQFN-30-EP(2.5x4.5) Analog Switches, Multiplexers"
+},
+"C2286": {
+"mpn": "KT-0603R",
+"mfr": "Hubei KENTO Elec",
+"pkg": "0603",
+"stk": 9371280,
+"lib": "base",
+"price": 0.0076,
+"desc": "-40\u2103~+85\u2103 1.6mm x 0.8mm square LED 1.8V~2.4V 120\u00b0 20mA 300mcd 40mW 615nm~630nm 645nm Discrete Diode Red Water "
+},
+"C2287": {
+"mpn": "KT-0603Y",
+"mfr": "Hubei KENTO Elec",
+"pkg": "0603",
+"stk": 121713,
+"lib": "expand",
+"price": 0.0106,
+"desc": "-40\u2103~+85\u2103 120\u00b0 175mcd 2.4V 40mW 584nm~594nm 596nm Discrete Diode Water Clear Yellow 0603 LED Indication - Disc"
+},
+"C25130": {
+"mpn": "0402WGF6800TCE",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "0402",
+"stk": 661822,
+"lib": "expand",
+"price": 0.001,
+"desc": "-55\u2103~+155\u2103 50V 62.5mW 680\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C25741": {
+"mpn": "0402WGF1003TCE",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "0402",
+"stk": 11580499,
+"lib": "base",
+"price": 0.0009,
+"desc": "-55\u2103~+155\u2103 100k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C25744": {
+"mpn": "0402WGF1002TCE",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "0402",
+"stk": 34792048,
+"lib": "base",
+"price": 0.0009,
+"desc": "-55\u2103~+155\u2103 10k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C25752": {
+"mpn": "0402WGF1202TCE",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "0402",
+"stk": 910358,
+"lib": "base",
+"price": 0.0009,
+"desc": "-55\u2103~+155\u2103 12k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C25756": {
+"mpn": "0402WGF1502TCE",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "0402",
+"stk": 1249270,
+"lib": "base",
+"price": 0.0011,
+"desc": "-55\u2103~+155\u2103 15k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C25764": {
+"mpn": "0402WGF2003TCE",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "0402",
+"stk": 2470504,
+"lib": "base",
+"price": 0.0013,
+"desc": "-55\u2103~+155\u2103 200k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C25765": {
+"mpn": "0402WGF2002TCE",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "0402",
+"stk": 2932501,
+"lib": "base",
+"price": 0.0009,
+"desc": "-55\u2103~+155\u2103 20k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C25900": {
+"mpn": "0402WGF4701TCE",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "0402",
+"stk": 14438834,
+"lib": "base",
+"price": 0.0012,
+"desc": "-55\u2103~+155\u2103 4.7k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C25918": {
+"mpn": "0402WGF7501TCE",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "0402",
+"stk": 732490,
+"lib": "expand",
+"price": 0.002,
+"desc": "-55\u2103~+155\u2103 50V 62.5mW 7.5k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C26995": {
+"mpn": "0402WGF1783TCE",
+"mfr": "UNI-ROYAL(Uniroyal Elec)",
+"pkg": "0402",
+"stk": 15104,
+"lib": "expand",
+"price": 0.0006,
+"desc": "-55\u2103~+155\u2103 178k\u03a9 50V 62.5mW Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C279948": {
+"mpn": "SWPA4030S2R2NT",
+"mfr": "Sunlord",
+"pkg": "SMD,4x4mm",
+"stk": 14481,
+"lib": "expand",
+"price": 0.0553,
+"desc": "2.2uH 2.95A 30m\u03a9 5.8A \u00b130% SMD,4x4mm Power Inductors ROHS"
+},
+"C2842376": {
+"mpn": "SMDJ24A",
+"mfr": "BORN",
+"pkg": "SMC(DO-214AB)",
+"stk": 2159,
+"lib": "expand",
+"price": 0.2482,
+"desc": "-55\u2103~+150\u2103 24V 26.7V 2uA 38.9V 3kW 77.1A TVS Unidirectional SMC(DO-214AB) ESD and Surge Protection (TVS/ESD) R"
+},
+"C2847904": {
+"mpn": "STM32G0B1CBT6",
+"mfr": "STMicroelectronics",
+"pkg": "LQFP-48(7x7)",
+"stk": 1637,
+"lib": "expand",
+"price": 6.9628,
+"desc": "-40\u2103~+85\u2103 1.7V~3.6V 128KB 144KB 32 Bit 44 64MHz ARM Cortex-M0+ Built-in+External FLASH LQFP-48(7x7) Microcontr"
+},
+"C2876380": {
+"mpn": "TPD6S300ARUKR",
+"mfr": "Texas Instruments",
+"pkg": "WQFN-20-EP(3x3)",
+"stk": 2589,
+"lib": "expand",
+"price": 1.5698,
+"desc": "-40\u2103~+85\u2103 0.8mm 2.7V~4.5V 392m\u03a9 3mm 3mm 4\u30016 Integrated FET Surface Mount WQFN-20-EP(3x3) Surge Protection Devi"
+},
+"C2880619": {
+"mpn": "U231-091N-4BLRA00-F",
+"mfr": "XKB Connection",
+"pkg": "SMD",
+"stk": 1286,
+"lib": "expand",
+"price": 0.3031,
+"desc": "-40\u2103~+85\u2103 1 1.8A 14.2mm 30V 9P Female Surface Mount, Right Angle Type-A SMD USB Connectors ROHS"
+},
+"C29266": {
+"mpn": "CL05A105KO5NNNC",
+"mfr": "Samsung Electro-Mechanics",
+"pkg": "0402",
+"stk": 971577,
+"lib": "expand",
+"price": 0.0029,
+"desc": "16V 1uF X5R \u00b110% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C307331": {
+"mpn": "CL05B104KB54PNC",
+"mfr": "Samsung Electro-Mechanics",
+"pkg": "0402",
+"stk": 22500536,
+"lib": "base",
+"price": 0.0085,
+"desc": "100nF 50V X7R \u00b110% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C3662799": {
+"mpn": "TPS259470ARPWR",
+"mfr": "Texas Instruments",
+"pkg": "QFN-10(2x2)",
+"stk": 7358,
+"lib": "expand",
+"price": 1.4672,
+"desc": "-40\u2103~+125\u2103 1 1mm 2.7V~23V 28.3m\u03a9 2mm 2mm 500mA~6A Integrated FET Overcurrent Protection\u3001Short-Circuit  Protect"
+},
+"C398365": {
+"mpn": "TLV62569PDDCR",
+"mfr": "Texas Instruments",
+"pkg": "SOT-23-THIN-6",
+"stk": 5040,
+"lib": "expand",
+"price": 0.2142,
+"desc": "-40\u2103~+125\u2103@(TJ) 1 1.5MHz 2.5V~5.5V 2A 600mV~5.5V Adjustable Buck Buck Built-in Yes SOT-23-THIN-6 DC-DC Convert"
+},
+"C400894": {
+"mpn": "AOD4185",
+"mfr": "Alpha & Omega Semicon",
+"pkg": "TO-252(DPAK)",
+"stk": 27123,
+"lib": "expand",
+"price": 0.3661,
+"desc": "-55\u2103~+175\u2103 1 P-Channel 15m\u03a9@10V 190pF 2.55nF 280pF 3V 40A 40V 55nC@10V 62.5W P-Channel TO-252(DPAK) MOSFETs RO"
+},
+"C41376037": {
+"mpn": "HX PZ1.27-2x5P TP",
+"mfr": "hanxia",
+"pkg": "SMD,P=1.27mm",
+"stk": 33279,
+"lib": "expand",
+"price": 0.0973,
+"desc": "-40\u2103~+105\u2103 1.27mm 1.27mm 10P 1A 1mm 2 2x5P 4mm 500V Black Brass Gold Square pin Surface Mount,Vertical SMD,P=1"
+},
+"C416566": {
+"mpn": "ERJ2RKF6492X",
+"mfr": "PANASONIC",
+"pkg": "0402",
+"stk": 59956,
+"lib": "expand",
+"price": 0.0057,
+"desc": "-55\u2103~+155\u2103 100mW 64.9k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0402 Chip Resistor - Surface Mount ROHS"
+},
+"C42400188": {
+"mpn": "ESTVS2200DRVR",
+"mfr": "ElecSuper",
+"pkg": "DFN-6-EP(2x2)",
+"stk": 7083,
+"lib": "expand",
+"price": 0.2209,
+"desc": "-40\u2103~+125\u2103 115pF 22V 25.8V 28.6V 2kW@8/20us 500pA 70A@8/20us IEC 61000-4-2\u3001IEC 61000-4-5\u3001IEC 61000-4-4 Single-"
+},
+"C506790": {
+"mpn": "DM1AA-SF-PEJ(82)",
+"mfr": "HRS(Hirose)",
+"pkg": "SMD",
+"stk": 296,
+"lib": "expand",
+"price": 4.333,
+"desc": "-25\u2103~+85\u2103 2.9mm Connector and Ejector Push-Push Standard SD Card With Locating Pins Yes SMD SD Card / Memory C"
+},
+"C5119948": {
+"mpn": "12401610E4#2A",
+"mfr": "Amphenol ICC",
+"pkg": "SMD",
+"stk": 3816,
+"lib": "expand",
+"price": 1.345,
+"desc": "1 24P Black Female Surface Mount, Right Angle Type-C USB 3.2 SMD USB Connectors ROHS"
+},
+"C5199087": {
+"mpn": "PM101M035E077PTR",
+"mfr": "Capxon International Elec",
+"pkg": "SMD,D6.3xL7.7mm",
+"stk": 36092,
+"lib": "expand",
+"price": 0.3972,
+"desc": "-20%~+20% -55\u2103~+105\u2103 100mA@120kHz 100uF 35V 50m\u03a9@100kHz 6.3mm 7.7mm Polarized SMD,D6.3xL7.7mm Polymer Aluminum"
+},
+"C544517": {
+"mpn": "HD3SS3212IRKSR",
+"mfr": "Texas Instruments",
+"pkg": "DHVQFN-20-EP(2.5x4.5)",
+"stk": 5898,
+"lib": "expand",
+"price": 1.8759,
+"desc": "-40\u2103~+85\u2103 2/4 20uA 3V~3.6V 80ps Single Supply DHVQFN-20-EP(2.5x4.5) Signal Switches, Multiplexers, Decoders RO"
+},
+"C5448922": {
+"mpn": "TCC1206X5R226K250HT",
+"mfr": "CCTC",
+"pkg": "1206",
+"stk": 76525,
+"lib": "expand",
+"price": 0.1306,
+"desc": "22uF 25V X5R \u00b110% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C5448950": {
+"mpn": "TCC1206X5R476M100HT",
+"mfr": "CCTC",
+"pkg": "1206",
+"stk": 300383,
+"lib": "expand",
+"price": 0.1402,
+"desc": "10V 47uF X5R \u00b120% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C5449000": {
+"mpn": "TCC1206X7R106K500HT",
+"mfr": "CCTC",
+"pkg": "1206",
+"stk": 194756,
+"lib": "expand",
+"price": 0.0859,
+"desc": "10uF 50V X7R \u00b110% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C55266": {
+"mpn": "TPS2553DBVR",
+"mfr": "Texas Instruments",
+"pkg": "SOT-23-6",
+"stk": 7698,
+"lib": "expand",
+"price": 0.5374,
+"desc": "-40\u2103~+150\u2103 1 1.5A 2.5V~6.5V 85m\u03a9 Active High High Side Switch \u8fc7\u538b\u4fdd\u62a4\u3001\u8f6f\u542f\u52a8\u3001\u6b20\u538b\u9501\u5b9a\u3001\u53cd\u5411\u7535\u538b\u4fdd\u62a4\u3001\u96c6\u6210\u7535\u8377\u6cf5\u3001Overcurrent Protectio"
+},
+"C55585693": {
+"mpn": "RI0603L9003FT",
+"mfr": "Guangdong Hottech",
+"pkg": "0603",
+"stk": 42476,
+"lib": "expand",
+"price": 0.0017,
+"desc": "-55\u2103~+155\u2103 100mW 75V 900k\u03a9 Thick Film Resistor \u00b11% \u00b1100ppm/\u2103 0603 Chip Resistor - Surface Mount ROHS"
+},
+"C5942077": {
+"mpn": "TPS55289RYQR",
+"mfr": "Texas Instruments",
+"pkg": "VQFN-HR-21(3x5)",
+"stk": 3021,
+"lib": "expand",
+"price": 6.0802,
+"desc": "-40\u2103~+125\u2103@(TJ) 1 200kHz~2.2MHz 3V~30V 800mV~22V 860uA 8A Adjustable Buck-Boost Buck-Boost Built-in Light load"
+},
+"C59461": {
+"mpn": "CL10A226MQ8NRNC",
+"mfr": "Samsung Electro-Mechanics",
+"pkg": "0603",
+"stk": 3041014,
+"lib": "base",
+"price": 0.0219,
+"desc": "22uF 6.3V X5R \u00b120% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+},
+"C633621": {
+"mpn": "USB5744-I/2G",
+"mfr": "Microchip Tech",
+"pkg": "HVQFN-56-EP(7x7)",
+"stk": 359,
+"lib": "expand",
+"price": 4.8866,
+"desc": "0\u2103~+70\u2103 1.2V\u30013.3V 5Gbps Hub USB 2.0\u3001USB 3.2 HVQFN-56-EP(7x7) USB HUB Controllers ROHS"
+},
+"C6890985": {
+"mpn": "LMR51450SDRRR",
+"mfr": "Texas Instruments",
+"pkg": "WSON-12(3x3)",
+"stk": 17324,
+"lib": "expand",
+"price": 1.0047,
+"desc": "-40\u2103~+150\u2103@(TJ) 1 1.1MHz 25uA 4V~36V 5A 800mV~28V Adjustable Buck Buck Built-in Yes WSON-12(3x3) DC-DC Convert"
+},
+"C7433305": {
+"mpn": "DC-005R-8A-2.5",
+"mfr": "XKB Connection",
+"pkg": "Plugin",
+"stk": 208,
+"lib": "expand",
+"price": 0.5895,
+"desc": "11mm 14.4mm 30V 6.4mm 8A 9mm DC Power Jack Right Angle Plugin DC Power Connectors ROHS"
+},
+"C7519": {
+"mpn": "USBLC6-2SC6",
+"mfr": "STMicroelectronics",
+"pkg": "SOT-23-6L",
+"stk": 38204,
+"lib": "expand",
+"price": 0.1614,
+"desc": "-40\u2103~+125\u2103 150nA 17V 2 3.5pF 5.25V 5A 6V ESD IEC 61000-4-2 Unidirectional SOT-23-6L ESD and Surge Protection ("
+},
+"C82045": {
+"mpn": "BSS138LT1G",
+"mfr": "onsemi",
+"pkg": "SOT-23",
+"stk": 258146,
+"lib": "expand",
+"price": 0.0346,
+"desc": "-55\u2103~+150\u2103 1 N-channel 200mA 225mW 5.6\u03a9@2.75V 500mV 50V 50pF 5pF SOT-23 MOSFETs ROHS"
+}
+}

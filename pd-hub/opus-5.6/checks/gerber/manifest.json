@@ -1,0 +1,31 @@
+{
+ "name": "KiCad, USB-C PD hub, Claude Opus 5.6",
+ "root": "../../boards/opus-5.6_kicad/output/gerber",
+ "copper": {
+  "L1": "usb_pd_hub-F_Cu.gtl",
+  "L2": "usb_pd_hub-In1_Cu.g1",
+  "L3": "usb_pd_hub-In2_Cu.g2",
+  "L4": "usb_pd_hub-B_Cu.gbl"
+ },
+ "plated_drills": [
+  "usb_pd_hub-PTH.drl"
+ ],
+ "nonplated_drills": [
+  "usb_pd_hub-NPTH.drl"
+ ],
+ "profile": "usb_pd_hub-Edge_Cuts.gm1",
+ "mask": {
+  "top": "usb_pd_hub-F_Mask.gts",
+  "bottom": "usb_pd_hub-B_Mask.gbs"
+ },
+ "paste": {
+  "top": "usb_pd_hub-F_Paste.gtp",
+  "bottom": "usb_pd_hub-B_Paste.gbp"
+ },
+ "netlist": "netlists/opus-5.6.json",
+ "special_handling": [
+  "Gerbers unzipped from the delivered output/gerber_drill.zip (identical to output/gerber/).",
+  "KiCad Y negated to match its Gerber export.",
+  "Gerbers use the board's drill/place origin (50, 130): the pad list is shifted by (-50, +130) mm to match."
+ ]
+}
