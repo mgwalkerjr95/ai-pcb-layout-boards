@@ -40,6 +40,12 @@ difference can be chance. Parts count the four mounting holes. Cost is tokens at
 - **Astra at max effort is a closer match on price.** That run ([efforts](../efforts/RESULTS.md)) took 53.9 min and $23.69, its worst pair is
   0.02 mm off and it met every JLCPCB limit checked. Opus 5.6 was not run at max.
 
+Astra at max effort beside Opus 5.6 at high effort, at about the same cost:
+
+![The 5 Gb/s pairs, Astra max and Opus high](pictures/12_fast_astra_max.png)
+
+![Power, Astra max and Opus high](pictures/13_power_astra_max.png)
+
 ## Where the time went
 
 | Minutes | Whole run | Model working | Waiting for its commands |
