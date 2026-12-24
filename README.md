@@ -26,9 +26,11 @@ third board made in tscircuit, not KiCad, and two tests that start from a prompt
 - **`pd-hub/opus-5.6/`**: the same hub prompt in KiCad by Claude Opus 5.6 at high effort. 1 board, compared with Astra's.
 - **`pd-hub/sub-agents/`**: the same hub prompt in KiCad by an Astra 6.3 lead with five Astra 6.3 sub-agents, all at high effort.
   1 board, compared with one Astra agent at high and at max.
+- **`pd-hub/opus-team/`**: the same hub prompt in KiCad by Claude Opus 5.6 leading five Claude Sonnet 5.6 sub-agents, all at high effort.
+  Stopped unfinished at 8 hours. The board it delivered and the later one it never exported, compared with Opus alone.
 
 Every layout in the first five passes its board's judge with 0 DRC violations and 0 unconnected items. Passing the
-judge does not prove a board works. The three boards of `nvme/prompt-start/`, the two of `pd-hub/`, the four of `pd-hub/efforts/`, the one of `pd-hub/opus-5.6/` and the one of `pd-hub/sub-agents/` have no starting
+judge does not prove a board works. The three boards of `nvme/prompt-start/`, the two of `pd-hub/`, the four of `pd-hub/efforts/`, the one of `pd-hub/opus-5.6/`, the one of `pd-hub/sub-agents/` and the two of `pd-hub/opus-team/` have no starting
 kit to be judged against; they were checked from their Gerber files (see below).
 
 ## What is in each folder
@@ -259,6 +261,18 @@ high effort. One run each. The serious faults are from one AI review of each cir
 The effort table above counts fewer serious faults for high and max. Another model wrote those reviews, so the two sets do not
 compare. None of the three boards has been built. `pd-hub/sub-agents/RESULTS.md` has the pictures, the split of the work, the checks and the three reviews.
 
+## The same hub by Opus 5.6 alone, or leading five Sonnet 5.6 agents
+
+The prompt with the same added line, given to Claude Opus 5.6 with sub-agents set to Claude Sonnet 5.6. All at high effort, one run each.
+
+| Run | Time | Cost (estimate) | Parts | Vias | Opens / shorts | JLCPCB limits not met | Worst 5 Gb/s pair mismatch |
+|---|---|---|---|---|---|---|---|
+| [Opus and five Sonnets](pd-hub/opus-team/boards/opus-5.6_sonnet-5.6_kicad_team) | stopped at 480 min, unfinished | about $85 | 379 | 1,430 | 0 / 0 | 3 | 0.09 mm |
+| [Opus alone](pd-hub/opus-5.6/boards/opus-5.6_kicad) | 210.4 min | $25.79 | 329 | 1,394 | 0 / 0 | 2 | 0.17 mm |
+
+**Do not order the team's delivered board.** It is an earlier version with three layout faults, which the run then fixed on a board it never
+exported. Both are in `pd-hub/opus-team/`, and its `RESULTS.md` explains the faults. Neither run's board has been built.
+
 ## How the boards were judged
 
 The scripts are in each board's `start/judge/` and need Python 3 and KiCad 10.0 (`kicad-cli`).
@@ -298,5 +312,5 @@ python3 ../../start/judge/score.py --kicad iox32.kicad_pcb
 ## What is not here
 
 Only the boards, the starting kit, the judge and the agents' reports are in this repository. The agents' own
-scripts, the session logs and the time-lapse recordings are not. `nvme/prompt-start/`, `pd-hub/`, `pd-hub/efforts/`, `pd-hub/opus-5.6/` and `pd-hub/sub-agents/` are
+scripts, the session logs and the time-lapse recordings are not. `nvme/prompt-start/`, `pd-hub/`, `pd-hub/efforts/`, `pd-hub/opus-5.6/`, `pd-hub/sub-agents/` and `pd-hub/opus-team/` are
 the exceptions for scripts: there the agents' scripts are how the boards were written, so they are included.

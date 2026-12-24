@@ -1,0 +1,1322 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "680d0043-67b1-57ff-a653-aaa6d8b9ed2e")
+	(paper "A3")
+	(title_block
+		(title "USB-C PD hub, 2x PD 45 W + 2x USB-A CDP + SD")
+		(date "2026-12-23")
+		(rev "A")
+		(company "USB-C PD hub")
+	)
+	(lib_symbols)
+	(polyline
+		(pts
+			(xy 221.23 59.82) (xy 223.52 60.96) (xy 221.23 62.1)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 30 130 50 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "09472453-28cb-5f1f-9101-9b597595266b")
+	)
+	(polyline
+		(pts
+			(xy 269.24 218.44) (xy 284.48 218.44) (xy 284.48 198.12) (xy 299.72 198.12)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 30 70 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0abd6b82-c14f-5e10-8dea-e5db8e2fa03b")
+	)
+	(polyline
+		(pts
+			(xy 124.71 146.18) (xy 127 147.32) (xy 124.71 148.46)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 190 40 30 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1506f0e2-a3b1-5cfd-8b8f-bdccaba84c3c")
+	)
+	(polyline
+		(pts
+			(xy 167.64 208.28) (xy 167.64 193.04) (xy 198.12 193.04) (xy 198.12 132.08) (xy 259.08 132.08) (xy 259.08 121.92)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 30 70 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "26e0dd0a-bbe7-5a1a-91cf-0cc3a221455c")
+	)
+	(polyline
+		(pts
+			(xy 198.12 132.08) (xy 198.12 76.2) (xy 259.08 76.2) (xy 259.08 71.12)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 30 70 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2dc41603-f010-590b-ab74-efb849845559")
+	)
+	(polyline
+		(pts
+			(xy 124.71 95.38) (xy 127 96.52) (xy 124.71 97.66)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 190 40 30 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "38291a32-eca9-57a1-b703-adbf881262c5")
+	)
+	(polyline
+		(pts
+			(xy 187.96 147.32) (xy 208.28 147.32) (xy 208.28 60.96) (xy 223.52 60.96)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 30 130 50 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3f5a6eb6-79ae-5fee-aea3-bf95cff37435")
+	)
+	(polyline
+		(pts
+			(xy 111.76 45.72) (xy 111.76 96.52) (xy 127 96.52)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 190 40 30 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4543e911-10e5-5764-8076-7124b83f0f3c")
+	)
+	(polyline
+		(pts
+			(xy 297.43 235.08) (xy 299.72 236.22) (xy 297.43 237.36)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 30 70 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "45b6dd37-a05f-528a-b0e4-578ceaf02cf0")
+	)
+	(polyline
+		(pts
+			(xy 221.23 44.58) (xy 223.52 45.72) (xy 221.23 46.86)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 190 40 30 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "50e519d8-6fe2-5e44-8404-9f7d9f09da6b")
+	)
+	(polyline
+		(pts
+			(xy 114.55 224.92) (xy 116.84 226.06) (xy 114.55 227.2)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 30 70 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "66c4a3b9-cf14-50ae-8dad-fea1b68c439c")
+	)
+	(polyline
+		(pts
+			(xy 269.24 233.68) (xy 284.48 233.68) (xy 284.48 236.22) (xy 299.72 236.22)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 30 70 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "729fd0bb-7e41-5f33-afb4-277a624e497e")
+	)
+	(polyline
+		(pts
+			(xy 205.99 224.92) (xy 208.28 226.06) (xy 205.99 227.2)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 30 70 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "75fa7581-54f0-5f7b-aeaf-a936fdc61126")
+	)
+	(polyline
+		(pts
+			(xy 238.76 172.72) (xy 332.74 172.72) (xy 332.74 182.88)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 30 130 50 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "78b217b3-940f-5309-a9c4-18f0dd1cfce7")
+	)
+	(polyline
+		(pts
+			(xy 237.62 205.99) (xy 238.76 208.28) (xy 239.9 205.99)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 30 130 50 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "92348bdb-0a36-5f8e-82ba-436cb6789e12")
+	)
+	(polyline
+		(pts
+			(xy 187.96 162.56) (xy 238.76 162.56) (xy 238.76 208.28)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 30 130 50 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "9592d9e8-afbf-541e-b331-0dd71921a73d")
+	)
+	(polyline
+		(pts
+			(xy 158.62 114.05) (xy 157.48 111.76) (xy 156.34 114.05)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 30 130 50 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "98c707c8-425b-57c8-90fa-3dfde6453dc3")
+	)
+	(polyline
+		(pts
+			(xy 124.71 44.58) (xy 127 45.72) (xy 124.71 46.86)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 190 40 30 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "992ac91e-1eb4-5436-b7cf-a0196699110e")
+	)
+	(polyline
+		(pts
+			(xy 221.23 110.62) (xy 223.52 111.76) (xy 221.23 112.9)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 30 130 50 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a0c7b624-2ff2-5cff-876d-f322a0e6bc68")
+	)
+	(polyline
+		(pts
+			(xy 221.23 95.38) (xy 223.52 96.52) (xy 221.23 97.66)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 190 40 30 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b652a170-5294-5721-b58a-a421de64ce8c")
+	)
+	(polyline
+		(pts
+			(xy 331.6 180.59) (xy 332.74 182.88) (xy 333.88 180.59)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 30 130 50 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b8ec84ed-48f4-5a2d-a76d-2a515b49c2cb")
+	)
+	(polyline
+		(pts
+			(xy 96.52 119.38) (xy 111.76 119.38) (xy 111.76 147.32) (xy 127 147.32)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 190 40 30 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c5e3c5af-e68c-5124-9d42-cc5ba7db8923")
+	)
+	(polyline
+		(pts
+			(xy 297.43 196.98) (xy 299.72 198.12) (xy 297.43 199.26)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 30 70 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d82c303e-9c2b-5a54-b450-247587cf2314")
+	)
+	(polyline
+		(pts
+			(xy 59.82 99.31) (xy 60.96 101.6) (xy 62.1 99.31)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 190 40 30 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e5b0423c-de8a-5d1e-8cda-859881ffa0ac")
+	)
+	(polyline
+		(pts
+			(xy 260.22 73.41) (xy 259.08 71.12) (xy 257.94 73.41)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 30 70 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f3a3e56a-bdee-5fa7-82f3-79692c69c3ee")
+	)
+	(polyline
+		(pts
+			(xy 260.22 124.21) (xy 259.08 121.92) (xy 257.94 124.21)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 30 70 190 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f748e3f6-987b-5266-aa19-aa71b12e0614")
+	)
+	(text "Hub 1 (USB5744): host -> C1, C2, hub 2"
+		(exclude_from_sim no)
+		(at 119.38 211.84 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "0cff7653-4793-54da-b594-6b3691e27239")
+	)
+	(text "Each box is a sheet (double-click). Nets cross sheets by global labels; the arrows are a guide only. Red: power, blue: USB data, green: control."
+		(exclude_from_sim no)
+		(at 25.4 21.84 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "16b4ad3d-5cb8-5a8f-a019-d3083fa509ea")
+	)
+	(text "UCPD CC1/CC2, I2C1, VCONN enables,\nmux SEL/OE, current + VBUS sense"
+		(exclude_from_sim no)
+		(at 212.09 142.24 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 30 130 50 1)
+			)
+			(justify left top)
+		)
+		(uuid "2baa2bb7-b071-5991-a1ba-f10a0bd6cf39")
+	)
+	(text "USB-A ports 1 and 2 (USB 3.0, BC1.2 CDP)"
+		(exclude_from_sim no)
+		(at 302.26 186.44 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "2c29a561-c5db-57ad-85fe-89188564d15a")
+	)
+	(text "+24V"
+		(exclude_from_sim no)
+		(at 99.06 41.15 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 190 40 30 1)
+			)
+			(justify left top)
+		)
+		(uuid "3cade309-05c3-51b1-af7e-d98cf711dabf")
+	)
+	(text "SD card reader (GL3224, USB 3 device on hub 2\nport 4)"
+		(exclude_from_sim no)
+		(at 302.26 224.54 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "40d0ff24-77d7-5d16-8f1c-a61d43fb50af")
+	)
+	(text "Hub 2 (USB5744): USB-A 1, USB-A 2, card\nreader"
+		(exclude_from_sim no)
+		(at 210.82 211.84 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "477448ea-c347-5200-bef8-cecdf7b63c71")
+	)
+	(text "TPS55289 buck-boost 2: VPD2, I2C 0x75"
+		(exclude_from_sim no)
+		(at 129.54 84.84 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "502c9418-4460-5490-86c1-81fe04405ccf")
+	)
+	(text "+3V3"
+		(exclude_from_sim no)
+		(at 99.06 114.81 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 190 40 30 1)
+			)
+			(justify left top)
+		)
+		(uuid "5ff735f0-d6e9-5692-bdac-00434afe915a")
+	)
+	(text "TPS55289 buck-boost 1: VPD1, I2C 0x74"
+		(exclude_from_sim no)
+		(at 129.54 39.12 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "6adad7ce-e1be-58e6-a276-5daf7f6cd09c")
+	)
+	(text "24 V input protection and 5 V / 5 A buck"
+		(exclude_from_sim no)
+		(at 27.94 39.12 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "771db290-097b-532d-b171-2e668cbb9e9a")
+	)
+	(text "USB-C PD hub: 24 V 6 A in, 2x USB-C PD 45 W, 2x USB-A 5 V 1.5 A CDP, SD card, 5 Gb/s"
+		(exclude_from_sim no)
+		(at 25.4 12.7 0)
+		(effects
+			(font
+				(size 3.2 3.2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "779cb118-65d6-55c2-8a09-bc4cc7578501")
+	)
+	(text "+5V, +24V"
+		(exclude_from_sim no)
+		(at 63.5 83.82 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 190 40 30 1)
+			)
+			(justify left top)
+		)
+		(uuid "7beba613-6efa-5fb6-a7b9-39c2d238c26a")
+	)
+	(text "USB-C PD output port 1 (source only, 5/9/15 V 3\nA, 20 V 2.25 A)"
+		(exclude_from_sim no)
+		(at 226.06 39.12 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "81009108-fbe3-5b4b-b11b-4e836f6c6509")
+	)
+	(text "VPD1 5-20 V"
+		(exclude_from_sim no)
+		(at 191.77 41.15 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 190 40 30 1)
+			)
+			(justify left top)
+		)
+		(uuid "83daa45b-e924-5a21-bf59-40fdc0fb8989")
+	)
+	(text "5G + USB2"
+		(exclude_from_sim no)
+		(at 181.61 221.49 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 30 70 190 1)
+			)
+			(justify left top)
+		)
+		(uuid "8d24a216-f434-538c-82aa-070a0272afb3")
+	)
+	(text "VPD2 5-20 V"
+		(exclude_from_sim no)
+		(at 191.77 91.95 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 190 40 30 1)
+			)
+			(justify left top)
+		)
+		(uuid "926edde1-8d76-5a04-b37f-ab7ef7aca082")
+	)
+	(text "5G + USB2"
+		(exclude_from_sim no)
+		(at 90.17 221.49 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 30 70 190 1)
+			)
+			(justify left top)
+		)
+		(uuid "a65314c4-e983-5b11-b74a-df62725b3319")
+	)
+	(text "USB-C PD output port 2 (source only, 5/9/15 V 3\nA, 20 V 2.25 A)"
+		(exclude_from_sim no)
+		(at 226.06 89.92 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "cb6ddce1-faca-50cb-80f1-3a6c1288adee")
+	)
+	(text "STM32G0B1: USB-PD controller, port\ncontrol, status LEDs, SWD"
+		(exclude_from_sim no)
+		(at 129.54 140.72 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "ded66310-d786-5abe-9a9f-7bc0ef135171")
+	)
+	(text "Upstream USB-C port (UFP only) and\nSuperSpeed orientation mux"
+		(exclude_from_sim no)
+		(at 27.94 211.84 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "e723965b-aeaf-553f-b8a2-f4094d4a7f23")
+	)
+	(text "I2C2 (SMBus), HUB_RST_N"
+		(exclude_from_sim no)
+		(at 193.04 157.99 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 30 130 50 1)
+			)
+			(justify left top)
+		)
+		(uuid "e9151033-0a92-5ba5-84af-9c021ab5e9b7")
+	)
+	(text "USB-A current sense"
+		(exclude_from_sim no)
+		(at 271.78 168.15 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 30 130 50 1)
+			)
+			(justify left top)
+		)
+		(uuid "ee29e9a1-a759-56f1-b1bd-7b943b9c77f4")
+	)
+	(text "+1V2 and +3V3 rails, VIN sense"
+		(exclude_from_sim no)
+		(at 27.94 105.16 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "f4a18d40-eff0-5001-a518-8d1c581a8f55")
+	)
+	(text "C1, C2: 5G + USB2"
+		(exclude_from_sim no)
+		(at 170.18 187.45 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 30 70 190 1)
+			)
+			(justify left top)
+		)
+		(uuid "fe993351-7e0b-54fa-b02e-99d3a2e87c71")
+	)
+	(text "I2C1, BB_EN, INT"
+		(exclude_from_sim no)
+		(at 160.02 121.92 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 30 130 50 1)
+			)
+			(justify left top)
+		)
+		(uuid "ffcb16f2-3606-5196-9e64-248cb045748d")
+	)
+	(polyline
+		(pts
+			(xy 157.48 137.16) (xy 157.48 111.76)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 30 130 50 1)
+		)
+		(uuid "00897a41-8d25-5bc8-96c2-17feb050d0d5")
+	)
+	(polyline
+		(pts
+			(xy 60.96 71.12) (xy 60.96 101.6)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 190 40 30 1)
+		)
+		(uuid "016c4861-9a5f-5f7f-bca2-1ab6b44c44b2")
+	)
+	(polyline
+		(pts
+			(xy 96.52 45.72) (xy 127 45.72)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 190 40 30 1)
+		)
+		(uuid "1489eb99-a584-51a5-b842-235171542be0")
+	)
+	(polyline
+		(pts
+			(xy 187.96 45.72) (xy 223.52 45.72)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 190 40 30 1)
+		)
+		(uuid "719de76f-fba5-55ec-ac69-dd14f6c9e10e")
+	)
+	(polyline
+		(pts
+			(xy 187.96 96.52) (xy 223.52 96.52)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 190 40 30 1)
+		)
+		(uuid "7e39e70a-c526-5ea3-bca4-3f80541c1149")
+	)
+	(polyline
+		(pts
+			(xy 208.28 111.76) (xy 223.52 111.76)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 30 130 50 1)
+		)
+		(uuid "b1d26938-2e12-560b-84d4-a21a4732ce52")
+	)
+	(polyline
+		(pts
+			(xy 86.36 226.06) (xy 116.84 226.06)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 30 70 190 1)
+		)
+		(uuid "b33dde9e-425b-5c02-a490-d9fedd3834e4")
+	)
+	(polyline
+		(pts
+			(xy 177.8 226.06) (xy 208.28 226.06)
+		)
+		(stroke
+			(width 0.6)
+			(type solid)
+			(color 30 70 190 1)
+		)
+		(uuid "d817443c-1b16-572c-a1bd-72ba44b41375")
+	)
+	(sheet
+		(at 299.72 182.88)
+		(size 66.04 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 232 240 255 1)
+		)
+		(uuid "1582fb26-ede1-5b1f-8471-8cc76f50dae4")
+		(property "Sheetname" "usba"
+			(at 299.72 182.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usba.kicad_sch"
+			(at 299.72 214.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usbpd_hub"
+				(path "/680d0043-67b1-57ff-a653-aaa6d8b9ed2e"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 208.28)
+		(size 60.96 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 232 240 255 1)
+		)
+		(uuid "158ab1fc-ad39-556d-a987-48a89eea73e1")
+		(property "Sheetname" "host"
+			(at 25.4 207.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "host.kicad_sch"
+			(at 25.4 244.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usbpd_hub"
+				(path "/680d0043-67b1-57ff-a653-aaa6d8b9ed2e"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 35.56)
+		(size 71.12 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 255 238 225 1)
+		)
+		(uuid "17001517-4cd8-5296-b5da-2764b854e83f")
+		(property "Sheetname" "power_in"
+			(at 25.4 34.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_in.kicad_sch"
+			(at 25.4 71.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usbpd_hub"
+				(path "/680d0043-67b1-57ff-a653-aaa6d8b9ed2e"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 35.56)
+		(size 60.96 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 255 238 225 1)
+		)
+		(uuid "21556dac-5348-55df-baf6-b5411601173a")
+		(property "Sheetname" "buckboost1"
+			(at 127 34.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buckboost1.kicad_sch"
+			(at 127 66.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usbpd_hub"
+				(path "/680d0043-67b1-57ff-a653-aaa6d8b9ed2e"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 101.6)
+		(size 71.12 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 255 238 225 1)
+		)
+		(uuid "4c7be30f-cbab-514c-80cd-cd6e2dbd222d")
+		(property "Sheetname" "power_logic"
+			(at 25.4 100.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_logic.kicad_sch"
+			(at 25.4 137.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usbpd_hub"
+				(path "/680d0043-67b1-57ff-a653-aaa6d8b9ed2e"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 116.84 208.28)
+		(size 60.96 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 255 251 224 1)
+		)
+		(uuid "59c8c338-5dc3-5ecd-bde2-508142005266")
+		(property "Sheetname" "hub1"
+			(at 116.84 207.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "hub1.kicad_sch"
+			(at 116.84 244.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usbpd_hub"
+				(path "/680d0043-67b1-57ff-a653-aaa6d8b9ed2e"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 223.52 86.36)
+		(size 71.12 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 232 240 255 1)
+		)
+		(uuid "a56de49d-d791-5fb4-8c2c-a7d6c051c072")
+		(property "Sheetname" "pdport2"
+			(at 223.52 85.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pdport2.kicad_sch"
+			(at 223.52 122.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usbpd_hub"
+				(path "/680d0043-67b1-57ff-a653-aaa6d8b9ed2e"
+					(page "13")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 81.28)
+		(size 60.96 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 255 238 225 1)
+		)
+		(uuid "be92ce01-c670-546a-91a1-90d2c34f71be")
+		(property "Sheetname" "buckboost2"
+			(at 127 80.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buckboost2.kicad_sch"
+			(at 127 112.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usbpd_hub"
+				(path "/680d0043-67b1-57ff-a653-aaa6d8b9ed2e"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 127 137.16)
+		(size 60.96 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 236 250 232 1)
+		)
+		(uuid "bfa89867-ad1c-52c8-9373-29c258e02ef3")
+		(property "Sheetname" "mcu"
+			(at 127 136.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 127 173.52 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usbpd_hub"
+				(path "/680d0043-67b1-57ff-a653-aaa6d8b9ed2e"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 223.52 35.56)
+		(size 71.12 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 232 240 255 1)
+		)
+		(uuid "d717c87e-954e-582e-bb6f-9d76ba70717e")
+		(property "Sheetname" "pdport1"
+			(at 223.52 34.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pdport1.kicad_sch"
+			(at 223.52 71.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usbpd_hub"
+				(path "/680d0043-67b1-57ff-a653-aaa6d8b9ed2e"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 208.28 208.28)
+		(size 60.96 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 255 251 224 1)
+		)
+		(uuid "e2b46d97-020b-5b4b-84a8-64797f9fc188")
+		(property "Sheetname" "hub2"
+			(at 208.28 207.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "hub2.kicad_sch"
+			(at 208.28 244.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usbpd_hub"
+				(path "/680d0043-67b1-57ff-a653-aaa6d8b9ed2e"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 299.72 220.98)
+		(size 66.04 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(color 232 240 255 1)
+		)
+		(uuid "e741466c-a83e-5302-980b-bbfff275d8b7")
+		(property "Sheetname" "card"
+			(at 299.72 220.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.5 1.5)
+					(bold yes)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "card.kicad_sch"
+			(at 299.72 252.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.1 1.1)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "usbpd_hub"
+				(path "/680d0043-67b1-57ff-a653-aaa6d8b9ed2e"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

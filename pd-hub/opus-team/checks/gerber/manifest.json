@@ -1,0 +1,29 @@
+{
+ "name": "KiCad, USB-C PD hub, Claude Opus 5.6 lead with Claude Sonnet 5.6 sub-agents, delivered files",
+ "root": "../../boards/opus-5.6_sonnet-5.6_kicad_team/fab/gerbers",
+ "copper": {
+  "L1": "usbpd_hub-F_Cu.gtl",
+  "L2": "usbpd_hub-In1_Cu.g1",
+  "L3": "usbpd_hub-In2_Cu.g2",
+  "L4": "usbpd_hub-B_Cu.gbl"
+ },
+ "plated_drills": [
+  "usbpd_hub-PTH.drl"
+ ],
+ "nonplated_drills": [
+  "usbpd_hub-NPTH.drl"
+ ],
+ "profile": "usbpd_hub-Edge_Cuts.gm1",
+ "mask": {
+  "top": "usbpd_hub-F_Mask.gts",
+  "bottom": "usbpd_hub-B_Mask.gbs"
+ },
+ "paste": {
+  "top": "usbpd_hub-F_Paste.gtp",
+  "bottom": "usbpd_hub-B_Paste.gbp"
+ },
+ "netlist": "netlists/team.json",
+ "special_handling": [
+  "KiCad Y negated to match its Gerber export."
+ ]
+}

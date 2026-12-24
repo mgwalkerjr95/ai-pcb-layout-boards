@@ -1,0 +1,249 @@
+{
+  "meta": {
+    "filename": "usbpd_hub.kicad_pro",
+    "version": 3
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.1,
+        "min_connection": 0.0,
+        "min_copper_edge_clearance": 0.3,
+        "min_groove_width": 0.0,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.1,
+        "min_resolved_spokes": 1,
+        "min_silk_clearance": 0.0,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.12,
+        "min_through_hole_diameter": 0.2,
+        "min_track_width": 0.127,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.4,
+        "solder_mask_to_copper_clearance": 0.0,
+        "use_height_for_length_calcs": true
+      },
+      "rule_severities": {
+        "lib_footprint_issues": "warning",
+        "lib_footprint_mismatch": "warning",
+        "courtyards_overlap": "error",
+        "silk_overlap": "warning",
+        "silk_over_copper": "warning"
+      }
+    },
+    "layer_pairs": [],
+    "layer_presets": [],
+    "viewports": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "equivalence_files": []
+  },
+  "erc": {
+    "meta": {
+      "version": 0
+    },
+    "rule_severities": {}
+  },
+  "libraries": {
+    "pinned_footprint_libs": [],
+    "pinned_symbol_libs": []
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.127,
+        "track_width": 0.15,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.127,
+        "diff_pair_via_gap": 0.25,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2147483647,
+        "tuning_profile": ""
+      },
+      {
+        "name": "USB_90R",
+        "clearance": 0.127,
+        "track_width": 0.2,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.127,
+        "diff_pair_via_gap": 0.25,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "tuning_profile": ""
+      },
+      {
+        "name": "Power",
+        "clearance": 0.127,
+        "track_width": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.127,
+        "diff_pair_via_gap": 0.25,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "bus_width": 12,
+        "wire_width": 6,
+        "line_style": 0,
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "tuning_profile": ""
+      }
+    ],
+    "meta": {
+      "version": 5
+    },
+    "net_colors": null,
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "USB_90R",
+        "pattern": "*_SS*"
+      },
+      {
+        "netclass": "USB_90R",
+        "pattern": "*SSTX*"
+      },
+      {
+        "netclass": "USB_90R",
+        "pattern": "*SSRX*"
+      },
+      {
+        "netclass": "USB_90R",
+        "pattern": "*TX[0-9]_[PN]"
+      },
+      {
+        "netclass": "USB_90R",
+        "pattern": "*RX[0-9]_[PN]"
+      },
+      {
+        "netclass": "USB_90R",
+        "pattern": "*D_P"
+      },
+      {
+        "netclass": "USB_90R",
+        "pattern": "*D_N"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+24V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+1V2"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VPD?"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VBUS_C?"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VBUS_A?"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "*/VBUS_A*"
+      }
+    ]
+  },
+  "pcbnew": {
+    "last_paths": {},
+    "page_layout_descr_file": ""
+  },
+  "schematic": {
+    "legacy_lib_dir": "",
+    "legacy_lib_list": []
+  },
+  "sheets": [
+    [
+      "680d0043-67b1-57ff-a653-aaa6d8b9ed2e",
+      "Root"
+    ],
+    [
+      "17001517-4cd8-5296-b5da-2764b854e83f",
+      "power_in"
+    ],
+    [
+      "4c7be30f-cbab-514c-80cd-cd6e2dbd222d",
+      "power_logic"
+    ],
+    [
+      "21556dac-5348-55df-baf6-b5411601173a",
+      "buckboost1"
+    ],
+    [
+      "be92ce01-c670-546a-91a1-90d2c34f71be",
+      "buckboost2"
+    ],
+    [
+      "158ab1fc-ad39-556d-a987-48a89eea73e1",
+      "host"
+    ],
+    [
+      "59c8c338-5dc3-5ecd-bde2-508142005266",
+      "hub1"
+    ],
+    [
+      "e2b46d97-020b-5b4b-84a8-64797f9fc188",
+      "hub2"
+    ],
+    [
+      "e741466c-a83e-5302-980b-bbfff275d8b7",
+      "card"
+    ],
+    [
+      "1582fb26-ede1-5b1f-8471-8cc76f50dae4",
+      "usba"
+    ],
+    [
+      "bfa89867-ad1c-52c8-9373-29c258e02ef3",
+      "mcu"
+    ],
+    [
+      "d717c87e-954e-582e-bb6f-9d76ba70717e",
+      "pdport1"
+    ],
+    [
+      "a56de49d-d791-5fb4-8c2c-a7d6c051c072",
+      "pdport2"
+    ]
+  ],
+  "text_variables": {}
+}

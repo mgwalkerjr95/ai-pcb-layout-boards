@@ -1,0 +1,461 @@
+{
+ "R|100k/1%|0402": {
+  "lcsc": "C25741",
+  "mpn": "0402WGF1003TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 15059525,
+  "lib": "base",
+  "price": 0.0009,
+  "desc": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "R|4k7/1%|0402": {
+  "lcsc": "C25900",
+  "mpn": "0402WGF4701TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 13853840,
+  "lib": "base",
+  "price": 0.0012,
+  "desc": "-55℃~+155℃ 4.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "R|7k5/1%|0402": {
+  "lcsc": "C54920703",
+  "mpn": "HRC0402F7501DNTO",
+  "mfr": "HWA CHN",
+  "stock": 100000,
+  "lib": "expand",
+  "price": 0.0007,
+  "desc": "-55℃~+155℃ 50V 62.5mW 7.5kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|100n/100V/X7R|0603": {
+  "lcsc": "C15725",
+  "mpn": "CL10B104KC8NNNC",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 893584,
+  "lib": "expand",
+  "price": 0.007,
+  "desc": "100V 100nF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "C|220n/50V/X7R|0603": {
+  "lcsc": "C48986331",
+  "mpn": "TCC0603X7R224M500CT",
+  "mfr": "CCTC",
+  "stock": 97508,
+  "lib": "expand",
+  "price": 0.0034,
+  "desc": "220nF 50V X7R ±20% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|1k|0402": {
+  "lcsc": "C11702",
+  "mpn": "0402WGF1001TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 20257952,
+  "lib": "base",
+  "price": 0.001,
+  "desc": "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|100n/50V/X7R|0402": {
+  "lcsc": "C307331",
+  "mpn": "CL05B104KB54PNC",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 20983937,
+  "lib": "base",
+  "price": 0.0085,
+  "desc": "100nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "C|10u/50V/X5R|1206": {
+  "lcsc": "C13585",
+  "mpn": "CL31A106KBHNNNE",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 2880140,
+  "lib": "base",
+  "price": 0.0717,
+  "desc": "10uF 50V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "C|33p/50V/C0G|0402": {
+  "lcsc": "C1562",
+  "mpn": "0402CG330J500NT",
+  "mfr": "FH (Guangdong Fenghua Advanced Tech)",
+  "stock": 2266460,
+  "lib": "base",
+  "price": 0.0016,
+  "desc": "33pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|18k7/1%|0402": {
+  "lcsc": "C5153953",
+  "mpn": "FRC0402F1872TS",
+  "mfr": "FOJAN",
+  "stock": 89183,
+  "lib": "expand",
+  "price": 0.001,
+  "desc": "-55℃~+155℃ 18.7kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|22u/25V/X5R|0805": {
+  "lcsc": "C45783",
+  "mpn": "CL21A226MAQNNNE",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 3843449,
+  "lib": "base",
+  "price": 0.0512,
+  "desc": "22uF 25V X5R ±20% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "C|1u/25V/X5R|0402": {
+  "lcsc": "C52923",
+  "mpn": "CL05A105KA5NQNC",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 12256701,
+  "lib": "base",
+  "price": 0.004,
+  "desc": "1uF 25V X5R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|22k/1%|0402": {
+  "lcsc": "C25768",
+  "mpn": "0402WGF2202TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 1695508,
+  "lib": "base",
+  "price": 0.001,
+  "desc": "-55℃~+155℃ 22kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "R|100k|0402": {
+  "lcsc": "C25741",
+  "mpn": "0402WGF1003TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 15059525,
+  "lib": "base",
+  "price": 0.0009,
+  "desc": "-55℃~+155℃ 100kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|10p/50V/C0G|0402": {
+  "lcsc": "C32949",
+  "mpn": "CL05C100JB5NNNC",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 992846,
+  "lib": "base",
+  "price": 0.0049,
+  "desc": "10pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|10k/1%|0402": {
+  "lcsc": "C25744",
+  "mpn": "0402WGF1002TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 37915828,
+  "lib": "base",
+  "price": 0.0009,
+  "desc": "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|22u/25V/X5R|1206": {
+  "lcsc": "C12891",
+  "mpn": "CL31A226KAHNNNE",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 1804572,
+  "lib": "base",
+  "price": 0.0626,
+  "desc": "22uF 25V X5R ±10% 1206 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "C|1n/50V/X7R|0402": {
+  "lcsc": "C1523",
+  "mpn": "0402B102K500NT",
+  "mfr": "FH (Guangdong Fenghua Advanced Tech)",
+  "stock": 4231190,
+  "lib": "base",
+  "price": 0.0017,
+  "desc": "1nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|47k|0402": {
+  "lcsc": "C25792",
+  "mpn": "0402WGF4702TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 3798796,
+  "lib": "base",
+  "price": 0.0017,
+  "desc": "-55℃~+155℃ 47kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|4n7/50V/X7R|0402": {
+  "lcsc": "C1538",
+  "mpn": "0402B472K500NT",
+  "mfr": "FH (Guangdong Fenghua Advanced Tech)",
+  "stock": 613670,
+  "lib": "base",
+  "price": 0.003,
+  "desc": "4.7nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|49k9/1%|0402": {
+  "lcsc": "C54920680",
+  "mpn": "HRC0402F4992DNTO",
+  "mfr": "HWA CHN",
+  "stock": 119826,
+  "lib": "expand",
+  "price": 0.0007,
+  "desc": "-55℃~+155℃ 49.9kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|10n/50V/X7R|0402": {
+  "lcsc": "C15195",
+  "mpn": "CL05B103KB5NNNC",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 4341351,
+  "lib": "base",
+  "price": 0.0035,
+  "desc": "10nF 50V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|1R|0402": {
+  "lcsc": "C22369546",
+  "mpn": "RCA021RFLF",
+  "mfr": "HKR(Hong Kong Resistors)",
+  "stock": 222300,
+  "lib": "expand",
+  "price": 0.001,
+  "desc": "-55℃~+155℃ 1Ω 50V 62.5mW Thick Film Resistor ±1% ±400ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|10u/25V/X5R|0603": {
+  "lcsc": "C96446",
+  "mpn": "CL10A106MA8NRNC",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 4329054,
+  "lib": "base",
+  "price": 0.0243,
+  "desc": "10uF 25V X5R ±20% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|887k/1%|0402": {
+  "lcsc": "C409935",
+  "mpn": "ERJ2RKF8873X",
+  "mfr": "PANASONIC",
+  "stock": 50873,
+  "lib": "expand",
+  "price": 0.0062,
+  "desc": "-55℃~+155℃ 100V 100mW 887kΩ Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "R|200k|0402": {
+  "lcsc": "C25764",
+  "mpn": "0402WGF2003TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 2446465,
+  "lib": "base",
+  "price": 0.0013,
+  "desc": "-55℃~+155℃ 200kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|100n/16V/X7R|0402": {
+  "lcsc": "C1525",
+  "mpn": "CL05B104KO5NNNC",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 26051215,
+  "lib": "base",
+  "price": 0.0033,
+  "desc": "100nF 16V X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "C|1u/16V/X7R|0402": {
+  "lcsc": "C49210445",
+  "mpn": "TCC0402X7R105K160AT",
+  "mfr": "CCTC",
+  "stock": 54565,
+  "lib": "expand",
+  "price": 0.0068,
+  "desc": "16V 1uF X7R ±10% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "C|4.7u/25V/X5R|0805": {
+  "lcsc": "C1779",
+  "mpn": "CL21A475KAQNNNE",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 1507252,
+  "lib": "base",
+  "price": 0.0194,
+  "desc": "25V 4.7uF X5R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|330|0402": {
+  "lcsc": "C25104",
+  "mpn": "0402WGF3300TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 2068641,
+  "lib": "base",
+  "price": 0.001,
+  "desc": "-55℃~+155℃ 330Ω 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|10u/10V/X5R|0603": {
+  "lcsc": "C19702",
+  "mpn": "CL10A106KP8NNNC",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 8023101,
+  "lib": "base",
+  "price": 0.0125,
+  "desc": "10V 10uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "C|18p/50V/C0G|0402": {
+  "lcsc": "C1549",
+  "mpn": "0402CG180J500NT",
+  "mfr": "FH (Guangdong Fenghua Advanced Tech)",
+  "stock": 864106,
+  "lib": "base",
+  "price": 0.0017,
+  "desc": "18pF 50V C0G ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|12k/1%|0402": {
+  "lcsc": "C25752",
+  "mpn": "0402WGF1202TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 912036,
+  "lib": "base",
+  "price": 0.0009,
+  "desc": "-55℃~+155℃ 12kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "R|200k/1%|0402": {
+  "lcsc": "C25764",
+  "mpn": "0402WGF2003TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 2446465,
+  "lib": "base",
+  "price": 0.0013,
+  "desc": "-55℃~+155℃ 200kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "R|1k/1%|0402": {
+  "lcsc": "C11702",
+  "mpn": "0402WGF1001TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 20257952,
+  "lib": "base",
+  "price": 0.001,
+  "desc": "-55℃~+155℃ 1kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|4.7u/10V/X5R|0603": {
+  "lcsc": "C19666",
+  "mpn": "CL10A475KO8NNNC",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 2958924,
+  "lib": "base",
+  "price": 0.0183,
+  "desc": "16V 4.7uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|43k/1%|0402": {
+  "lcsc": "C54920674",
+  "mpn": "HRC0402F4302DNTO",
+  "mfr": "HWA CHN",
+  "stock": 169560,
+  "lib": "expand",
+  "price": 0.0007,
+  "desc": "-55℃~+155℃ 43kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "R|49.9k/1%|0402": {
+  "lcsc": "C54920680",
+  "mpn": "HRC0402F4992DNTO",
+  "mfr": "HWA CHN",
+  "stock": 119826,
+  "lib": "expand",
+  "price": 0.0007,
+  "desc": "-55℃~+155℃ 49.9kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|4.7u/16V/X5R|0603": {
+  "lcsc": "C19666",
+  "mpn": "CL10A475KO8NNNC",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 2958924,
+  "lib": "base",
+  "price": 0.0183,
+  "desc": "16V 4.7uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|680/1%|0402": {
+  "lcsc": "C22369575",
+  "mpn": "RCA02680RFLF",
+  "mfr": "HKR(Hong Kong Resistors)",
+  "stock": 541137,
+  "lib": "expand",
+  "price": 0.0008,
+  "desc": "-55℃~+155℃ 50V 62.5mW 680Ω Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|330n/16V/X7R|0402": {
+  "lcsc": "C36911356",
+  "mpn": "CGA0402X7R334K160GT",
+  "mfr": "HRE",
+  "stock": 7284,
+  "lib": "expand",
+  "price": 0.0097,
+  "desc": "16V 330nF X7R ±10% 消费级 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|220k|0402": {
+  "lcsc": "C22369567",
+  "mpn": "RCA02220KFLF",
+  "mfr": "HKR(Hong Kong Resistors)",
+  "stock": 111578,
+  "lib": "expand",
+  "price": 0.0008,
+  "desc": "-55℃~+155℃ 220kΩ 50V 62.5mW Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|4u7/16V/X5R|0603": {
+  "lcsc": "C19666",
+  "mpn": "CL10A475KO8NNNC",
+  "mfr": "Samsung Electro-Mechanics",
+  "stock": 2958924,
+  "lib": "base",
+  "price": 0.0183,
+  "desc": "16V 4.7uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|2k2|0402": {
+  "lcsc": "C25879",
+  "mpn": "0402WGF2201TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 2827039,
+  "lib": "base",
+  "price": 0.001,
+  "desc": "-55℃~+155℃ 2.2kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "R|10k|0402": {
+  "lcsc": "C25744",
+  "mpn": "0402WGF1002TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 37915828,
+  "lib": "base",
+  "price": 0.0009,
+  "desc": "-55℃~+155℃ 10kΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "R|680|0402": {
+  "lcsc": "C22369575",
+  "mpn": "RCA02680RFLF",
+  "mfr": "HKR(Hong Kong Resistors)",
+  "stock": 541137,
+  "lib": "expand",
+  "price": 0.0008,
+  "desc": "-55℃~+155℃ 50V 62.5mW 680Ω Thick Film Resistor ±1% ±200ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|2.2u/50V/X7R|0805": {
+  "lcsc": "C5375892",
+  "mpn": "TCC0805X7R225K500FT",
+  "mfr": "CCTC",
+  "stock": 24740,
+  "lib": "expand",
+  "price": 0.0344,
+  "desc": "2.2uF 50V X7R ±10% 0805 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|560|0402": {
+  "lcsc": "C54920689",
+  "mpn": "HRC0402F5600DNTO",
+  "mfr": "HWA CHN",
+  "stock": 55307,
+  "lib": "expand",
+  "price": 0.0007,
+  "desc": "-55℃~+155℃ 50V 560Ω 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "C|330p/50V/C0G|0402": {
+  "lcsc": "C107006",
+  "mpn": "CC0402JRNPO9BN331",
+  "mfr": "YAGEO",
+  "stock": 216842,
+  "lib": "expand",
+  "price": 0.0042,
+  "desc": "330pF 50V NP0 ±5% 0402 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+ },
+ "R|1M/1%|0402": {
+  "lcsc": "C26083",
+  "mpn": "0402WGF1004TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 3736032,
+  "lib": "base",
+  "price": 0.0009,
+  "desc": "-55℃~+155℃ 1MΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ },
+ "R|2.2M/1%|0402": {
+  "lcsc": "C11490",
+  "mpn": "0402WGF2204TCE",
+  "mfr": "UNI-ROYAL(Uniroyal Elec)",
+  "stock": 82233,
+  "lib": "expand",
+  "price": 0.0011,
+  "desc": "-55℃~+155℃ 2.2MΩ 50V 62.5mW Thick Film Resistor ±1% ±100ppm/℃ 0402 Chip Resistor - Surface Mount ROHS"
+ }
+}
